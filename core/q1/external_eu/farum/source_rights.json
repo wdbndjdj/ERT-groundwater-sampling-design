@@ -1,0 +1,89 @@
+{
+  "checked_utc": "2026-12-16T10:44:21+00:00",
+  "crossref": {
+    "doi": "10.1029/2022WR032218",
+    "license": [
+      {
+        "URL": "http://creativecommons.org/licenses/by/4.0/",
+        "content-version": "vor",
+        "delay-in-days": 11,
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              9,
+              12
+            ]
+          ],
+          "date-time": "2022-09-12T00:00:00Z",
+          "timestamp": 1662940800000
+        }
+      }
+    ],
+    "payload_sha256": "59e804427d403aac0e68a0f206cc314611cef9b3f3fa8be5113f3a60308158c9",
+    "source": "Figs 1d and 5: derived marker coordinates only",
+    "status": 200,
+    "url": "https://api.crossref.org/works/10.1029/2022WR032218"
+  },
+  "datacite": {
+    "doi": "10.5281/zenodo.7014792",
+    "payload_sha256": "4083ef0029766767fa630ef1c25f9cf97fdc9ea6f66019faa016183c6a979637",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/"
+      },
+      {
+        "rights": "Open Access",
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      }
+    ],
+    "status": 200,
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.7014792"
+  },
+  "description": "Selected public registry fields; response hashes refer to unabridged payloads, not these excerpts.",
+  "original": {
+    "entries": 1050,
+    "length": 159141202,
+    "md5": "1d46f55d44324fd465cf352561e68032",
+    "name": "inversion_inputs.zip",
+    "redistributed_whole": false,
+    "sha256": "61a06086fae2a9dbf20d5b937caec674eddc1f5cd20627d49906981b651656a5",
+    "url": "https://zenodo.org/api/records/7014792/files/inversion_inputs.zip/content"
+  },
+  "release": {
+    "byte_compared_to_full_archive": true,
+    "changes": "Selected 21 input members with original paths and contents. Recreated ZIP envelope; no other members.",
+    "member_ledger_sha256": "c6afdb7bb9054a97855a9098bf529b21328774fe97c2932554e08c282c8e3b71",
+    "name": "selected_tx2.zip",
+    "sha256": "6e5102197e7ba61ee58889b42100ce536810a48e9a40e98613229488ad5cd12c",
+    "unmodified_tx2_members": 21
+  },
+  "zenodo": {
+    "creators": [
+      "Léa Lévy",
+      "Rasmus Thalund-Hansen",
+      "Thue Bording",
+      "GIanluca Fiandaca"
+    ],
+    "doi": "10.5281/zenodo.7014792",
+    "payload_sha256": "c2c026aad5671c9be1ce741a929c8d0a8c30654df5069c4b8bf1ba236ac738f1",
+    "publication_date": "2022-08-22",
+    "rights": {
+      "id": "cc-by-4.0",
+      "props": {
+        "scheme": "spdx",
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+      },
+      "title": {
+        "en": "Creative Commons Attribution 4.0 International"
+      }
+    },
+    "status": 200,
+    "title": "Quantifying reagent spreading by cross borehole electrical tomography to assess performance of groundwater remediation",
+    "url": "https://zenodo.org/records/7014792/export/json"
+  }
+}

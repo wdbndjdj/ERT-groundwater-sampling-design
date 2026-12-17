@@ -1,0 +1,114 @@
+{
+  "full": {
+    "files": 40,
+    "slow_to_fast": [
+      50,
+      42,
+      71
+    ],
+    "runs": [
+      25,
+      21,
+      35
+    ],
+    "fewest_wrong_order_copy_errors": 74522
+  },
+  "notop": {
+    "files": 7,
+    "slow_to_fast": [
+      50,
+      42,
+      61
+    ],
+    "runs": [
+      25,
+      21,
+      30
+    ],
+    "fewest_wrong_order_copy_errors": 64038
+  },
+  "all_four_horizontal_signs_equal_at_center": true,
+  "all_center_profiles_change_on_z_reversal": true,
+  "electrode_depth_reversals": [
+    "25-48",
+    "73-96"
+  ],
+  "registration": {
+    "pairs": 13,
+    "candidates_each": 88,
+    "unique_best_both_metrics": "no relative flips; full[:, :, 10:71]",
+    "ranges": {
+      "raw_best": [
+        15.610702,
+        19.192385
+      ],
+      "raw_offset0": [
+        77.559541,
+        92.531469
+      ],
+      "raw_best_flip": [
+        25.356145,
+        34.162468
+      ],
+      "log_best": [
+        0.032103,
+        0.039085
+      ],
+      "log_offset0": [
+        0.161975,
+        0.182358
+      ],
+      "log_best_flip": [
+        0.057564,
+        0.076417
+      ],
+      "equal_cells": [
+        24,
+        96
+      ]
+    }
+  },
+  "actions": {
+    "decisions": 98,
+    "pair_rows": 98,
+    "sha256": "9f9a554ce1c86a3bace4821e198fb97df89e31be9648cac894557c53e3e8c1f8",
+    "all_restrictions_match_on_common_dates": true,
+    "days_distinct_choices_switches": {
+      "full30": [
+        15,
+        3,
+        3
+      ],
+      "subset26": [
+        15,
+        3,
+        3
+      ],
+      "centers": [
+        15,
+        3,
+        3
+      ],
+      "reverse_z": [
+        15,
+        3,
+        2
+      ],
+      "reverse_sign": [
+        15,
+        6,
+        7
+      ],
+      "reverse_both": [
+        15,
+        5,
+        5
+      ],
+      "balanced8": [
+        8,
+        3,
+        2
+      ]
+    }
+  }
+}

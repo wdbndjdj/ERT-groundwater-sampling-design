@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\caption{Electrical prediction and two-depth sampling at Cape Cod. Electrical error and water shortfall both favour lower values, but have different units and are scored against different observations.}
+\label{tab:water}
+\smallskip\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{4}{c}{Mean shortfall ($\mu\mathrm{S\,cm^{-1}}$)} \\
+\cmidrule(l){5-8}
+Model & Coeff. & MdAE & Choices & Daily min. & Excess & Fitted & Fixed min. \\
+\midrule
+B & 2 & $2.0774$ & 3 & $70.27$ & $6.08$ & $76.34$ & $76.34$ \\
+K & 3 & $2.0962$ & 3 & $70.27$ & $6.08$ & $76.34$ & $76.34$ \\
+Z & 3 & $2.0195$ & 11 & $6.15$ & $39.42$ & $45.57$ & $45.57$ \\
+ZK & 5 & $2.0221$ & 11 & $6.15$ & $39.33$ & $45.48$ & $45.57$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Coefficients exclude nuisance terms. MdAE is the date-weighted electrical error on held-out borehole pairs in scaled log units. Choices count distributions under exact projection of the rounded interval weights. Daily min.\ allows a different distribution on each date with hindsight. Excess is the fitted shortfall above that minimum, calculated before rounding. Fixed min.\ uses a single distribution from the same class for all dates, also chosen with hindsight. Both minima use uniform completion of ties. All columns refer to 4~m blocks and 15 decision dates.\end{minipage}
+\end{table}

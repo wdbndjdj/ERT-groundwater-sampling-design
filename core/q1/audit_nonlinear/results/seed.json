@@ -1,0 +1,17 @@
+{
+  "decision_disagreements": 0,
+  "max_abs_loss_error": 2.7684521342052903e-12,
+  "max_abs_separation_error": 3.758104938356155e-13,
+  "max_gradient": 9.987422000534707e-11,
+  "n_cases": 13,
+  "n_decisions": 2600,
+  "n_fits": 390,
+  "n_losses": 36400,
+  "n_realizations": 130,
+  "noisy_indices_zero_based": [
+    0,
+    63,
+    127
+  ],
+  "seed": 845330
+}

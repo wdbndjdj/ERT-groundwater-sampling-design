@@ -1,0 +1,70 @@
+% Insert immediately after the surface-line tank analysis; no new packages.
+\subsection{Choosing depths for the next handheld round in the tank}
+\label{sec:tank-decisions}
+
+At each of the six instrumented wells, we asked which two of 0.16, 0.26
+and 0.36~m to sample at the next reported round. The buried electrodes
+identified the wells but supplied no readings to this test. We used raw
+handheld EC, subtracting the same well and depth at time zero and retaining
+only positive increases. Shortfall was the largest increase at the three
+depths minus the largest at the chosen two. We required all 18 readings
+at time zero and at both consecutive rounds to lie within
+300--2,000~$\mu$S\,cm$^{-1}$. We did not skip over missing rounds.
+
+Unlike the same-bin spatial comparison, this replay used the latest
+12~h bin whose nominal end and final reading both preceded the decision
+round. From bin 2 onwards, applying the electrical checks cumulatively
+through each bin gave exactly the archived 152 configurations after the
+retrospective exclusions. We averaged the physical fields of the four
+fits, each leaving out a different surface line. The 24 transitions drew
+on 14 bins. Rounds were 2.80--27.24~h apart; times for individual samples
+within a round are unknown.
+
+At these depths the upper background layer contributes nothing.
+In each well both $K$ and $F$ therefore give a constant plus a signed
+multiple of the same three weights (0.6451, 0.0786, 0.0013). We ranked
+scores rounded to eight decimals, averaging the reward uniformly over
+tied completions. Ties affected 90 of 144 well decisions for $K$ and
+three for $F$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Mean missed EC increase ($\mu$S\,cm$^{-1}$). The main comparison
+weights wells equally within transitions, then transitions equally.
+Upper and lower denote the two shallowest and the two deepest ports.
+Phase refers to the electrical bin, not the sampling round.}
+\label{tab:tank-decisions}
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\hline
+Comparison & Transitions & $K$ & $F$ & Upper & Lower & Uniform\\
+\hline
+Six wells & 24 & 6.375 & 7.542 & 8.117 & 0.317 & 7.264\\
+Equal weight per bin & 24 & 6.504 & 6.901 & 7.504 & 0.248 & 6.878\\
+First decision per bin & 14 & 7.322 & 8.538 & 9.543 & 0.437 & 7.533\\
+Injection & 8 & 8.330 & 2.680 & 3.154 & 0.469 & 7.348\\
+Washout & 16 & 5.398 & 9.973 & 10.599 & 0.241 & 7.222\\
+Reference and current bin only & 24 & 6.419 & 8.023 & 8.117 & 0.317 & 7.264\\
+All 44 wells complete & 7 & 2.428 & 3.085 & 3.662 & 0.227 & 1.863\\
+\hline
+\end{tabular*}
+\endgroup
+\end{table}
+
+Repeating each well's first selection distribution gave 11.102 for
+$K$ and 6.784 for $F$. Updating changed 70 and 42 distributions and
+51 and 34 expected rewards, respectively. Thus updating helped $K$
+relative to its first choice but not $F$. The lower pair was the best
+common fixed pair in hindsight; the two extreme depths gave 13.357.
+Choosing a separate fixed pair per well in hindsight gave 0.019;
+using all three current water readings to rank depths gave 0.794.
+
+Screening on the reference and current bin alone required new fits
+on 153 configurations in 12 bins. The other two retained 152.
+Neither this check nor the shorter 44-well comparison changed which
+fixed pair performed best. This single laboratory release tests
+three depths per well, not a second field deployment.
+

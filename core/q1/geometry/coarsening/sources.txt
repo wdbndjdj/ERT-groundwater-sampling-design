@@ -1,0 +1,5 @@
+geometry/coarsening/fixed.py
+geometry/coarsening/README.md
+geometry/coarsening/brief.tex
+geometry/coarsening/extract.tex
+geometry/coarsening/sources.txt

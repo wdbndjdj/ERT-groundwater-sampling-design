@@ -1,0 +1,141 @@
+cff-version: 1.2.0
+message: Please cite this software if you use it. Cite the original datasets separately when you use their observations.
+type: software
+title: Reproduction code and derived results for time-lapse ERT groundwater sampling depth selection
+authors:
+- family-names: Wu
+  given-names: Hanlin
+  affiliation: College of Geo-Exploration Science and Technology, Jilin University
+abstract: Python workflows and derived results for testing electrical predictions at withheld electrodes and comparing
+  updated groundwater sampling depths with fixed pairs. The code includes separate sand-tank and water-only checks.
+keywords:
+- groundwater monitoring
+- time-lapse electrical resistivity tomography
+- hydrogeophysics
+- sampling depth selection
+- tracer tests
+- specific conductance
+- reproducible research
+references:
+- type: data
+  authors:
+  - family-names: Thompson
+    given-names: Joshua
+  - family-names: Buda
+    given-names: Anthony R.
+  - family-names: Shober
+    given-names: Amy L.
+  - family-names: Ntarlagiannis
+    given-names: Dimitrios
+  - family-names: Collick
+    given-names: Amy S.
+  - family-names: Kennedy
+    given-names: Casey
+  - family-names: Mosesso
+    given-names: Lauren
+  - family-names: Robinson
+    given-names: Judith
+  - family-names: Pokhrel
+    given-names: Sapana
+  - family-names: Triantafilis
+    given-names: John
+  - family-names: Reiner
+    given-names: Michael
+  - family-names: Folmar
+    given-names: Gordon
+  - family-names: Andres
+    given-names: Scott
+  - family-names: Slater
+    given-names: Lee
+  title: 'Data from: Electrical geophysical monitoring of subsurface solute transport in low-relief agricultural
+    landscapes in response to a simulated major rainfall event'
+  year: 2026
+  publisher:
+    name: Ag Data Commons
+  doi: 10.15482/USDA.ADC/28849928.v1
+  license: CC0-1.0
+  version: '1'
+- type: data
+  authors:
+  - family-names: Lévy
+    given-names: Léa
+  - family-names: Thalund-Hansen
+    given-names: Rasmus
+  - family-names: Bording
+    given-names: Thue
+  - family-names: Fiandaca
+    given-names: Gianluca
+  title: Quantifying reagent spreading by cross borehole electrical tomography to assess performance of groundwater
+    remediation
+  year: 2022
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.7014792
+  license: CC-BY-4.0
+- type: data
+  authors:
+  - family-names: Singha
+    given-names: Kamini
+  title: 'Data from Singha and Gorelick (2005), Saline tracer visualized with electrical resistivity tomography:
+    field scale spatial moment analysis'
+  year: 2019
+  publisher:
+    name: HydroShare
+  doi: 10.4211/hs.d2481d34e4414494a24a0be0f14bd3a1
+  license: CC-BY-NC-4.0
+- type: data
+  authors:
+  - family-names: Foster
+    given-names: Allan
+  - family-names: Singha
+    given-names: Kamini
+  title: 'Data from Foster et al. (2021), Effects of large-scale heterogeneity and temporally varying hydrologic
+    processes on estimating immobile pore space: A mesoscale-laboratory experimental and numerical modeling investigation'
+  year: 2021
+  publisher:
+    name: HydroShare
+  doi: 10.4211/hs.2a2ccab0b4ff4c9f9be97a9aff4f0b27
+  license: CC-BY-NC-4.0
+- type: data
+  authors:
+  - family-names: Long
+    given-names: Philip E.
+  - family-names: Williams
+    given-names: Kenneth H.
+  - family-names: Davis
+    given-names: James A.
+  - family-names: Fox
+    given-names: Patricia M.
+  - family-names: Wilkins
+    given-names: Michael J.
+  - family-names: Yabusaki
+    given-names: Steven B.
+  - family-names: Fang
+    given-names: Yilin
+  - family-names: Waichler
+    given-names: Scott R.
+  - family-names: Berman
+    given-names: Elena S. F.
+  - family-names: Gupta
+    given-names: Manish
+  - family-names: Chandler
+    given-names: Darrell P.
+  - family-names: Murray
+    given-names: Chris
+  - family-names: Peacock
+    given-names: Aaron D.
+  - family-names: Giloteaux
+    given-names: Ludovic
+  - family-names: Handley
+    given-names: Kim M.
+  - family-names: Lovley
+    given-names: Derek R.
+  - family-names: Banfield
+    given-names: Jillian F.
+  title: (Tab 1) Biogeochemistry of groundwater during acetate and bicarbonate amendment to an alluvial aquifer
+    along the Colorado River in Rifle, Colorado, USA
+  year: 2015
+  publisher:
+    name: PANGAEA
+  doi: 10.1594/PANGAEA.830258
+  license: CC-BY-3.0

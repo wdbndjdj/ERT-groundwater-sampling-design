@@ -1,0 +1,19 @@
+% Main-text fragment. Requires natbib; citation keys are mapped in CITATIONS.md.
+In two Cape Cod splits, the training wells could not distinguish opposite
+sides of their common plane. This known reflection ambiguity in electrical
+imaging \citep{Voutilainen2010,RobbinsPlattner2018} survived the mesh,
+penalty and every inner validation split. In fold~1 the injection and
+pumping templates therefore had identical training objectives for any data,
+yet predicted different changes on the withheld wells. For the location
+search we averaged predictions within a winning mirror pair rather than
+letting numerical roundoff choose a side.
+
+For two predictions $u,v$, half their mean absolute difference $D$ is the
+smallest possible worst-case mean absolute error against those two vectors.
+Their midpoint attains it. This is not an error floor against observations.
+For example, before saline injection the injection template already beat
+the pumping template by 0.583 in mean absolute error, although even the
+better template missed by 3.429 in $100\,\Delta\ln|R|$ units. Shifting one
+training well by 10\,cm in the forward model broke the exact tie but left a
+positive lower bound on forecast separation in all 30 unflagged monitoring
+files in each of the two tested splits.

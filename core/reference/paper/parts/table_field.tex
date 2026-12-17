@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\caption{Prediction errors at electrodes excluded from training. B is the laterally extensive background, F selects a location in training, K uses the reported location, and M averages the ten leading search predictions with fractional weights at reflected ties.}
+\label{tab:risk}
+\smallskip\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{Mean fold MdAE} & \multicolumn{2}{c}{K gain (\%)}\\
+\cmidrule(lr){3-6}\cmidrule(l){7-8}
+Site & Window & B & F & K & M & vs B & vs F \\
+\midrule
+Maryland & t03 & $0.9023$ & $0.6009$ & $0.5377$ & $0.5914$ & $+40.40$ & $+10.51$ \\
+ & t04 & $0.5683$ & $0.3025$ & $0.2614$ & $0.3255$ & $+54.00$ & $+13.59$ \\
+ & t05 & $0.1434$ & $0.1423$ & $0.1411$ & $0.1397$ & $+1.59$ & $+0.84$ \\
+ & t09 & $2.8532$ & $2.9849$ & $2.6900$ & $2.9008$ & $+5.72$ & $+9.88$ \\
+ & t10 & $1.8997$ & $1.7266$ & $1.9014$ & $1.6270$ & $-0.09$ & $-10.13$ \\
+ & t11 & $1.6194$ & $1.5729$ & $1.7073$ & $1.5759$ & $-5.42$ & $-8.54$ \\
+ & t12 & $0.5120$ & $0.4987$ & $0.5283$ & $0.5096$ & $-3.18$ & $-5.94$ \\
+\addlinespace[4pt]
+Cape Cod & Pre-salt & $3.0465$ & $2.7480$ & $2.6694$ & $2.7821$ & $+12.38$ & $+2.86$ \\
+ & Days 0--2 & $2.2371$ & $1.9639$ & $2.0150$ & $2.0392$ & $+9.93$ & $-2.60$ \\
+ & Days 3--5 & $2.4949$ & $2.4385$ & $2.4250$ & $2.4590$ & $+2.80$ & $+0.55$ \\
+ & Days 6--18 & $1.9153$ & $2.1168$ & $2.0424$ & $2.0057$ & $-6.64$ & $+3.52$ \\
+\addlinespace[4pt]
+Farum & First & $15.3920$ & $15.4840$ & $15.5360$ & $15.4674$ & $-0.94$ & $-0.34$ \\
+ & Second & $40.5097$ & $40.6533$ & $40.6617$ & $40.6536$ & $-0.38$ & $-0.02$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Errors are in units of $100\,\Delta\ln|R|$. Each gain is divided by the error of the model named in its column; positive values favour K. Cape Cod means weight dates equally after averaging surveys within dates. These are the common eligibility sets, not the survey-specific sets used to rank depths.\end{minipage}
+\end{table}

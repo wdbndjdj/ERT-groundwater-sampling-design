@@ -1,0 +1,80 @@
+2026-12-16 UTC; working directory: work/q1/; CPython 3.13.12 NumPy 2.4.6 SciPy 1.17.1; pyopencl: None
+Last command intentionally checks collision refusal; it must return 2.
+$ python -B decision_gpu/verify.py
+stdout:
+PASS 10 frozen CSV hashes; tables-only check (no upstream observations)
+PASS 132 tasks; 3001629376 four-subsets; 22412 midpoint decisions; 124 retained tasks
+PASS 1056 matched-budget and 264 auxiliary rows; all nine paired outcomes; zero undefined
+PASS 66 spanning clusters; 20 fractional/key action differences; all date and phase means
+stderr:
+exit: 0
+
+$ python -B decision_gpu/run_cpu.py
+stdout:
+Synthetic reference cases: 16 backend: CPU
+Counted 1 of 33 contrasts
+Counted 9 of 33 contrasts
+Counted 17 of 33 contrasts
+Counted 25 of 33 contrasts
+Counted 33 of 33 contrasts
+PASS 132 tasks, 3001629376 distinct-within-task subsets
+cross pre MC/exact/error 3.27880746 3.28071740 -0.00190994
+single pre MC/exact/error 3.94929008 3.94765975 0.00163033
+cross near MC/exact/error 4.41463235 4.41567066 -0.00103831
+single near MC/exact/error 3.91047097 3.91105095 -0.00057999
+cross passage MC/exact/error 4.02063552 4.02030039 0.00033513
+single passage MC/exact/error 3.20309009 3.20327034 -0.00018025
+cross late MC/exact/error 3.16480417 3.16519770 -0.00039353
+single late MC/exact/error 3.95847223 3.95761319 0.00085904
+Max probability error 0.045751769101563866
+Max MAE errors overall/phase 0.017309287259393624 0.0019099363073329378
+GPU: None seconds 2.9682403999977396
+PASS joint outcomes: 1056 matched-budget rows; 264 auxiliary rows
+max_abs_archived_value_error 1.4210854715202004e-14
+smallest_nonzero_comparison_gap 2.950999841555557e-05
+nonzero_gaps_at_most_1e_10 0
+n_contrasts 33
+n_tasks 132
+task_budget_pairs 264
+spanning_clusters 66
+spanning_clusters_unflagged 62
+different_lottery_actions 23
+fractional_differs_from_key 20
+undefined_rows 0
+undefined_conditional_note Conditional win rates for never selected actions were not computed.
+sample_minus_exact_max_abs_task 0.03822715838876428
+uniform_1_max_abs_comparisons_win_error 0.0
+uniform_1_max_abs_phases_win_error 0.0
+uniform_4_max_abs_comparisons_win_error 0.03822715838876428
+uniform_4_max_abs_phases_win_error 0.006765107008148696
+cross pre 1 0.7390677 0.0494989
+cross pre 4 0.8993653 8.68e-05
+single pre 1 0.7034662 0.0
+single pre 4 0.8365814 0.0
+cross near 1 0.1067416 0.0049938
+cross near 4 0.144852 1.72e-05
+single near 1 0.2429169 0.0
+single near 4 0.1853321 0.0
+cross passage 1 0.4826779 0.0224719
+cross passage 4 0.6278106 6.28e-05
+single passage 1 0.7105709 0.0
+single passage 4 0.7812031 0.0
+cross late 1 0.4425971 0.0284779
+cross late 4 0.5841808 8.54e-05
+single late 1 0.7626906 0.0
+single late 4 0.8432407 0.0
+PASS 10 CPU CSVs byte-identical to the frozen tables; decision and draw digests match
+PASS 132 tasks; 3001629376 four-subsets; 22412 midpoint decisions; 124 retained tasks
+PASS 1056 matched-budget and 264 auxiliary rows; all nine paired outcomes; zero undefined
+PASS 66 spanning clusters; 20 fractional/key action differences; all date and phase means
+PASS 528 archived score rows checked
+PASS CPU reproduction: reproduced
+stderr:
+exit: 0
+
+$ python -B decision_gpu/run_cpu.py
+stdout:
+stderr:
+usage: run_cpu.py [-h] [--out OUT]
+run_cpu.py: error: output already exists; choose another name with --out
+exit: 2

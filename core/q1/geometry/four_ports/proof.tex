@@ -1,0 +1,27 @@
+\noindent\textbf{Selecting two of four tied ports.}
+Let $x$ be a probability law on the six edges $e$ of $K_4$, write
+$\bar e$ for the complementary edge, and set $p_i=\sum_{e\ni i}x_e$.
+Let $P_\delta$ impose $\max_i|p_i-1/2|\le\delta$ and put
+$t=\min\{2\delta,1\}$ for $\delta\ge0$. For any finite losses $L_e$
+and either $\operatorname{ext}=\min$ or $\max$,
+\[
+  \operatorname*{ext}_{x\in P_\delta}\sum_e x_eL_e
+  =(1-t)\operatorname*{ext}_e\frac{L_e+L_{\bar e}}{2}
+    +t\operatorname*{ext}_e L_e .
+\]
+\textit{Proof.}
+From each complementary pair remove $\min(x_e,x_{\bar e})$ from
+both edges. If the residual mass is $r$, then $p_i-1/2$ equals
+the residual mass incident to $i$ minus $r/2$. The remaining edges
+intersect pairwise. They share a vertex or form a triangle: an edge
+missing the common vertex of two intersecting edges must join their
+other endpoints. Thus some vertex receives all or none of $r$, so
+$r=2\max_i|p_i-1/2|$, also when $r=0$.
+Hence $P_\delta=(1-t)C+t\Delta$, where $C$ is the convex hull of the
+three equal-weight complementary lotteries and $\Delta$ is the full
+simplex. Indeed, for $r\le t$ one may reserve $1-t$ of the removed
+mass in equal-weight pairs; the converse follows from the
+marginals. Optimizing the two components separately proves the
+formula. The optimizer is unique exactly when each term of positive
+weight has a unique optimal complementary pair or edge, respectively.
+This argument is specific to $k=2$, $n=4$.

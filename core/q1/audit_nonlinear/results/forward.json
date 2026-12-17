@@ -1,0 +1,11 @@
+{
+  "max_log_response_delta": 9.769962616701378e-14,
+  "max_model_delta": 1.1657341758564144e-15,
+  "max_pcg_residual": 4.906353101574723e-13,
+  "max_transfer_delta": 8.586187316694804e-14,
+  "n_coarsening_rows": 39,
+  "n_log_responses": 81744,
+  "n_models": 28,
+  "n_pcgs": 65,
+  "n_unit_checks": 6288
+}

@@ -1,0 +1,40 @@
+\paragraph{What the nonlinear check establishes.}
+The two candidate screens are reflections about the training plane.
+With a homogeneous background their simulated responses differed by at
+most $1.75\times10^{-10}$ in $100\ln|R_1/R_0|$ units on the 776 in-plane
+configurations. We independently reconstructed all 28 conductivity fields
+on the two grids. A tensor solution for the homogeneous reference and
+spectrally preconditioned conjugate gradients for the other states reproduced
+all 88,032 transfer resistances within $2.85\times10^{-13}\,\Omega$.
+The two forward grids (0.5 and 1~m core spacing, upper boundary at 5.5~m)
+differed by 2.53--4.84\% in relative Euclidean norm across the twelve
+nonzero contrasts, using all configurations and the finer solution as
+reference. This checks the discrete calculation, not continuum convergence.
+We also refitted the three templates by iteratively reweighted least
+squares for every clean case and draws 1, 64 and 128 of each noise
+regime (seed 845330). All 2,600 fine-grid selection records agreed,
+including the uniform-subset frequencies.
+
+With two known means, equal priors and independent Gaussian probe errors
+of standard deviation $s$, the likelihood rule has error
+$\frac12\mathrm{erfc}(\|\mu_I-\mu_P\|_2/(\sqrt{8}\,s))$ on the selected
+probes. The fixed linear ranking increased that error by at most 0.054
+percentage points over the optimal subset on the fine grid. Nevertheless,
+the nominal linear and nonlinear $I-P$ response vectors differed by
+17.8--21.9\% across the four directions and two strengths. This comparison
+also changes the upper boundary (0~m for the derivative), grid and screen
+representation. For a strong screen, one ranked probe and $s=3$, the
+known-mean error was 0.0053--0.0318\% across directions. The fitted
+absolute-loss rule identified the generating side in only 77.3--78.9\%
+of trials when averaged over directions within each design.
+Numerically zero Gaussian tail probabilities in the archived table
+reflect underflow, not error-free discrimination.
+
+The centred short body ($x=7$~m) exposed two distinct failures. With
+one probe and no noise, even the better cross-hole endpoint had higher
+mean absolute error than the midpoint (0.733 versus 0.678). In the
+single-hole design the better endpoint attained 0.479, but the selected
+endpoint scored 1.318. The fitted rule lost to both the midpoint and
+$B$ for this body at every budget, including all probes, under all four
+noise regimes on both clean and noisy targets. These static cases test
+transfer of a decision, not plume transport or spatial resolution.

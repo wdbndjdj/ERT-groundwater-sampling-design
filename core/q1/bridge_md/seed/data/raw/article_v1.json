@@ -1,0 +1,3307 @@
+{
+  "doi": "10.15482/USDA.ADC/28849928.v1",
+  "files": [
+    {
+      "computed_md5": "cebf5367a4b4fe32cce44f7825422247",
+      "download_url": "https://ndownloader.figshare.com/files/53936099",
+      "id": 53936099,
+      "name": "1d_pt01.log",
+      "size": 1641,
+      "supplied_md5": "cebf5367a4b4fe32cce44f7825422247"
+    },
+    {
+      "computed_md5": "a5845b297c918b5fcaa2667ab7ef77f4",
+      "download_url": "https://ndownloader.figshare.com/files/53936102",
+      "id": 53936102,
+      "name": "1d_ert_notes.txt",
+      "size": 2051,
+      "supplied_md5": "a5845b297c918b5fcaa2667ab7ef77f4"
+    },
+    {
+      "computed_md5": "358ab649f8d9067fe02c5bc056552671",
+      "download_url": "https://ndownloader.figshare.com/files/53936105",
+      "id": 53936105,
+      "name": "1d_pt1.log",
+      "size": 2130,
+      "supplied_md5": "358ab649f8d9067fe02c5bc056552671"
+    },
+    {
+      "computed_md5": "71c52680510482f3e7f59ca07d786720",
+      "download_url": "https://ndownloader.figshare.com/files/53936108",
+      "id": 53936108,
+      "name": "1d_pt2.log",
+      "size": 459,
+      "supplied_md5": "71c52680510482f3e7f59ca07d786720"
+    },
+    {
+      "computed_md5": "54d5caf9a0a15e0cae20c214a8e08e51",
+      "download_url": "https://ndownloader.figshare.com/files/53936111",
+      "id": 53936111,
+      "name": "1d_pt01.PRO",
+      "size": 6248292,
+      "supplied_md5": "54d5caf9a0a15e0cae20c214a8e08e51"
+    },
+    {
+      "computed_md5": "f7accec3a43a5459a5d7ba5379e87033",
+      "download_url": "https://ndownloader.figshare.com/files/53936114",
+      "id": 53936114,
+      "name": "1d_pt2.PRO",
+      "size": 3692008,
+      "supplied_md5": "f7accec3a43a5459a5d7ba5379e87033"
+    },
+    {
+      "computed_md5": "54d5caf9a0a15e0cae20c214a8e08e51",
+      "download_url": "https://ndownloader.figshare.com/files/53936117",
+      "id": 53936117,
+      "name": "1d_pt1.PRO",
+      "size": 6248292,
+      "supplied_md5": "54d5caf9a0a15e0cae20c214a8e08e51"
+    },
+    {
+      "computed_md5": "d45c625d7c8ea893ec174bb16dc69caf",
+      "download_url": "https://ndownloader.figshare.com/files/53936120",
+      "id": 53936120,
+      "name": "1d_pt3.log",
+      "size": 3060,
+      "supplied_md5": "d45c625d7c8ea893ec174bb16dc69caf"
+    },
+    {
+      "computed_md5": "df3166c8bdf29ef49b42be71fc0e7d57",
+      "download_url": "https://ndownloader.figshare.com/files/53936123",
+      "id": 53936123,
+      "name": "1d_pt4.log",
+      "size": 459,
+      "supplied_md5": "df3166c8bdf29ef49b42be71fc0e7d57"
+    },
+    {
+      "computed_md5": "66fba74ffdfe6843e3af3bac9661dd48",
+      "download_url": "https://ndownloader.figshare.com/files/53936126",
+      "id": 53936126,
+      "name": "1d_pt4.PRO",
+      "size": 28692,
+      "supplied_md5": "66fba74ffdfe6843e3af3bac9661dd48"
+    },
+    {
+      "computed_md5": "d2e91a4c73bfaed96e92c1ed32e0ff5d",
+      "download_url": "https://ndownloader.figshare.com/files/53936129",
+      "id": 53936129,
+      "name": "1d_pt5.log",
+      "size": 459,
+      "supplied_md5": "d2e91a4c73bfaed96e92c1ed32e0ff5d"
+    },
+    {
+      "computed_md5": "5c37a684c92b15622ea830225cb7f983",
+      "download_url": "https://ndownloader.figshare.com/files/53936132",
+      "id": 53936132,
+      "name": "1d_pt5.PRO",
+      "size": 42892,
+      "supplied_md5": "5c37a684c92b15622ea830225cb7f983"
+    },
+    {
+      "computed_md5": "89b2cd0265dfc173fd9ed3b930eb56f6",
+      "download_url": "https://ndownloader.figshare.com/files/53936135",
+      "id": 53936135,
+      "name": "1d_pt3.PRO",
+      "size": 12730876,
+      "supplied_md5": "89b2cd0265dfc173fd9ed3b930eb56f6"
+    },
+    {
+      "computed_md5": "4e134e3501c40a9eea042477b043531d",
+      "download_url": "https://ndownloader.figshare.com/files/53936138",
+      "id": 53936138,
+      "name": "1d_pt6.log",
+      "size": 459,
+      "supplied_md5": "4e134e3501c40a9eea042477b043531d"
+    },
+    {
+      "computed_md5": "0cc29c376e0b1e2b45ad4e56e239c5e8",
+      "download_url": "https://ndownloader.figshare.com/files/53936141",
+      "id": 53936141,
+      "name": "1d_pt6.PRO",
+      "size": 62772,
+      "supplied_md5": "0cc29c376e0b1e2b45ad4e56e239c5e8"
+    },
+    {
+      "computed_md5": "ec2b11f2daa7d98e7d12e14a4f7983d3",
+      "download_url": "https://ndownloader.figshare.com/files/53936144",
+      "id": 53936144,
+      "name": "1d_pt7.log",
+      "size": 918,
+      "supplied_md5": "ec2b11f2daa7d98e7d12e14a4f7983d3"
+    },
+    {
+      "computed_md5": "bc65fd67fa1284e3835ef6dcfd79783f",
+      "download_url": "https://ndownloader.figshare.com/files/53936147",
+      "id": 53936147,
+      "name": "1d_pt7.PRO",
+      "size": 3692292,
+      "supplied_md5": "bc65fd67fa1284e3835ef6dcfd79783f"
+    },
+    {
+      "computed_md5": "3b17c305032c68f2da20d21313802e50",
+      "download_url": "https://ndownloader.figshare.com/files/53936150",
+      "id": 53936150,
+      "name": "mansoor_2007_1d_seq.png",
+      "size": 154014,
+      "supplied_md5": "3b17c305032c68f2da20d21313802e50"
+    },
+    {
+      "computed_md5": "7e03477db101df47748386dd27c1cab5",
+      "download_url": "https://ndownloader.figshare.com/files/53936153",
+      "id": 53936153,
+      "name": "plot_inv_1_dcr_sounding_parametric.ipynb",
+      "size": 13788,
+      "supplied_md5": "7e03477db101df47748386dd27c1cab5"
+    },
+    {
+      "computed_md5": "d994e947679bf93ef41c0d455b861f7b",
+      "download_url": "https://ndownloader.figshare.com/files/53936156",
+      "id": 53936156,
+      "name": "1d_pt3.binx",
+      "size": 162708480,
+      "supplied_md5": "d994e947679bf93ef41c0d455b861f7b"
+    },
+    {
+      "computed_md5": "07d94ebee0d62a634e45a08044926140",
+      "download_url": "https://ndownloader.figshare.com/files/53936159",
+      "id": 53936159,
+      "name": "3D TDIP notes.txt",
+      "size": 1241,
+      "supplied_md5": "07d94ebee0d62a634e45a08044926140"
+    },
+    {
+      "computed_md5": "a48a30f74a22324c0a40ce53d12e514c",
+      "download_url": "https://ndownloader.figshare.com/files/53936162",
+      "id": 53936162,
+      "name": "electrode_loc_fanned.csv",
+      "size": 1144,
+      "supplied_md5": "a48a30f74a22324c0a40ce53d12e514c"
+    },
+    {
+      "computed_md5": "d1598004521469a85b5eeb8b9176a456",
+      "download_url": "https://ndownloader.figshare.com/files/53936165",
+      "id": 53936165,
+      "name": "IP_NR_4ElectrePro.csv",
+      "size": 86554,
+      "supplied_md5": "d1598004521469a85b5eeb8b9176a456"
+    },
+    {
+      "computed_md5": "2a2415756a1e3143e52aeb2add8ce79e",
+      "download_url": "https://ndownloader.figshare.com/files/53936168",
+      "id": 53936168,
+      "name": "TracerIPSyscalv2.csv",
+      "size": 495483,
+      "supplied_md5": "2a2415756a1e3143e52aeb2add8ce79e"
+    },
+    {
+      "computed_md5": "6dfa2aa512c7c5ede0df680f2ee598fd",
+      "download_url": "https://ndownloader.figshare.com/files/53936171",
+      "id": 53936171,
+      "name": "3D tl ERI.txt",
+      "size": 7065,
+      "supplied_md5": "6dfa2aa512c7c5ede0df680f2ee598fd"
+    },
+    {
+      "computed_md5": "a48a30f74a22324c0a40ce53d12e514c",
+      "download_url": "https://ndownloader.figshare.com/files/53936174",
+      "id": 53936174,
+      "name": "electrode_loc_fanned.csv",
+      "size": 1144,
+      "supplied_md5": "a48a30f74a22324c0a40ce53d12e514c"
+    },
+    {
+      "computed_md5": "a4557bf5db1c6f34e7c2c9f795b856b5",
+      "download_url": "https://ndownloader.figshare.com/files/53936177",
+      "id": 53936177,
+      "name": "ERI Electrode position.csv",
+      "size": 2469,
+      "supplied_md5": "a4557bf5db1c6f34e7c2c9f795b856b5"
+    },
+    {
+      "computed_md5": "24c3444ce915b036d7a8a925ea45bef7",
+      "download_url": "https://ndownloader.figshare.com/files/53936180",
+      "id": 53936180,
+      "name": "fanned_NR.sqz",
+      "size": 492408,
+      "supplied_md5": "24c3444ce915b036d7a8a925ea45bef7"
+    },
+    {
+      "computed_md5": "96a877d8218b4c411d9507aafc1cca63",
+      "download_url": "https://ndownloader.figshare.com/files/53936183",
+      "id": 53936183,
+      "name": "t01.csv",
+      "size": 568613,
+      "supplied_md5": "96a877d8218b4c411d9507aafc1cca63"
+    },
+    {
+      "computed_md5": "fe65f3d6e87c9e78d079a658a51edc7c",
+      "download_url": "https://ndownloader.figshare.com/files/53936186",
+      "id": 53936186,
+      "name": "t02.csv",
+      "size": 505094,
+      "supplied_md5": "fe65f3d6e87c9e78d079a658a51edc7c"
+    },
+    {
+      "computed_md5": "d56a8f297f66e8d14c4c982820627e35",
+      "download_url": "https://ndownloader.figshare.com/files/53936189",
+      "id": 53936189,
+      "name": "t03.csv",
+      "size": 505251,
+      "supplied_md5": "d56a8f297f66e8d14c4c982820627e35"
+    },
+    {
+      "computed_md5": "d2f722654c0c885f9fef86f0184d935a",
+      "download_url": "https://ndownloader.figshare.com/files/53936192",
+      "id": 53936192,
+      "name": "t04.csv",
+      "size": 505219,
+      "supplied_md5": "d2f722654c0c885f9fef86f0184d935a"
+    },
+    {
+      "computed_md5": "c3caa71dfd3101a5b7f9b39a7beae573",
+      "download_url": "https://ndownloader.figshare.com/files/53936195",
+      "id": 53936195,
+      "name": "t05.csv",
+      "size": 503612,
+      "supplied_md5": "c3caa71dfd3101a5b7f9b39a7beae573"
+    },
+    {
+      "computed_md5": "59bbf19e83bda579fefe7ffc70984ed9",
+      "download_url": "https://ndownloader.figshare.com/files/53936198",
+      "id": 53936198,
+      "name": "t06.csv",
+      "size": 500242,
+      "supplied_md5": "59bbf19e83bda579fefe7ffc70984ed9"
+    },
+    {
+      "computed_md5": "1e61f6806a0c9f3f323b541433132215",
+      "download_url": "https://ndownloader.figshare.com/files/53936201",
+      "id": 53936201,
+      "name": "t07.csv",
+      "size": 563582,
+      "supplied_md5": "1e61f6806a0c9f3f323b541433132215"
+    },
+    {
+      "computed_md5": "22ba2a9be3b39c2043628b054165db8d",
+      "download_url": "https://ndownloader.figshare.com/files/53936204",
+      "id": 53936204,
+      "name": "t08.csv",
+      "size": 533537,
+      "supplied_md5": "22ba2a9be3b39c2043628b054165db8d"
+    },
+    {
+      "computed_md5": "6faf22e2ad3019f73fe603b0bc4196a4",
+      "download_url": "https://ndownloader.figshare.com/files/53936207",
+      "id": 53936207,
+      "name": "t09.csv",
+      "size": 534030,
+      "supplied_md5": "6faf22e2ad3019f73fe603b0bc4196a4"
+    },
+    {
+      "computed_md5": "e774c41adca30f19f1942e2105e402c7",
+      "download_url": "https://ndownloader.figshare.com/files/53936210",
+      "id": 53936210,
+      "name": "t10.csv",
+      "size": 534123,
+      "supplied_md5": "e774c41adca30f19f1942e2105e402c7"
+    },
+    {
+      "computed_md5": "c3ba9ed651e203aecebc96e2cc20e9a6",
+      "download_url": "https://ndownloader.figshare.com/files/53936213",
+      "id": 53936213,
+      "name": "t11.csv",
+      "size": 527575,
+      "supplied_md5": "c3ba9ed651e203aecebc96e2cc20e9a6"
+    },
+    {
+      "computed_md5": "625592e825200ca72ab5bd9945bb566e",
+      "download_url": "https://ndownloader.figshare.com/files/53936216",
+      "id": 53936216,
+      "name": "t12.csv",
+      "size": 522930,
+      "supplied_md5": "625592e825200ca72ab5bd9945bb566e"
+    },
+    {
+      "computed_md5": "ebbc43f38ef8b7e9a73325d92d8ff587",
+      "download_url": "https://ndownloader.figshare.com/files/53936219",
+      "id": 53936219,
+      "name": "t13.csv",
+      "size": 522749,
+      "supplied_md5": "ebbc43f38ef8b7e9a73325d92d8ff587"
+    },
+    {
+      "computed_md5": "d4ef16cb6e8f03142e04877778810287",
+      "download_url": "https://ndownloader.figshare.com/files/53936222",
+      "id": 53936222,
+      "name": "t14.csv",
+      "size": 574281,
+      "supplied_md5": "d4ef16cb6e8f03142e04877778810287"
+    },
+    {
+      "computed_md5": "69e714f2553613b7a79220a895163fd9",
+      "download_url": "https://ndownloader.figshare.com/files/53936225",
+      "id": 53936225,
+      "name": "t15.csv",
+      "size": 477101,
+      "supplied_md5": "69e714f2553613b7a79220a895163fd9"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936324",
+      "id": 53936324,
+      "name": "DAT_0098_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "035bd9af2f722dde2bf6be33b15de475",
+      "download_url": "https://ndownloader.figshare.com/files/53936327",
+      "id": 53936327,
+      "name": "DAT_0098_A1.cor",
+      "size": 16587,
+      "supplied_md5": "035bd9af2f722dde2bf6be33b15de475"
+    },
+    {
+      "computed_md5": "74ba15b6dedfc891ebe29fd539f55a72",
+      "download_url": "https://ndownloader.figshare.com/files/53936330",
+      "id": 53936330,
+      "name": "0094_A.csv",
+      "size": 3117,
+      "supplied_md5": "74ba15b6dedfc891ebe29fd539f55a72"
+    },
+    {
+      "computed_md5": "811da670492ca246dc3d0421b64b5cb5",
+      "download_url": "https://ndownloader.figshare.com/files/53936333",
+      "id": 53936333,
+      "name": "DAT_0098_A1.rad",
+      "size": 769,
+      "supplied_md5": "811da670492ca246dc3d0421b64b5cb5"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936336",
+      "id": 53936336,
+      "name": "DAT_0094_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "5bd9ff4aa71d34498cd856236286c9da",
+      "download_url": "https://ndownloader.figshare.com/files/53936339",
+      "id": 53936339,
+      "name": "0099_A.csv",
+      "size": 15167,
+      "supplied_md5": "5bd9ff4aa71d34498cd856236286c9da"
+    },
+    {
+      "computed_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10",
+      "download_url": "https://ndownloader.figshare.com/files/53936342",
+      "id": 53936342,
+      "name": "DAT_0094_A1.add",
+      "size": 348,
+      "supplied_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936345",
+      "id": 53936345,
+      "name": "DAT_0099_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "b21fa538a74a562ec620d5fc6a7017e8",
+      "download_url": "https://ndownloader.figshare.com/files/53936348",
+      "id": 53936348,
+      "name": "DAT_0101_A1.rad",
+      "size": 769,
+      "supplied_md5": "b21fa538a74a562ec620d5fc6a7017e8"
+    },
+    {
+      "computed_md5": "e89f0f16f50d614015fc049dc5b416ed",
+      "download_url": "https://ndownloader.figshare.com/files/53936351",
+      "id": 53936351,
+      "name": "0092_A.csv",
+      "size": 12788,
+      "supplied_md5": "e89f0f16f50d614015fc049dc5b416ed"
+    },
+    {
+      "computed_md5": "ce4580e17251d5209e76b821f5ec0956",
+      "download_url": "https://ndownloader.figshare.com/files/53936354",
+      "id": 53936354,
+      "name": "0098_A.csv",
+      "size": 12097,
+      "supplied_md5": "ce4580e17251d5209e76b821f5ec0956"
+    },
+    {
+      "computed_md5": "d5aa0c18714021f2d5070a1d5f719b7f",
+      "download_url": "https://ndownloader.figshare.com/files/53936357",
+      "id": 53936357,
+      "name": "DAT_0094_A1.cor",
+      "size": 4248,
+      "supplied_md5": "d5aa0c18714021f2d5070a1d5f719b7f"
+    },
+    {
+      "computed_md5": "70b2b6f4fa6d64939d9f9bc8ee72909a",
+      "download_url": "https://ndownloader.figshare.com/files/53936360",
+      "id": 53936360,
+      "name": "DAT_0094_A1.rad",
+      "size": 768,
+      "supplied_md5": "70b2b6f4fa6d64939d9f9bc8ee72909a"
+    },
+    {
+      "computed_md5": "7a3145c230281f8c020688f9f594f74a",
+      "download_url": "https://ndownloader.figshare.com/files/53936363",
+      "id": 53936363,
+      "name": "0097_A.csv",
+      "size": 11623,
+      "supplied_md5": "7a3145c230281f8c020688f9f594f74a"
+    },
+    {
+      "computed_md5": "33326836bb3bdbaef038a0e130a5b398",
+      "download_url": "https://ndownloader.figshare.com/files/53936366",
+      "id": 53936366,
+      "name": "0088_A.csv",
+      "size": 4834,
+      "supplied_md5": "33326836bb3bdbaef038a0e130a5b398"
+    },
+    {
+      "computed_md5": "fa9a875cc6356dbe8d1fd111db300688",
+      "download_url": "https://ndownloader.figshare.com/files/53936369",
+      "id": 53936369,
+      "name": "0095_A.csv",
+      "size": 3305,
+      "supplied_md5": "fa9a875cc6356dbe8d1fd111db300688"
+    },
+    {
+      "computed_md5": "564e76691576f33d6e01074c85dec070",
+      "download_url": "https://ndownloader.figshare.com/files/53936372",
+      "id": 53936372,
+      "name": "0089_A.csv",
+      "size": 4171,
+      "supplied_md5": "564e76691576f33d6e01074c85dec070"
+    },
+    {
+      "computed_md5": "e52a46f3a57284b68a557294f8c4667f",
+      "download_url": "https://ndownloader.figshare.com/files/53936375",
+      "id": 53936375,
+      "name": "0096_A.csv",
+      "size": 3809,
+      "supplied_md5": "e52a46f3a57284b68a557294f8c4667f"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936378",
+      "id": 53936378,
+      "name": "DAT_0098_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "3e142075a0e6f5e0a166ef8a2952e344",
+      "download_url": "https://ndownloader.figshare.com/files/53936381",
+      "id": 53936381,
+      "name": "DAT_0101_A1.cor",
+      "size": 17981,
+      "supplied_md5": "3e142075a0e6f5e0a166ef8a2952e344"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936384",
+      "id": 53936384,
+      "name": "DAT_0101_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "f41e887957a83f41e7df6d40767a852b",
+      "download_url": "https://ndownloader.figshare.com/files/53936387",
+      "id": 53936387,
+      "name": "0093_A.csv",
+      "size": 8254,
+      "supplied_md5": "f41e887957a83f41e7df6d40767a852b"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936390",
+      "id": 53936390,
+      "name": "DAT_0099_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "2e9f2efcec84d5728d6925e9facf9d53",
+      "download_url": "https://ndownloader.figshare.com/files/53936393",
+      "id": 53936393,
+      "name": "DAT_0099_A1.cor",
+      "size": 20844,
+      "supplied_md5": "2e9f2efcec84d5728d6925e9facf9d53"
+    },
+    {
+      "computed_md5": "9cca48ac8f8ab48fc13529e848b40000",
+      "download_url": "https://ndownloader.figshare.com/files/53936396",
+      "id": 53936396,
+      "name": "GPR notes.txt",
+      "size": 201,
+      "supplied_md5": "9cca48ac8f8ab48fc13529e848b40000"
+    },
+    {
+      "computed_md5": "c01e1e3114f40a6c2e0989899cac30ee",
+      "download_url": "https://ndownloader.figshare.com/files/53936399",
+      "id": 53936399,
+      "name": "DAT_0099_A1.rad",
+      "size": 769,
+      "supplied_md5": "c01e1e3114f40a6c2e0989899cac30ee"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936402",
+      "id": 53936402,
+      "name": "DAT_0101_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "8357df1145a580cb494a6c2d384d05bc",
+      "download_url": "https://ndownloader.figshare.com/files/53936405",
+      "id": 53936405,
+      "name": "0090_A.csv",
+      "size": 5958,
+      "supplied_md5": "8357df1145a580cb494a6c2d384d05bc"
+    },
+    {
+      "computed_md5": "c3a2784bfd3340dfce3f4c879c03c7c1",
+      "download_url": "https://ndownloader.figshare.com/files/53936408",
+      "id": 53936408,
+      "name": "0091_A.csv",
+      "size": 1062,
+      "supplied_md5": "c3a2784bfd3340dfce3f4c879c03c7c1"
+    },
+    {
+      "computed_md5": "a677a11566ff9584065d4b5ad2dcd7ae",
+      "download_url": "https://ndownloader.figshare.com/files/53936411",
+      "id": 53936411,
+      "name": "0102_A.csv",
+      "size": 14013,
+      "supplied_md5": "a677a11566ff9584065d4b5ad2dcd7ae"
+    },
+    {
+      "computed_md5": "293f1a1c7dcea4c4b1f01ed99ec69bc2",
+      "download_url": "https://ndownloader.figshare.com/files/53936414",
+      "id": 53936414,
+      "name": "0101_A.csv",
+      "size": 13136,
+      "supplied_md5": "293f1a1c7dcea4c4b1f01ed99ec69bc2"
+    },
+    {
+      "computed_md5": "25f66bd6c75e934216ecd09fed6fd4ac",
+      "download_url": "https://ndownloader.figshare.com/files/53936417",
+      "id": 53936417,
+      "name": "0103_A.csv",
+      "size": 3141,
+      "supplied_md5": "25f66bd6c75e934216ecd09fed6fd4ac"
+    },
+    {
+      "computed_md5": "0538cd898b87d6a9ab28105d98259f51",
+      "download_url": "https://ndownloader.figshare.com/files/53936420",
+      "id": 53936420,
+      "name": "0105_A.csv",
+      "size": 9122,
+      "supplied_md5": "0538cd898b87d6a9ab28105d98259f51"
+    },
+    {
+      "computed_md5": "182aa446136b38f89a2892fbd87c22a4",
+      "download_url": "https://ndownloader.figshare.com/files/53936423",
+      "id": 53936423,
+      "name": "0107_A.csv",
+      "size": 2618,
+      "supplied_md5": "182aa446136b38f89a2892fbd87c22a4"
+    },
+    {
+      "computed_md5": "a141454e9d0b621d826945462d5fccd0",
+      "download_url": "https://ndownloader.figshare.com/files/53936426",
+      "id": 53936426,
+      "name": "0115_A.csv",
+      "size": 8801,
+      "supplied_md5": "a141454e9d0b621d826945462d5fccd0"
+    },
+    {
+      "computed_md5": "7d9e600bb9440e9ba4f4c1713b90eb64",
+      "download_url": "https://ndownloader.figshare.com/files/53936429",
+      "id": 53936429,
+      "name": "0114_A.csv",
+      "size": 15119,
+      "supplied_md5": "7d9e600bb9440e9ba4f4c1713b90eb64"
+    },
+    {
+      "computed_md5": "02b5e3afce41cf0d0640b51daaddca3a",
+      "download_url": "https://ndownloader.figshare.com/files/53936432",
+      "id": 53936432,
+      "name": "0117_A.csv",
+      "size": 14612,
+      "supplied_md5": "02b5e3afce41cf0d0640b51daaddca3a"
+    },
+    {
+      "computed_md5": "2507fbbeaf87e53496b6c4ccc62cb53b",
+      "download_url": "https://ndownloader.figshare.com/files/53936435",
+      "id": 53936435,
+      "name": "0111_A.csv",
+      "size": 5829,
+      "supplied_md5": "2507fbbeaf87e53496b6c4ccc62cb53b"
+    },
+    {
+      "computed_md5": "8f0826fc0616d57a71282574a2619424",
+      "download_url": "https://ndownloader.figshare.com/files/53936438",
+      "id": 53936438,
+      "name": "0108_A.csv",
+      "size": 4299,
+      "supplied_md5": "8f0826fc0616d57a71282574a2619424"
+    },
+    {
+      "computed_md5": "ae13df78e9f3669f5271b91e7b61a7af",
+      "download_url": "https://ndownloader.figshare.com/files/53936441",
+      "id": 53936441,
+      "name": "0106_A.csv",
+      "size": 653,
+      "supplied_md5": "ae13df78e9f3669f5271b91e7b61a7af"
+    },
+    {
+      "computed_md5": "5ccdcf7f25a6390b5817c2cf8873d190",
+      "download_url": "https://ndownloader.figshare.com/files/53936444",
+      "id": 53936444,
+      "name": "0112_A.csv",
+      "size": 14412,
+      "supplied_md5": "5ccdcf7f25a6390b5817c2cf8873d190"
+    },
+    {
+      "computed_md5": "b44e6d0076a28add1e2a64a79bade828",
+      "download_url": "https://ndownloader.figshare.com/files/53936447",
+      "id": 53936447,
+      "name": "0118_A.csv",
+      "size": 4427,
+      "supplied_md5": "b44e6d0076a28add1e2a64a79bade828"
+    },
+    {
+      "computed_md5": "813df96fc515a0274d0feccca9c73130",
+      "download_url": "https://ndownloader.figshare.com/files/53936450",
+      "id": 53936450,
+      "name": "0113_A.csv",
+      "size": 13531,
+      "supplied_md5": "813df96fc515a0274d0feccca9c73130"
+    },
+    {
+      "computed_md5": "6238211476f48962f391f6b9f2394148",
+      "download_url": "https://ndownloader.figshare.com/files/53936453",
+      "id": 53936453,
+      "name": "0116_A.csv",
+      "size": 8554,
+      "supplied_md5": "6238211476f48962f391f6b9f2394148"
+    },
+    {
+      "computed_md5": "02935483dd3f75c2fe19f16da509f30c",
+      "download_url": "https://ndownloader.figshare.com/files/53936456",
+      "id": 53936456,
+      "name": "0119_A.csv",
+      "size": 4019,
+      "supplied_md5": "02935483dd3f75c2fe19f16da509f30c"
+    },
+    {
+      "computed_md5": "d3e6a8a26756e92e81465ff4e70682b5",
+      "download_url": "https://ndownloader.figshare.com/files/53936459",
+      "id": 53936459,
+      "name": "0120_A.csv",
+      "size": 12685,
+      "supplied_md5": "d3e6a8a26756e92e81465ff4e70682b5"
+    },
+    {
+      "computed_md5": "5a6ae6c9bab0d32e9fc6beb089d9a719",
+      "download_url": "https://ndownloader.figshare.com/files/53936462",
+      "id": 53936462,
+      "name": "0121_A.csv",
+      "size": 11215,
+      "supplied_md5": "5a6ae6c9bab0d32e9fc6beb089d9a719"
+    },
+    {
+      "computed_md5": "a5d3f5c520f6353144cf52b17b387378",
+      "download_url": "https://ndownloader.figshare.com/files/53936465",
+      "id": 53936465,
+      "name": "0124_A.csv",
+      "size": 19164,
+      "supplied_md5": "a5d3f5c520f6353144cf52b17b387378"
+    },
+    {
+      "computed_md5": "768ebce251b43efe68596bbc36bd6833",
+      "download_url": "https://ndownloader.figshare.com/files/53936468",
+      "id": 53936468,
+      "name": "0123_A.csv",
+      "size": 16216,
+      "supplied_md5": "768ebce251b43efe68596bbc36bd6833"
+    },
+    {
+      "computed_md5": "967eaa3198386603e7807aeaad4c39cc",
+      "download_url": "https://ndownloader.figshare.com/files/53936471",
+      "id": 53936471,
+      "name": "0122_A.csv",
+      "size": 12152,
+      "supplied_md5": "967eaa3198386603e7807aeaad4c39cc"
+    },
+    {
+      "computed_md5": "7e0e7584d9711c8286d20d6092c407fa",
+      "download_url": "https://ndownloader.figshare.com/files/53936474",
+      "id": 53936474,
+      "name": "0125_A.csv",
+      "size": 20966,
+      "supplied_md5": "7e0e7584d9711c8286d20d6092c407fa"
+    },
+    {
+      "computed_md5": "c74f712857d5502824cdc5ef212fb273",
+      "download_url": "https://ndownloader.figshare.com/files/53936477",
+      "id": 53936477,
+      "name": "0126_A.csv",
+      "size": 22625,
+      "supplied_md5": "c74f712857d5502824cdc5ef212fb273"
+    },
+    {
+      "computed_md5": "6507b88a297106a0fa79cc2e092a7e8e",
+      "download_url": "https://ndownloader.figshare.com/files/53936480",
+      "id": 53936480,
+      "name": "0127_A.csv",
+      "size": 20577,
+      "supplied_md5": "6507b88a297106a0fa79cc2e092a7e8e"
+    },
+    {
+      "computed_md5": "929b54f5c340feb50af720c84ad5e705",
+      "download_url": "https://ndownloader.figshare.com/files/53936486",
+      "id": 53936486,
+      "name": "0128_A.csv",
+      "size": 17700,
+      "supplied_md5": "929b54f5c340feb50af720c84ad5e705"
+    },
+    {
+      "computed_md5": "bab7a456ed931dcc6c17ef0c93264512",
+      "download_url": "https://ndownloader.figshare.com/files/53936489",
+      "id": 53936489,
+      "name": "0129_A.csv",
+      "size": 19326,
+      "supplied_md5": "bab7a456ed931dcc6c17ef0c93264512"
+    },
+    {
+      "computed_md5": "e341d42bf855f4bb895f86bd6fb2b04d",
+      "download_url": "https://ndownloader.figshare.com/files/53936492",
+      "id": 53936492,
+      "name": "0131_A.csv",
+      "size": 23306,
+      "supplied_md5": "e341d42bf855f4bb895f86bd6fb2b04d"
+    },
+    {
+      "computed_md5": "fcf2517e39351d27c8d8e06374680e94",
+      "download_url": "https://ndownloader.figshare.com/files/53936495",
+      "id": 53936495,
+      "name": "0130_A.csv",
+      "size": 18778,
+      "supplied_md5": "fcf2517e39351d27c8d8e06374680e94"
+    },
+    {
+      "computed_md5": "bc163f519bfd7d4fe5d2e6232ef6e318",
+      "download_url": "https://ndownloader.figshare.com/files/53936498",
+      "id": 53936498,
+      "name": "Parallel2GW_2lines.png",
+      "size": 2357102,
+      "supplied_md5": "bc163f519bfd7d4fe5d2e6232ef6e318"
+    },
+    {
+      "computed_md5": "776372cb7e01f43249e99a6fb0d3f488",
+      "download_url": "https://ndownloader.figshare.com/files/53936501",
+      "id": 53936501,
+      "name": "0132_A.csv",
+      "size": 18028,
+      "supplied_md5": "776372cb7e01f43249e99a6fb0d3f488"
+    },
+    {
+      "computed_md5": "f97ec1c25cd121f43c8b06e14ad06986",
+      "download_url": "https://ndownloader.figshare.com/files/53936504",
+      "id": 53936504,
+      "name": "DAT_0088_A1.add",
+      "size": 347,
+      "supplied_md5": "f97ec1c25cd121f43c8b06e14ad06986"
+    },
+    {
+      "computed_md5": "c64c646d1980593e8cff443ba713bf69",
+      "download_url": "https://ndownloader.figshare.com/files/53936507",
+      "id": 53936507,
+      "name": "Parallel2GW_3lines.png",
+      "size": 2296535,
+      "supplied_md5": "c64c646d1980593e8cff443ba713bf69"
+    },
+    {
+      "computed_md5": "558bdb0351bb77ac1c214ecd5fc554bf",
+      "download_url": "https://ndownloader.figshare.com/files/53936510",
+      "id": 53936510,
+      "name": "DAT_0088_A1.cor",
+      "size": 6641,
+      "supplied_md5": "558bdb0351bb77ac1c214ecd5fc554bf"
+    },
+    {
+      "computed_md5": "f08c6f7bdc6f18018293b4c7218977cc",
+      "download_url": "https://ndownloader.figshare.com/files/53936513",
+      "id": 53936513,
+      "name": "Parallel2GW_3linesv2.png",
+      "size": 2363302,
+      "supplied_md5": "f08c6f7bdc6f18018293b4c7218977cc"
+    },
+    {
+      "computed_md5": "7188dd055198aab4dcc9157a9bf5702f",
+      "download_url": "https://ndownloader.figshare.com/files/53936516",
+      "id": 53936516,
+      "name": "DAT_0088_A1.rad",
+      "size": 768,
+      "supplied_md5": "7188dd055198aab4dcc9157a9bf5702f"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936519",
+      "id": 53936519,
+      "name": "DAT_0088_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "92e313e35269eee29c3334c2d4320b23",
+      "download_url": "https://ndownloader.figshare.com/files/53936522",
+      "id": 53936522,
+      "name": "Parallel2GW_3linesv4.png",
+      "size": 2406027,
+      "supplied_md5": "92e313e35269eee29c3334c2d4320b23"
+    },
+    {
+      "computed_md5": "5bb44439ad1683064cfae62b3f646e24",
+      "download_url": "https://ndownloader.figshare.com/files/53936525",
+      "id": 53936525,
+      "name": "DAT_0089_A1.cor",
+      "size": 5705,
+      "supplied_md5": "5bb44439ad1683064cfae62b3f646e24"
+    },
+    {
+      "computed_md5": "842faac92388a7b24797b867771ddb31",
+      "download_url": "https://ndownloader.figshare.com/files/53936528",
+      "id": 53936528,
+      "name": "DAT_0089_A1.add",
+      "size": 348,
+      "supplied_md5": "842faac92388a7b24797b867771ddb31"
+    },
+    {
+      "computed_md5": "2e96ad73a47c1c9f801ef3ebb7761750",
+      "download_url": "https://ndownloader.figshare.com/files/53936531",
+      "id": 53936531,
+      "name": "Parallel2GW_3linesv3.png",
+      "size": 2699512,
+      "supplied_md5": "2e96ad73a47c1c9f801ef3ebb7761750"
+    },
+    {
+      "computed_md5": "1f07704f9022823efd0657d5d4546767",
+      "download_url": "https://ndownloader.figshare.com/files/53936534",
+      "id": 53936534,
+      "name": "Parallel2GW_3linesv5.png",
+      "size": 2246652,
+      "supplied_md5": "1f07704f9022823efd0657d5d4546767"
+    },
+    {
+      "computed_md5": "f89be446f8ca5ce7d8eb308cff357ad6",
+      "download_url": "https://ndownloader.figshare.com/files/53936537",
+      "id": 53936537,
+      "name": "DAT_0089_A1.rad",
+      "size": 768,
+      "supplied_md5": "f89be446f8ca5ce7d8eb308cff357ad6"
+    },
+    {
+      "computed_md5": "842faac92388a7b24797b867771ddb31",
+      "download_url": "https://ndownloader.figshare.com/files/53936540",
+      "id": 53936540,
+      "name": "DAT_0090_A1.add",
+      "size": 348,
+      "supplied_md5": "842faac92388a7b24797b867771ddb31"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936543",
+      "id": 53936543,
+      "name": "DAT_0090_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "3fa5ad719b8ce46323cfd09e0899a4f7",
+      "download_url": "https://ndownloader.figshare.com/files/53936546",
+      "id": 53936546,
+      "name": "DAT_0091_A1.cor",
+      "size": 1440,
+      "supplied_md5": "3fa5ad719b8ce46323cfd09e0899a4f7"
+    },
+    {
+      "computed_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10",
+      "download_url": "https://ndownloader.figshare.com/files/53936549",
+      "id": 53936549,
+      "name": "DAT_0093_A1.add",
+      "size": 348,
+      "supplied_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10"
+    },
+    {
+      "computed_md5": "842faac92388a7b24797b867771ddb31",
+      "download_url": "https://ndownloader.figshare.com/files/53936552",
+      "id": 53936552,
+      "name": "DAT_0091_A1.add",
+      "size": 348,
+      "supplied_md5": "842faac92388a7b24797b867771ddb31"
+    },
+    {
+      "computed_md5": "f22951215b5f2163714a152b7c61d34a",
+      "download_url": "https://ndownloader.figshare.com/files/53936555",
+      "id": 53936555,
+      "name": "DAT_0090_A1.rad",
+      "size": 765,
+      "supplied_md5": "f22951215b5f2163714a152b7c61d34a"
+    },
+    {
+      "computed_md5": "8020157c4464d6c6ecefa2cef3fa3fb2",
+      "download_url": "https://ndownloader.figshare.com/files/53936558",
+      "id": 53936558,
+      "name": "DAT_0090_A1.cor",
+      "size": 8192,
+      "supplied_md5": "8020157c4464d6c6ecefa2cef3fa3fb2"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936561",
+      "id": 53936561,
+      "name": "DAT_0089_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936564",
+      "id": 53936564,
+      "name": "DAT_0093_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "70b2b6f4fa6d64939d9f9bc8ee72909a",
+      "download_url": "https://ndownloader.figshare.com/files/53936567",
+      "id": 53936567,
+      "name": "DAT_0094_A1.rad",
+      "size": 768,
+      "supplied_md5": "70b2b6f4fa6d64939d9f9bc8ee72909a"
+    },
+    {
+      "computed_md5": "d5aa0c18714021f2d5070a1d5f719b7f",
+      "download_url": "https://ndownloader.figshare.com/files/53936570",
+      "id": 53936570,
+      "name": "DAT_0094_A1.cor",
+      "size": 4248,
+      "supplied_md5": "d5aa0c18714021f2d5070a1d5f719b7f"
+    },
+    {
+      "computed_md5": "8a7731dae9aceefedb9f704c244ce99e",
+      "download_url": "https://ndownloader.figshare.com/files/53936573",
+      "id": 53936573,
+      "name": "DAT_0093_A1.rad",
+      "size": 768,
+      "supplied_md5": "8a7731dae9aceefedb9f704c244ce99e"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936576",
+      "id": 53936576,
+      "name": "DAT_0091_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "5c728db8b696fadedad2a082a955d5cd",
+      "download_url": "https://ndownloader.figshare.com/files/53936579",
+      "id": 53936579,
+      "name": "DAT_0089_A1.rd3",
+      "size": 3777600,
+      "supplied_md5": "5c728db8b696fadedad2a082a955d5cd"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936582",
+      "id": 53936582,
+      "name": "DAT_0092_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "1a56e08eaf4fb16aec30232cb9763956",
+      "download_url": "https://ndownloader.figshare.com/files/53936585",
+      "id": 53936585,
+      "name": "DAT_0091_A1.rad",
+      "size": 767,
+      "supplied_md5": "1a56e08eaf4fb16aec30232cb9763956"
+    },
+    {
+      "computed_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10",
+      "download_url": "https://ndownloader.figshare.com/files/53936588",
+      "id": 53936588,
+      "name": "DAT_0092_A1.add",
+      "size": 348,
+      "supplied_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10"
+    },
+    {
+      "computed_md5": "be63edcbc149af88fa7abaa85fb609f4",
+      "download_url": "https://ndownloader.figshare.com/files/53936591",
+      "id": 53936591,
+      "name": "DAT_0091_A1.rd3",
+      "size": 649200,
+      "supplied_md5": "be63edcbc149af88fa7abaa85fb609f4"
+    },
+    {
+      "computed_md5": "d0c5fa435370ced3847c1a9f42200052",
+      "download_url": "https://ndownloader.figshare.com/files/53936594",
+      "id": 53936594,
+      "name": "DAT_0093_A1.cor",
+      "size": 11312,
+      "supplied_md5": "d0c5fa435370ced3847c1a9f42200052"
+    },
+    {
+      "computed_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10",
+      "download_url": "https://ndownloader.figshare.com/files/53936597",
+      "id": 53936597,
+      "name": "DAT_0094_A1.add",
+      "size": 348,
+      "supplied_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10"
+    },
+    {
+      "computed_md5": "064c8466c953dd6a8ca5426c71f91bda",
+      "download_url": "https://ndownloader.figshare.com/files/53936600",
+      "id": 53936600,
+      "name": "DAT_0092_A1.cor",
+      "size": 17533,
+      "supplied_md5": "064c8466c953dd6a8ca5426c71f91bda"
+    },
+    {
+      "computed_md5": "dc84cc4ca82049ceb7af4b1f60310c52",
+      "download_url": "https://ndownloader.figshare.com/files/53936603",
+      "id": 53936603,
+      "name": "DAT_0094_A1.rd3",
+      "size": 4406400,
+      "supplied_md5": "dc84cc4ca82049ceb7af4b1f60310c52"
+    },
+    {
+      "computed_md5": "e5e294c273a280629351f1204c9d1d38",
+      "download_url": "https://ndownloader.figshare.com/files/53936606",
+      "id": 53936606,
+      "name": "DAT_0088_A1.rd3",
+      "size": 2299200,
+      "supplied_md5": "e5e294c273a280629351f1204c9d1d38"
+    },
+    {
+      "computed_md5": "503e75b67d23203ab636788bc4547675",
+      "download_url": "https://ndownloader.figshare.com/files/53936609",
+      "id": 53936609,
+      "name": "DAT_0092_A1.rad",
+      "size": 768,
+      "supplied_md5": "503e75b67d23203ab636788bc4547675"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936612",
+      "id": 53936612,
+      "name": "DAT_0094_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10",
+      "download_url": "https://ndownloader.figshare.com/files/53936615",
+      "id": 53936615,
+      "name": "DAT_0095_A1.add",
+      "size": 348,
+      "supplied_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10"
+    },
+    {
+      "computed_md5": "2bf94fc0166ee9e0b4f29e6458cea05a",
+      "download_url": "https://ndownloader.figshare.com/files/53936618",
+      "id": 53936618,
+      "name": "DAT_0095_A1.cor",
+      "size": 4526,
+      "supplied_md5": "2bf94fc0166ee9e0b4f29e6458cea05a"
+    },
+    {
+      "computed_md5": "238683c46fa4d239b2844c2a196ba5ed",
+      "download_url": "https://ndownloader.figshare.com/files/53936621",
+      "id": 53936621,
+      "name": "DAT_0095_A1.rad",
+      "size": 768,
+      "supplied_md5": "238683c46fa4d239b2844c2a196ba5ed"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936624",
+      "id": 53936624,
+      "name": "DAT_0095_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10",
+      "download_url": "https://ndownloader.figshare.com/files/53936627",
+      "id": 53936627,
+      "name": "DAT_0096_A1.add",
+      "size": 348,
+      "supplied_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10"
+    },
+    {
+      "computed_md5": "ccac963b059f68d1811b10485034f98e",
+      "download_url": "https://ndownloader.figshare.com/files/53936630",
+      "id": 53936630,
+      "name": "DAT_0096_A1.cor",
+      "size": 5219,
+      "supplied_md5": "ccac963b059f68d1811b10485034f98e"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936633",
+      "id": 53936633,
+      "name": "DAT_0097_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10",
+      "download_url": "https://ndownloader.figshare.com/files/53936636",
+      "id": 53936636,
+      "name": "DAT_0097_A1.add",
+      "size": 348,
+      "supplied_md5": "7f1d367abda7fe34dbc0d5cd3a02ae10"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936639",
+      "id": 53936639,
+      "name": "DAT_0098_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936642",
+      "id": 53936642,
+      "name": "DAT_0096_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "6909e2379e670d51063f2e5f1029abf2",
+      "download_url": "https://ndownloader.figshare.com/files/53936645",
+      "id": 53936645,
+      "name": "DAT_0097_A1.rad",
+      "size": 769,
+      "supplied_md5": "6909e2379e670d51063f2e5f1029abf2"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936648",
+      "id": 53936648,
+      "name": "DAT_0099_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "ffdb0a9a29c17a033086a8d182838045",
+      "download_url": "https://ndownloader.figshare.com/files/53936651",
+      "id": 53936651,
+      "name": "DAT_0097_A1.cor",
+      "size": 15900,
+      "supplied_md5": "ffdb0a9a29c17a033086a8d182838045"
+    },
+    {
+      "computed_md5": "0bdae06984f156408ccc0bc4132f8c1b",
+      "download_url": "https://ndownloader.figshare.com/files/53936654",
+      "id": 53936654,
+      "name": "DAT_0096_A1.rad",
+      "size": 768,
+      "supplied_md5": "0bdae06984f156408ccc0bc4132f8c1b"
+    },
+    {
+      "computed_md5": "035bd9af2f722dde2bf6be33b15de475",
+      "download_url": "https://ndownloader.figshare.com/files/53936657",
+      "id": 53936657,
+      "name": "DAT_0098_A1.cor",
+      "size": 16587,
+      "supplied_md5": "035bd9af2f722dde2bf6be33b15de475"
+    },
+    {
+      "computed_md5": "811da670492ca246dc3d0421b64b5cb5",
+      "download_url": "https://ndownloader.figshare.com/files/53936660",
+      "id": 53936660,
+      "name": "DAT_0098_A1.rad",
+      "size": 769,
+      "supplied_md5": "811da670492ca246dc3d0421b64b5cb5"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936663",
+      "id": 53936663,
+      "name": "DAT_0098_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "2e9f2efcec84d5728d6925e9facf9d53",
+      "download_url": "https://ndownloader.figshare.com/files/53936666",
+      "id": 53936666,
+      "name": "DAT_0099_A1.cor",
+      "size": 20844,
+      "supplied_md5": "2e9f2efcec84d5728d6925e9facf9d53"
+    },
+    {
+      "computed_md5": "c01e1e3114f40a6c2e0989899cac30ee",
+      "download_url": "https://ndownloader.figshare.com/files/53936669",
+      "id": 53936669,
+      "name": "DAT_0099_A1.rad",
+      "size": 769,
+      "supplied_md5": "c01e1e3114f40a6c2e0989899cac30ee"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936672",
+      "id": 53936672,
+      "name": "DAT_0099_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936675",
+      "id": 53936675,
+      "name": "DAT_0101_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "3e142075a0e6f5e0a166ef8a2952e344",
+      "download_url": "https://ndownloader.figshare.com/files/53936681",
+      "id": 53936681,
+      "name": "DAT_0101_A1.cor",
+      "size": 17981,
+      "supplied_md5": "3e142075a0e6f5e0a166ef8a2952e344"
+    },
+    {
+      "computed_md5": "b21fa538a74a562ec620d5fc6a7017e8",
+      "download_url": "https://ndownloader.figshare.com/files/53936684",
+      "id": 53936684,
+      "name": "DAT_0101_A1.rad",
+      "size": 769,
+      "supplied_md5": "b21fa538a74a562ec620d5fc6a7017e8"
+    },
+    {
+      "computed_md5": "6307c3fde8a3a46947fa9ca9245734d4",
+      "download_url": "https://ndownloader.figshare.com/files/53936687",
+      "id": 53936687,
+      "name": "DAT_0102_A1.rad",
+      "size": 769,
+      "supplied_md5": "6307c3fde8a3a46947fa9ca9245734d4"
+    },
+    {
+      "computed_md5": "0594bd5b28abf2d8338ae2a96add1445",
+      "download_url": "https://ndownloader.figshare.com/files/53936690",
+      "id": 53936690,
+      "name": "DAT_0102_A1.cor",
+      "size": 19190,
+      "supplied_md5": "0594bd5b28abf2d8338ae2a96add1445"
+    },
+    {
+      "computed_md5": "dc982d825b2c13563dcf91beff664582",
+      "download_url": "https://ndownloader.figshare.com/files/53936693",
+      "id": 53936693,
+      "name": "DAT_0103_A1.cor",
+      "size": 4310,
+      "supplied_md5": "dc982d825b2c13563dcf91beff664582"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936696",
+      "id": 53936696,
+      "name": "DAT_0103_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936699",
+      "id": 53936699,
+      "name": "DAT_0102_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936702",
+      "id": 53936702,
+      "name": "DAT_0101_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936705",
+      "id": 53936705,
+      "name": "DAT_0102_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "c2c103b31c0d000fba1164d527f19798",
+      "download_url": "https://ndownloader.figshare.com/files/53936714",
+      "id": 53936714,
+      "name": "DAT_0103_A1.rad",
+      "size": 768,
+      "supplied_md5": "c2c103b31c0d000fba1164d527f19798"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936717",
+      "id": 53936717,
+      "name": "DAT_0103_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936720",
+      "id": 53936720,
+      "name": "DAT_0104_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "1ad9e6b4d17e3303e7d11fecb1d95f98",
+      "download_url": "https://ndownloader.figshare.com/files/53936723",
+      "id": 53936723,
+      "name": "DAT_0104_A1.rd3",
+      "size": 1200,
+      "supplied_md5": "1ad9e6b4d17e3303e7d11fecb1d95f98"
+    },
+    {
+      "computed_md5": "7965edb9d1b8fc47f2d03b57228a319d",
+      "download_url": "https://ndownloader.figshare.com/files/53936726",
+      "id": 53936726,
+      "name": "DAT_0104_A1.rad",
+      "size": 765,
+      "supplied_md5": "7965edb9d1b8fc47f2d03b57228a319d"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936729",
+      "id": 53936729,
+      "name": "DAT_0104_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "a7182bca2d8b68fadfce851d01c7270b",
+      "download_url": "https://ndownloader.figshare.com/files/53936732",
+      "id": 53936732,
+      "name": "DAT_0105_A1.cor",
+      "size": 12492,
+      "supplied_md5": "a7182bca2d8b68fadfce851d01c7270b"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936735",
+      "id": 53936735,
+      "name": "DAT_0105_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936738",
+      "id": 53936738,
+      "name": "DAT_0105_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "fdc62ba03bf20fb1745b2ddc9d9b1f09",
+      "download_url": "https://ndownloader.figshare.com/files/53936741",
+      "id": 53936741,
+      "name": "DAT_0106_A1.cor",
+      "size": 889,
+      "supplied_md5": "fdc62ba03bf20fb1745b2ddc9d9b1f09"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936744",
+      "id": 53936744,
+      "name": "DAT_0107_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936747",
+      "id": 53936747,
+      "name": "DAT_0107_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "c80551f0e193bd4183b552d7cba2020d",
+      "download_url": "https://ndownloader.figshare.com/files/53936750",
+      "id": 53936750,
+      "name": "DAT_0106_A1.rad",
+      "size": 768,
+      "supplied_md5": "c80551f0e193bd4183b552d7cba2020d"
+    },
+    {
+      "computed_md5": "34a5544ebf517927beaf595be19b428d",
+      "download_url": "https://ndownloader.figshare.com/files/53936753",
+      "id": 53936753,
+      "name": "DAT_0105_A1.rad",
+      "size": 768,
+      "supplied_md5": "34a5544ebf517927beaf595be19b428d"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936756",
+      "id": 53936756,
+      "name": "DAT_0108_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "241d77fdbd18676f4b60105fed55daad",
+      "download_url": "https://ndownloader.figshare.com/files/53936759",
+      "id": 53936759,
+      "name": "DAT_0107_A1.cor",
+      "size": 3594,
+      "supplied_md5": "241d77fdbd18676f4b60105fed55daad"
+    },
+    {
+      "computed_md5": "21894317ba52373f02890d8cebc24360",
+      "download_url": "https://ndownloader.figshare.com/files/53936762",
+      "id": 53936762,
+      "name": "DAT_0108_A1.cor",
+      "size": 5891,
+      "supplied_md5": "21894317ba52373f02890d8cebc24360"
+    },
+    {
+      "computed_md5": "df0a4bec2da609b78bbd019831d32e8e",
+      "download_url": "https://ndownloader.figshare.com/files/53936765",
+      "id": 53936765,
+      "name": "DAT_0107_A1.rd3",
+      "size": 2023200,
+      "supplied_md5": "df0a4bec2da609b78bbd019831d32e8e"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936768",
+      "id": 53936768,
+      "name": "DAT_0108_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936771",
+      "id": 53936771,
+      "name": "DAT_0106_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "106860bb6c990127aacc76d2b0efbccf",
+      "download_url": "https://ndownloader.figshare.com/files/53936774",
+      "id": 53936774,
+      "name": "DAT_0107_A1.rad",
+      "size": 768,
+      "supplied_md5": "106860bb6c990127aacc76d2b0efbccf"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936777",
+      "id": 53936777,
+      "name": "DAT_0106_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "bc85798233a7e6b75047abe6d1570bac",
+      "download_url": "https://ndownloader.figshare.com/files/53936780",
+      "id": 53936780,
+      "name": "DAT_0108_A1.rad",
+      "size": 768,
+      "supplied_md5": "bc85798233a7e6b75047abe6d1570bac"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936783",
+      "id": 53936783,
+      "name": "DAT_0111_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "d4942313f2dfb5aff1935b235f332087",
+      "download_url": "https://ndownloader.figshare.com/files/53936786",
+      "id": 53936786,
+      "name": "DAT_0111_A1.cor",
+      "size": 8003,
+      "supplied_md5": "d4942313f2dfb5aff1935b235f332087"
+    },
+    {
+      "computed_md5": "06e01743b14e95ad03c94cdcb5d5975d",
+      "download_url": "https://ndownloader.figshare.com/files/53936789",
+      "id": 53936789,
+      "name": "DAT_0112_A1.rad",
+      "size": 769,
+      "supplied_md5": "06e01743b14e95ad03c94cdcb5d5975d"
+    },
+    {
+      "computed_md5": "50b1c4891cce971f66fbe2bae58723e6",
+      "download_url": "https://ndownloader.figshare.com/files/53936792",
+      "id": 53936792,
+      "name": "DAT_0111_A1.rad",
+      "size": 768,
+      "supplied_md5": "50b1c4891cce971f66fbe2bae58723e6"
+    },
+    {
+      "computed_md5": "46fb4e57e53e30dadc7ebf41bd55bbad",
+      "download_url": "https://ndownloader.figshare.com/files/53936795",
+      "id": 53936795,
+      "name": "DAT_0112_A1.cor",
+      "size": 19765,
+      "supplied_md5": "46fb4e57e53e30dadc7ebf41bd55bbad"
+    },
+    {
+      "computed_md5": "dc84cc4ca82049ceb7af4b1f60310c52",
+      "download_url": "https://ndownloader.figshare.com/files/53936798",
+      "id": 53936798,
+      "name": "DAT_0094_A1.rd3",
+      "size": 4406400,
+      "supplied_md5": "dc84cc4ca82049ceb7af4b1f60310c52"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936801",
+      "id": 53936801,
+      "name": "DAT_0111_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936804",
+      "id": 53936804,
+      "name": "DAT_0112_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "db700cd50f02ae8d490dcbdc35e47e27",
+      "download_url": "https://ndownloader.figshare.com/files/53936807",
+      "id": 53936807,
+      "name": "DAT_0095_A1.rd3",
+      "size": 4503600,
+      "supplied_md5": "db700cd50f02ae8d490dcbdc35e47e27"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936810",
+      "id": 53936810,
+      "name": "DAT_0112_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "ef4d3a9c015af00547e3a7267c9b5a0c",
+      "download_url": "https://ndownloader.figshare.com/files/53936813",
+      "id": 53936813,
+      "name": "DAT_0096_A1.rd3",
+      "size": 4435200,
+      "supplied_md5": "ef4d3a9c015af00547e3a7267c9b5a0c"
+    },
+    {
+      "computed_md5": "11e328fd81624914487d154174b6f578",
+      "download_url": "https://ndownloader.figshare.com/files/53936816",
+      "id": 53936816,
+      "name": "DAT_0113_A1.cor",
+      "size": 18552,
+      "supplied_md5": "11e328fd81624914487d154174b6f578"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936819",
+      "id": 53936819,
+      "name": "DAT_0113_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936822",
+      "id": 53936822,
+      "name": "DAT_0113_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "350f5d6e40a27835637340e0dcc373be",
+      "download_url": "https://ndownloader.figshare.com/files/53936825",
+      "id": 53936825,
+      "name": "DAT_0106_A1.rd3",
+      "size": 3717600,
+      "supplied_md5": "350f5d6e40a27835637340e0dcc373be"
+    },
+    {
+      "computed_md5": "efe1e2d28b77c9662b94a60e4973e251",
+      "download_url": "https://ndownloader.figshare.com/files/53936828",
+      "id": 53936828,
+      "name": "DAT_0113_A1.rad",
+      "size": 769,
+      "supplied_md5": "efe1e2d28b77c9662b94a60e4973e251"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936831",
+      "id": 53936831,
+      "name": "DAT_0114_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "ae2715aa1d693ba47be000088d623b5f",
+      "download_url": "https://ndownloader.figshare.com/files/53936834",
+      "id": 53936834,
+      "name": "DAT_0114_A1.cor",
+      "size": 20700,
+      "supplied_md5": "ae2715aa1d693ba47be000088d623b5f"
+    },
+    {
+      "computed_md5": "971a4f1aa387c56585c4feeb746b32fa",
+      "download_url": "https://ndownloader.figshare.com/files/53936837",
+      "id": 53936837,
+      "name": "DAT_0108_A1.rd3",
+      "size": 3975600,
+      "supplied_md5": "971a4f1aa387c56585c4feeb746b32fa"
+    },
+    {
+      "computed_md5": "c8fe304d5a7adaaf7b5f4c11e8161401",
+      "download_url": "https://ndownloader.figshare.com/files/53936840",
+      "id": 53936840,
+      "name": "DAT_0115_A1.rad",
+      "size": 769,
+      "supplied_md5": "c8fe304d5a7adaaf7b5f4c11e8161401"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936843",
+      "id": 53936843,
+      "name": "DAT_0115_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "e552fa60d7ce9a334b73d1781d77e7b2",
+      "download_url": "https://ndownloader.figshare.com/files/53936846",
+      "id": 53936846,
+      "name": "DAT_0115_A1.add",
+      "size": 348,
+      "supplied_md5": "e552fa60d7ce9a334b73d1781d77e7b2"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936849",
+      "id": 53936849,
+      "name": "DAT_0116_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "0da1b128bfd8e7145f001b0c2095ed17",
+      "download_url": "https://ndownloader.figshare.com/files/53936852",
+      "id": 53936852,
+      "name": "DAT_0114_A1.rad",
+      "size": 769,
+      "supplied_md5": "0da1b128bfd8e7145f001b0c2095ed17"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936855",
+      "id": 53936855,
+      "name": "DAT_0114_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "52b6797e00d7e74d245f536da81a6427",
+      "download_url": "https://ndownloader.figshare.com/files/53936858",
+      "id": 53936858,
+      "name": "DAT_0116_A1.add",
+      "size": 348,
+      "supplied_md5": "52b6797e00d7e74d245f536da81a6427"
+    },
+    {
+      "computed_md5": "cad5a7e4b70325a77beeda82fb771bf5",
+      "download_url": "https://ndownloader.figshare.com/files/53936861",
+      "id": 53936861,
+      "name": "DAT_0116_A1.cor",
+      "size": 11722,
+      "supplied_md5": "cad5a7e4b70325a77beeda82fb771bf5"
+    },
+    {
+      "computed_md5": "52b6797e00d7e74d245f536da81a6427",
+      "download_url": "https://ndownloader.figshare.com/files/53936864",
+      "id": 53936864,
+      "name": "DAT_0117_A1.add",
+      "size": 348,
+      "supplied_md5": "52b6797e00d7e74d245f536da81a6427"
+    },
+    {
+      "computed_md5": "02e97baa516a2117b43d35b428b8fe5a",
+      "download_url": "https://ndownloader.figshare.com/files/53936867",
+      "id": 53936867,
+      "name": "DAT_0115_A1.cor",
+      "size": 12067,
+      "supplied_md5": "02e97baa516a2117b43d35b428b8fe5a"
+    },
+    {
+      "computed_md5": "92d0a957b27e053ec8e0596450b3aded",
+      "download_url": "https://ndownloader.figshare.com/files/53936870",
+      "id": 53936870,
+      "name": "DAT_0117_A1.cor",
+      "size": 20027,
+      "supplied_md5": "92d0a957b27e053ec8e0596450b3aded"
+    },
+    {
+      "computed_md5": "bcb22478fb416ba75016a162a8a13922",
+      "download_url": "https://ndownloader.figshare.com/files/53936873",
+      "id": 53936873,
+      "name": "DAT_0117_A1.rad",
+      "size": 770,
+      "supplied_md5": "bcb22478fb416ba75016a162a8a13922"
+    },
+    {
+      "computed_md5": "7a7f49d3bcad46be7643673c91b6a882",
+      "download_url": "https://ndownloader.figshare.com/files/53936876",
+      "id": 53936876,
+      "name": "DAT_0118_A1.rad",
+      "size": 769,
+      "supplied_md5": "7a7f49d3bcad46be7643673c91b6a882"
+    },
+    {
+      "computed_md5": "dab01b93f014c6fd923a560a897eefd2",
+      "download_url": "https://ndownloader.figshare.com/files/53936879",
+      "id": 53936879,
+      "name": "DAT_0116_A1.rad",
+      "size": 769,
+      "supplied_md5": "dab01b93f014c6fd923a560a897eefd2"
+    },
+    {
+      "computed_md5": "52b6797e00d7e74d245f536da81a6427",
+      "download_url": "https://ndownloader.figshare.com/files/53936882",
+      "id": 53936882,
+      "name": "DAT_0118_A1.add",
+      "size": 348,
+      "supplied_md5": "52b6797e00d7e74d245f536da81a6427"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936885",
+      "id": 53936885,
+      "name": "DAT_0117_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936888",
+      "id": 53936888,
+      "name": "DAT_0118_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "78c44a0db724bd983e3c63717e79be9d",
+      "download_url": "https://ndownloader.figshare.com/files/53936891",
+      "id": 53936891,
+      "name": "DAT_0119_A1.cor",
+      "size": 5500,
+      "supplied_md5": "78c44a0db724bd983e3c63717e79be9d"
+    },
+    {
+      "computed_md5": "1439b6caf46f2fc312add159fbf7503d",
+      "download_url": "https://ndownloader.figshare.com/files/53936894",
+      "id": 53936894,
+      "name": "DAT_0118_A1.cor",
+      "size": 6058,
+      "supplied_md5": "1439b6caf46f2fc312add159fbf7503d"
+    },
+    {
+      "computed_md5": "52b6797e00d7e74d245f536da81a6427",
+      "download_url": "https://ndownloader.figshare.com/files/53936897",
+      "id": 53936897,
+      "name": "DAT_0119_A1.add",
+      "size": 348,
+      "supplied_md5": "52b6797e00d7e74d245f536da81a6427"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936900",
+      "id": 53936900,
+      "name": "DAT_0119_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "36618f8b31c089f3fda799143d5a4d67",
+      "download_url": "https://ndownloader.figshare.com/files/53936903",
+      "id": 53936903,
+      "name": "DAT_0119_A1.rad",
+      "size": 769,
+      "supplied_md5": "36618f8b31c089f3fda799143d5a4d67"
+    },
+    {
+      "computed_md5": "52b6797e00d7e74d245f536da81a6427",
+      "download_url": "https://ndownloader.figshare.com/files/53936906",
+      "id": 53936906,
+      "name": "DAT_0120_A1.add",
+      "size": 348,
+      "supplied_md5": "52b6797e00d7e74d245f536da81a6427"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936909",
+      "id": 53936909,
+      "name": "DAT_0120_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "52b6797e00d7e74d245f536da81a6427",
+      "download_url": "https://ndownloader.figshare.com/files/53936912",
+      "id": 53936912,
+      "name": "DAT_0121_A1.add",
+      "size": 348,
+      "supplied_md5": "52b6797e00d7e74d245f536da81a6427"
+    },
+    {
+      "computed_md5": "5fa692e610de4b59e740e6a9c37269b3",
+      "download_url": "https://ndownloader.figshare.com/files/53936915",
+      "id": 53936915,
+      "name": "DAT_0120_A1.rad",
+      "size": 770,
+      "supplied_md5": "5fa692e610de4b59e740e6a9c37269b3"
+    },
+    {
+      "computed_md5": "2dd01470353a6f1ccf27cc26bb24ea96",
+      "download_url": "https://ndownloader.figshare.com/files/53936918",
+      "id": 53936918,
+      "name": "DAT_0120_A1.cor",
+      "size": 17367,
+      "supplied_md5": "2dd01470353a6f1ccf27cc26bb24ea96"
+    },
+    {
+      "computed_md5": "4d8f279b84c2971f0b509b1d01b71d8d",
+      "download_url": "https://ndownloader.figshare.com/files/53936921",
+      "id": 53936921,
+      "name": "DAT_0121_A1.cor",
+      "size": 15339,
+      "supplied_md5": "4d8f279b84c2971f0b509b1d01b71d8d"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936924",
+      "id": 53936924,
+      "name": "DAT_0121_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "1dbeaaf2036663ffb0fc3c959c36a169",
+      "download_url": "https://ndownloader.figshare.com/files/53936927",
+      "id": 53936927,
+      "name": "DAT_0121_A1.rad",
+      "size": 770,
+      "supplied_md5": "1dbeaaf2036663ffb0fc3c959c36a169"
+    },
+    {
+      "computed_md5": "e9b39d0b7f15acfbc240fb429d078478",
+      "download_url": "https://ndownloader.figshare.com/files/53936930",
+      "id": 53936930,
+      "name": "DAT_0122_A1.add",
+      "size": 347,
+      "supplied_md5": "e9b39d0b7f15acfbc240fb429d078478"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936933",
+      "id": 53936933,
+      "name": "DAT_0122_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "917d18a6e635b2cbd5d636a10f8376e9",
+      "download_url": "https://ndownloader.figshare.com/files/53936936",
+      "id": 53936936,
+      "name": "DAT_0122_A1.cor",
+      "size": 16665,
+      "supplied_md5": "917d18a6e635b2cbd5d636a10f8376e9"
+    },
+    {
+      "computed_md5": "79cd82b0720ffb9b64da23640d7d5763",
+      "download_url": "https://ndownloader.figshare.com/files/53936939",
+      "id": 53936939,
+      "name": "DAT_0122_A1.rad",
+      "size": 770,
+      "supplied_md5": "79cd82b0720ffb9b64da23640d7d5763"
+    },
+    {
+      "computed_md5": "a562ee42bde3e9b190fef4a4c622295a",
+      "download_url": "https://ndownloader.figshare.com/files/53936942",
+      "id": 53936942,
+      "name": "DAT_0123_A1.add",
+      "size": 348,
+      "supplied_md5": "a562ee42bde3e9b190fef4a4c622295a"
+    },
+    {
+      "computed_md5": "0b392aeb7fd04f5917c0568c97e73092",
+      "download_url": "https://ndownloader.figshare.com/files/53936945",
+      "id": 53936945,
+      "name": "DAT_0103_A1.rd3",
+      "size": 5066400,
+      "supplied_md5": "0b392aeb7fd04f5917c0568c97e73092"
+    },
+    {
+      "computed_md5": "357d81317152d5e454a697c4e253e016",
+      "download_url": "https://ndownloader.figshare.com/files/53936948",
+      "id": 53936948,
+      "name": "DAT_0123_A1.cor",
+      "size": 22207,
+      "supplied_md5": "357d81317152d5e454a697c4e253e016"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936951",
+      "id": 53936951,
+      "name": "DAT_0123_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "0f25992b82af77ea05f530e52409ceab",
+      "download_url": "https://ndownloader.figshare.com/files/53936954",
+      "id": 53936954,
+      "name": "DAT_0124_A1.cor",
+      "size": 26239,
+      "supplied_md5": "0f25992b82af77ea05f530e52409ceab"
+    },
+    {
+      "computed_md5": "37b2a750cbefb6ed9b31cda5900160ef",
+      "download_url": "https://ndownloader.figshare.com/files/53936957",
+      "id": 53936957,
+      "name": "DAT_0124_A1.add",
+      "size": 348,
+      "supplied_md5": "37b2a750cbefb6ed9b31cda5900160ef"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936960",
+      "id": 53936960,
+      "name": "DAT_0124_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "25fe32f6045401c9dbbbe70184a26981",
+      "download_url": "https://ndownloader.figshare.com/files/53936963",
+      "id": 53936963,
+      "name": "DAT_0123_A1.rad",
+      "size": 770,
+      "supplied_md5": "25fe32f6045401c9dbbbe70184a26981"
+    },
+    {
+      "computed_md5": "3321067afc85e8c29579f3fa533a5473",
+      "download_url": "https://ndownloader.figshare.com/files/53936966",
+      "id": 53936966,
+      "name": "DAT_0124_A1.rad",
+      "size": 770,
+      "supplied_md5": "3321067afc85e8c29579f3fa533a5473"
+    },
+    {
+      "computed_md5": "0421c4994c10ec5b346acb92644d8e4c",
+      "download_url": "https://ndownloader.figshare.com/files/53936969",
+      "id": 53936969,
+      "name": "DAT_0111_A1.rd3",
+      "size": 4941600,
+      "supplied_md5": "0421c4994c10ec5b346acb92644d8e4c"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936972",
+      "id": 53936972,
+      "name": "DAT_0125_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "20f9fe5e30e9841fa636088f5e42beef",
+      "download_url": "https://ndownloader.figshare.com/files/53936975",
+      "id": 53936975,
+      "name": "DAT_0125_A1.cor",
+      "size": 28714,
+      "supplied_md5": "20f9fe5e30e9841fa636088f5e42beef"
+    },
+    {
+      "computed_md5": "78fa3bf1dad96b4b2e198aed14ec0696",
+      "download_url": "https://ndownloader.figshare.com/files/53936978",
+      "id": 53936978,
+      "name": "DAT_0125_A1.add",
+      "size": 348,
+      "supplied_md5": "78fa3bf1dad96b4b2e198aed14ec0696"
+    },
+    {
+      "computed_md5": "88f8c6da5bd7d06e0b40d90fec55bf78",
+      "download_url": "https://ndownloader.figshare.com/files/53936981",
+      "id": 53936981,
+      "name": "DAT_0125_A1.rad",
+      "size": 770,
+      "supplied_md5": "88f8c6da5bd7d06e0b40d90fec55bf78"
+    },
+    {
+      "computed_md5": "78fa3bf1dad96b4b2e198aed14ec0696",
+      "download_url": "https://ndownloader.figshare.com/files/53936984",
+      "id": 53936984,
+      "name": "DAT_0126_A1.add",
+      "size": 348,
+      "supplied_md5": "78fa3bf1dad96b4b2e198aed14ec0696"
+    },
+    {
+      "computed_md5": "19f1e88e9505115b780e9c2442307b26",
+      "download_url": "https://ndownloader.figshare.com/files/53936990",
+      "id": 53936990,
+      "name": "DAT_0126_A1.cor",
+      "size": 31016,
+      "supplied_md5": "19f1e88e9505115b780e9c2442307b26"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53936993",
+      "id": 53936993,
+      "name": "DAT_0126_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "dc05ac05ea2916cdd26bed76f9dc9cb2",
+      "download_url": "https://ndownloader.figshare.com/files/53936996",
+      "id": 53936996,
+      "name": "DAT_0126_A1.rad",
+      "size": 770,
+      "supplied_md5": "dc05ac05ea2916cdd26bed76f9dc9cb2"
+    },
+    {
+      "computed_md5": "78fa3bf1dad96b4b2e198aed14ec0696",
+      "download_url": "https://ndownloader.figshare.com/files/53936999",
+      "id": 53936999,
+      "name": "DAT_0127_A1.add",
+      "size": 348,
+      "supplied_md5": "78fa3bf1dad96b4b2e198aed14ec0696"
+    },
+    {
+      "computed_md5": "96782bcde21daed1301a1e9232efdc5a",
+      "download_url": "https://ndownloader.figshare.com/files/53937002",
+      "id": 53937002,
+      "name": "DAT_0127_A1.cor",
+      "size": 28148,
+      "supplied_md5": "96782bcde21daed1301a1e9232efdc5a"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53937005",
+      "id": 53937005,
+      "name": "DAT_0127_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "17d4c1adc2fc129a9ae9e49fa9d3e43e",
+      "download_url": "https://ndownloader.figshare.com/files/53937011",
+      "id": 53937011,
+      "name": "DAT_0127_A1.rad",
+      "size": 770,
+      "supplied_md5": "17d4c1adc2fc129a9ae9e49fa9d3e43e"
+    },
+    {
+      "computed_md5": "78fa3bf1dad96b4b2e198aed14ec0696",
+      "download_url": "https://ndownloader.figshare.com/files/53937014",
+      "id": 53937014,
+      "name": "DAT_0128_A1.add",
+      "size": 348,
+      "supplied_md5": "78fa3bf1dad96b4b2e198aed14ec0696"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53937017",
+      "id": 53937017,
+      "name": "DAT_0128_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "06f19b9ac2c074074b7a8ca8749fd225",
+      "download_url": "https://ndownloader.figshare.com/files/53937020",
+      "id": 53937020,
+      "name": "DAT_0128_A1.cor",
+      "size": 24235,
+      "supplied_md5": "06f19b9ac2c074074b7a8ca8749fd225"
+    },
+    {
+      "computed_md5": "78fa3bf1dad96b4b2e198aed14ec0696",
+      "download_url": "https://ndownloader.figshare.com/files/53937023",
+      "id": 53937023,
+      "name": "DAT_0129_A1.add",
+      "size": 348,
+      "supplied_md5": "78fa3bf1dad96b4b2e198aed14ec0696"
+    },
+    {
+      "computed_md5": "8dae2012d422c6e6127b576ae71cdd28",
+      "download_url": "https://ndownloader.figshare.com/files/53937026",
+      "id": 53937026,
+      "name": "DAT_0128_A1.rad",
+      "size": 770,
+      "supplied_md5": "8dae2012d422c6e6127b576ae71cdd28"
+    },
+    {
+      "computed_md5": "cfcb6ef10850e2d38f23066d640c5604",
+      "download_url": "https://ndownloader.figshare.com/files/53937029",
+      "id": 53937029,
+      "name": "DAT_0129_A1.rad",
+      "size": 770,
+      "supplied_md5": "cfcb6ef10850e2d38f23066d640c5604"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53937032",
+      "id": 53937032,
+      "name": "DAT_0129_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "3b45069d592b4b5615a22d92609cdda5",
+      "download_url": "https://ndownloader.figshare.com/files/53937035",
+      "id": 53937035,
+      "name": "DAT_0129_A1.cor",
+      "size": 26470,
+      "supplied_md5": "3b45069d592b4b5615a22d92609cdda5"
+    },
+    {
+      "computed_md5": "78fa3bf1dad96b4b2e198aed14ec0696",
+      "download_url": "https://ndownloader.figshare.com/files/53937038",
+      "id": 53937038,
+      "name": "DAT_0130_A1.add",
+      "size": 348,
+      "supplied_md5": "78fa3bf1dad96b4b2e198aed14ec0696"
+    },
+    {
+      "computed_md5": "6675a9d59ea9e91ea3fb287dd404fee6",
+      "download_url": "https://ndownloader.figshare.com/files/53937041",
+      "id": 53937041,
+      "name": "DAT_0130_A1.cor",
+      "size": 25706,
+      "supplied_md5": "6675a9d59ea9e91ea3fb287dd404fee6"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53937044",
+      "id": 53937044,
+      "name": "DAT_0130_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "78fa3bf1dad96b4b2e198aed14ec0696",
+      "download_url": "https://ndownloader.figshare.com/files/53937047",
+      "id": 53937047,
+      "name": "DAT_0131_A1.add",
+      "size": 348,
+      "supplied_md5": "78fa3bf1dad96b4b2e198aed14ec0696"
+    },
+    {
+      "computed_md5": "1586a15280a47c1b58fb9b94e412ff9e",
+      "download_url": "https://ndownloader.figshare.com/files/53937050",
+      "id": 53937050,
+      "name": "DAT_0130_A1.rad",
+      "size": 770,
+      "supplied_md5": "1586a15280a47c1b58fb9b94e412ff9e"
+    },
+    {
+      "computed_md5": "6347452466e7700e7c9bd16f818b371e",
+      "download_url": "https://ndownloader.figshare.com/files/53937053",
+      "id": 53937053,
+      "name": "DAT_0131_A1.cor",
+      "size": 31918,
+      "supplied_md5": "6347452466e7700e7c9bd16f818b371e"
+    },
+    {
+      "computed_md5": "dc96ce5a5380cedee986ed6deed1ba0d",
+      "download_url": "https://ndownloader.figshare.com/files/53937056",
+      "id": 53937056,
+      "name": "DAT_0131_A1.rad",
+      "size": 770,
+      "supplied_md5": "dc96ce5a5380cedee986ed6deed1ba0d"
+    },
+    {
+      "computed_md5": "57b2c6baebd6e2cbe73451ffe658636c",
+      "download_url": "https://ndownloader.figshare.com/files/53937059",
+      "id": 53937059,
+      "name": "DAT_0090_A1.rd3",
+      "size": 7555200,
+      "supplied_md5": "57b2c6baebd6e2cbe73451ffe658636c"
+    },
+    {
+      "computed_md5": "e9113b6c152f1142cf49472473f54663",
+      "download_url": "https://ndownloader.figshare.com/files/53937062",
+      "id": 53937062,
+      "name": "DAT_0132_A1.add",
+      "size": 347,
+      "supplied_md5": "e9113b6c152f1142cf49472473f54663"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53937065",
+      "id": 53937065,
+      "name": "DAT_0131_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "725acb18947206cc37bb93d37ec0da4f",
+      "download_url": "https://ndownloader.figshare.com/files/53937068",
+      "id": 53937068,
+      "name": "DAT_0118_A1.rd3",
+      "size": 3793920,
+      "supplied_md5": "725acb18947206cc37bb93d37ec0da4f"
+    },
+    {
+      "computed_md5": "d63d0c48c0f86facdf651751d706f93e",
+      "download_url": "https://ndownloader.figshare.com/files/53937071",
+      "id": 53937071,
+      "name": "DAT_0119_A1.rd3",
+      "size": 3897344,
+      "supplied_md5": "d63d0c48c0f86facdf651751d706f93e"
+    },
+    {
+      "computed_md5": "2112446d67226c8e7e53bb8a4308681c",
+      "download_url": "https://ndownloader.figshare.com/files/53937074",
+      "id": 53937074,
+      "name": "DAT_0092_A1.rd3",
+      "size": 9138000,
+      "supplied_md5": "2112446d67226c8e7e53bb8a4308681c"
+    },
+    {
+      "computed_md5": "2b9c4bc7d86f44817d654e53ed3375f9",
+      "download_url": "https://ndownloader.figshare.com/files/53937077",
+      "id": 53937077,
+      "name": "DAT_0093_A1.rd3",
+      "size": 10161600,
+      "supplied_md5": "2b9c4bc7d86f44817d654e53ed3375f9"
+    },
+    {
+      "computed_md5": "379c5284e2f522feac9e862c50d68b99",
+      "download_url": "https://ndownloader.figshare.com/files/53937086",
+      "id": 53937086,
+      "name": "DAT_0105_A1.rd3",
+      "size": 8673600,
+      "supplied_md5": "379c5284e2f522feac9e862c50d68b99"
+    },
+    {
+      "computed_md5": "0b4a082bc3d0ef05cca5512171254c4b",
+      "download_url": "https://ndownloader.figshare.com/files/53937089",
+      "id": 53937089,
+      "name": "DAT_0132_A1.rad",
+      "size": 770,
+      "supplied_md5": "0b4a082bc3d0ef05cca5512171254c4b"
+    },
+    {
+      "computed_md5": "aa74bc781d17f10a2f8067c7abb1acf0",
+      "download_url": "https://ndownloader.figshare.com/files/53937092",
+      "id": 53937092,
+      "name": "DAT_0132_A1.mrk",
+      "size": 20,
+      "supplied_md5": "aa74bc781d17f10a2f8067c7abb1acf0"
+    },
+    {
+      "computed_md5": "6bc698cec8e6c9c461dcb674f6325669",
+      "download_url": "https://ndownloader.figshare.com/files/53937095",
+      "id": 53937095,
+      "name": "DAT_0132_A1.cor",
+      "size": 24729,
+      "supplied_md5": "6bc698cec8e6c9c461dcb674f6325669"
+    },
+    {
+      "computed_md5": "081d52450fc2ef57b0f920081616257e",
+      "download_url": "https://ndownloader.figshare.com/files/53937098",
+      "id": 53937098,
+      "name": "DAT_0115_A1.rd3",
+      "size": 7616512,
+      "supplied_md5": "081d52450fc2ef57b0f920081616257e"
+    },
+    {
+      "computed_md5": "eab8a23165c9c2ecd96c381ad49052a7",
+      "download_url": "https://ndownloader.figshare.com/files/53937101",
+      "id": 53937101,
+      "name": "DAT_0116_A1.rd3",
+      "size": 7713792,
+      "supplied_md5": "eab8a23165c9c2ecd96c381ad49052a7"
+    },
+    {
+      "computed_md5": "e976c5aa71e14a4a3f3543b028b3dece",
+      "download_url": "https://ndownloader.figshare.com/files/53937104",
+      "id": 53937104,
+      "name": "DAT_0098_A1.rd3",
+      "size": 13608000,
+      "supplied_md5": "e976c5aa71e14a4a3f3543b028b3dece"
+    },
+    {
+      "computed_md5": "1019291a342eb7d5c4d0072d06a9464a",
+      "download_url": "https://ndownloader.figshare.com/files/53937107",
+      "id": 53937107,
+      "name": "DAT_0101_A1.rd3",
+      "size": 13852800,
+      "supplied_md5": "1019291a342eb7d5c4d0072d06a9464a"
+    },
+    {
+      "computed_md5": "f2d59ef989e23a401cf81ee8957c8f8e",
+      "download_url": "https://ndownloader.figshare.com/files/53937113",
+      "id": 53937113,
+      "name": "DAT_0099_A1.rd3",
+      "size": 14116800,
+      "supplied_md5": "f2d59ef989e23a401cf81ee8957c8f8e"
+    },
+    {
+      "computed_md5": "e976c5aa71e14a4a3f3543b028b3dece",
+      "download_url": "https://ndownloader.figshare.com/files/53937116",
+      "id": 53937116,
+      "name": "DAT_0098_A1.rd3",
+      "size": 13608000,
+      "supplied_md5": "e976c5aa71e14a4a3f3543b028b3dece"
+    },
+    {
+      "computed_md5": "1019291a342eb7d5c4d0072d06a9464a",
+      "download_url": "https://ndownloader.figshare.com/files/53937119",
+      "id": 53937119,
+      "name": "DAT_0101_A1.rd3",
+      "size": 13852800,
+      "supplied_md5": "1019291a342eb7d5c4d0072d06a9464a"
+    },
+    {
+      "computed_md5": "eee159c639800e7200a55f4e06541844",
+      "download_url": "https://ndownloader.figshare.com/files/53937122",
+      "id": 53937122,
+      "name": "DAT_0097_A1.rd3",
+      "size": 14102400,
+      "supplied_md5": "eee159c639800e7200a55f4e06541844"
+    },
+    {
+      "computed_md5": "e5d53fa3d2a40b3ac91b5118eca1b467",
+      "download_url": "https://ndownloader.figshare.com/files/53937125",
+      "id": 53937125,
+      "name": "DAT_0112_A1.rd3",
+      "size": 12724800,
+      "supplied_md5": "e5d53fa3d2a40b3ac91b5118eca1b467"
+    },
+    {
+      "computed_md5": "f7a26e3bf2bdc9a33db67f7159a675b6",
+      "download_url": "https://ndownloader.figshare.com/files/53937128",
+      "id": 53937128,
+      "name": "DAT_0113_A1.rd3",
+      "size": 13758000,
+      "supplied_md5": "f7a26e3bf2bdc9a33db67f7159a675b6"
+    },
+    {
+      "computed_md5": "f2d59ef989e23a401cf81ee8957c8f8e",
+      "download_url": "https://ndownloader.figshare.com/files/53937131",
+      "id": 53937131,
+      "name": "DAT_0099_A1.rd3",
+      "size": 14116800,
+      "supplied_md5": "f2d59ef989e23a401cf81ee8957c8f8e"
+    },
+    {
+      "computed_md5": "a5da16cb1506080215eea7fca4d07306",
+      "download_url": "https://ndownloader.figshare.com/files/53937134",
+      "id": 53937134,
+      "name": "DAT_0114_A1.rd3",
+      "size": 12993600,
+      "supplied_md5": "a5da16cb1506080215eea7fca4d07306"
+    },
+    {
+      "computed_md5": "efc24fb443e7ef0839a53c9495203df9",
+      "download_url": "https://ndownloader.figshare.com/files/53937137",
+      "id": 53937137,
+      "name": "DAT_0102_A1.rd3",
+      "size": 14115600,
+      "supplied_md5": "efc24fb443e7ef0839a53c9495203df9"
+    },
+    {
+      "computed_md5": "526dc79aa774067f8ef2153c9c422f76",
+      "download_url": "https://ndownloader.figshare.com/files/53937140",
+      "id": 53937140,
+      "name": "JudysGPR_Data.pptx",
+      "size": 27483400,
+      "supplied_md5": "526dc79aa774067f8ef2153c9c422f76"
+    },
+    {
+      "computed_md5": "f8139d9825d9d9c41739e7d0ad047994",
+      "download_url": "https://ndownloader.figshare.com/files/53937149",
+      "id": 53937149,
+      "name": "DAT_0117_A1.rd3",
+      "size": 12142592,
+      "supplied_md5": "f8139d9825d9d9c41739e7d0ad047994"
+    },
+    {
+      "computed_md5": "98dbc728a2668426f27adf61c873ae5b",
+      "download_url": "https://ndownloader.figshare.com/files/53937152",
+      "id": 53937152,
+      "name": "DAT_0120_A1.rd3",
+      "size": 12253184,
+      "supplied_md5": "98dbc728a2668426f27adf61c873ae5b"
+    },
+    {
+      "computed_md5": "8856a50b62e0ada9a048791148e03ca8",
+      "download_url": "https://ndownloader.figshare.com/files/53937155",
+      "id": 53937155,
+      "name": "DAT_0121_A1.rd3",
+      "size": 12295168,
+      "supplied_md5": "8856a50b62e0ada9a048791148e03ca8"
+    },
+    {
+      "computed_md5": "b9787e34a1897e37ee18ee5ad7e68244",
+      "download_url": "https://ndownloader.figshare.com/files/53937158",
+      "id": 53937158,
+      "name": "DAT_0122_A1.rd3",
+      "size": 12214272,
+      "supplied_md5": "b9787e34a1897e37ee18ee5ad7e68244"
+    },
+    {
+      "computed_md5": "a28dcde8e2c230797ae0e980efc0930f",
+      "download_url": "https://ndownloader.figshare.com/files/53937161",
+      "id": 53937161,
+      "name": "DAT_0123_A1.rd3",
+      "size": 12106752,
+      "supplied_md5": "a28dcde8e2c230797ae0e980efc0930f"
+    },
+    {
+      "computed_md5": "79b7be055170b6f0d530b3a7fdd4e87e",
+      "download_url": "https://ndownloader.figshare.com/files/53937164",
+      "id": 53937164,
+      "name": "DAT_0124_A1.rd3",
+      "size": 12214272,
+      "supplied_md5": "79b7be055170b6f0d530b3a7fdd4e87e"
+    },
+    {
+      "computed_md5": "00a9c459a4c1a3f6bb512e213d2b0b0a",
+      "download_url": "https://ndownloader.figshare.com/files/53937167",
+      "id": 53937167,
+      "name": "DAT_0125_A1.rd3",
+      "size": 12009472,
+      "supplied_md5": "00a9c459a4c1a3f6bb512e213d2b0b0a"
+    },
+    {
+      "computed_md5": "540e9284587b499807a3dca0a06e5d73",
+      "download_url": "https://ndownloader.figshare.com/files/53937170",
+      "id": 53937170,
+      "name": "DAT_0126_A1.rd3",
+      "size": 12228608,
+      "supplied_md5": "540e9284587b499807a3dca0a06e5d73"
+    },
+    {
+      "computed_md5": "5aa5133ad891f9630be29452e3e1b1f2",
+      "download_url": "https://ndownloader.figshare.com/files/53937173",
+      "id": 53937173,
+      "name": "DAT_0127_A1.rd3",
+      "size": 12064768,
+      "supplied_md5": "5aa5133ad891f9630be29452e3e1b1f2"
+    },
+    {
+      "computed_md5": "5e0741449547cc4be9d25552463d8c42",
+      "download_url": "https://ndownloader.figshare.com/files/53937179",
+      "id": 53937179,
+      "name": "DAT_0128_A1.rd3",
+      "size": 12196864,
+      "supplied_md5": "5e0741449547cc4be9d25552463d8c42"
+    },
+    {
+      "computed_md5": "dd9cef6444928a2218a0f513f5694281",
+      "download_url": "https://ndownloader.figshare.com/files/53937182",
+      "id": 53937182,
+      "name": "DAT_0129_A1.rd3",
+      "size": 12174336,
+      "supplied_md5": "dd9cef6444928a2218a0f513f5694281"
+    },
+    {
+      "computed_md5": "9dff0a9ca9397b3616fc125fdde9ecd8",
+      "download_url": "https://ndownloader.figshare.com/files/53937185",
+      "id": 53937185,
+      "name": "DAT_0130_A1.rd3",
+      "size": 12267520,
+      "supplied_md5": "9dff0a9ca9397b3616fc125fdde9ecd8"
+    },
+    {
+      "computed_md5": "972dc8b6ff0b1ada8fcfb4f4b1d69f74",
+      "download_url": "https://ndownloader.figshare.com/files/53937188",
+      "id": 53937188,
+      "name": "DAT_0131_A1.rd3",
+      "size": 12219392,
+      "supplied_md5": "972dc8b6ff0b1ada8fcfb4f4b1d69f74"
+    },
+    {
+      "computed_md5": "2959aecda2949b67805f18dc28992fff",
+      "download_url": "https://ndownloader.figshare.com/files/53937191",
+      "id": 53937191,
+      "name": "DAT_0132_A1.rd3",
+      "size": 12206080,
+      "supplied_md5": "2959aecda2949b67805f18dc28992fff"
+    },
+    {
+      "computed_md5": "62cba4b05193db7e154b131899df3a2e",
+      "download_url": "https://ndownloader.figshare.com/files/53937746",
+      "id": 53937746,
+      "name": "HOBO_groundwater_data_processed_(06.20.2022_to_06.22.2022).xlsx",
+      "size": 413643,
+      "supplied_md5": "62cba4b05193db7e154b131899df3a2e"
+    },
+    {
+      "computed_md5": "7ef1e8ec02ab982eba903af11782b2e4",
+      "download_url": "https://ndownloader.figshare.com/files/53937749",
+      "id": 53937749,
+      "name": "Hydrological data.txt",
+      "size": 1210,
+      "supplied_md5": "7ef1e8ec02ab982eba903af11782b2e4"
+    },
+    {
+      "computed_md5": "a94b7ee5f927426ce62296882063a2eb",
+      "download_url": "https://ndownloader.figshare.com/files/53937752",
+      "id": 53937752,
+      "name": "PRISM_ppt_stable_4km_1992_2022_38.1195_-75.7432.csv",
+      "size": 834,
+      "supplied_md5": "a94b7ee5f927426ce62296882063a2eb"
+    },
+    {
+      "computed_md5": "db693fc4effe8a044b85cd06043405b2",
+      "download_url": "https://ndownloader.figshare.com/files/53937755",
+      "id": 53937755,
+      "name": "UMES_sprinkler_site_map_FINAL_11.16.2022.jpg",
+      "size": 411940,
+      "supplied_md5": "db693fc4effe8a044b85cd06043405b2"
+    },
+    {
+      "computed_md5": "64da9ac663eafbb2a4922c6eb624d9b4",
+      "download_url": "https://ndownloader.figshare.com/files/53937758",
+      "id": 53937758,
+      "name": "WTD_Precip.png",
+      "size": 154322,
+      "supplied_md5": "64da9ac663eafbb2a4922c6eb624d9b4"
+    },
+    {
+      "computed_md5": "209a289f9293cd141d972b899be4785a",
+      "download_url": "https://ndownloader.figshare.com/files/53937761",
+      "id": 53937761,
+      "name": "UMES_TDR_VWC_data_(06.09.2022_to_08.25.2022).xlsx",
+      "size": 2402145,
+      "supplied_md5": "209a289f9293cd141d972b899be4785a"
+    },
+    {
+      "computed_md5": "97f287ec8d9f556a2548acd771e0b1f4",
+      "download_url": "https://ndownloader.figshare.com/files/53937767",
+      "id": 53937767,
+      "name": "20230113_113002.jpg",
+      "size": 752608,
+      "supplied_md5": "97f287ec8d9f556a2548acd771e0b1f4"
+    },
+    {
+      "computed_md5": "294eee0c10fd78be1cdeef82718f24b4",
+      "download_url": "https://ndownloader.figshare.com/files/53937770",
+      "id": 53937770,
+      "name": "S101.csv",
+      "size": 5025,
+      "supplied_md5": "294eee0c10fd78be1cdeef82718f24b4"
+    },
+    {
+      "computed_md5": "e0b3c91fc0c731208a57e2ed1ad4944f",
+      "download_url": "https://ndownloader.figshare.com/files/53937773",
+      "id": 53937773,
+      "name": "S102.csv",
+      "size": 7042,
+      "supplied_md5": "e0b3c91fc0c731208a57e2ed1ad4944f"
+    },
+    {
+      "computed_md5": "3aed7e71853fbacbf5267ae5b6fe3ea3",
+      "download_url": "https://ndownloader.figshare.com/files/53937776",
+      "id": 53937776,
+      "name": "S103.csv",
+      "size": 10792,
+      "supplied_md5": "3aed7e71853fbacbf5267ae5b6fe3ea3"
+    },
+    {
+      "computed_md5": "3aed7e71853fbacbf5267ae5b6fe3ea3",
+      "download_url": "https://ndownloader.figshare.com/files/53937779",
+      "id": 53937779,
+      "name": "S103alt.csv",
+      "size": 10792,
+      "supplied_md5": "3aed7e71853fbacbf5267ae5b6fe3ea3"
+    },
+    {
+      "computed_md5": "23149a5722bda4e6995ff671790706f3",
+      "download_url": "https://ndownloader.figshare.com/files/53937782",
+      "id": 53937782,
+      "name": "S201.csv",
+      "size": 14181,
+      "supplied_md5": "23149a5722bda4e6995ff671790706f3"
+    },
+    {
+      "computed_md5": "95f1a2348ccc308d98212094c0fe9297",
+      "download_url": "https://ndownloader.figshare.com/files/53937785",
+      "id": 53937785,
+      "name": "S202.csv",
+      "size": 13564,
+      "supplied_md5": "95f1a2348ccc308d98212094c0fe9297"
+    },
+    {
+      "computed_md5": "44c3882829e7a286e05e18fab5ac4e4c",
+      "download_url": "https://ndownloader.figshare.com/files/53937788",
+      "id": 53937788,
+      "name": "S203.csv",
+      "size": 12983,
+      "supplied_md5": "44c3882829e7a286e05e18fab5ac4e4c"
+    },
+    {
+      "computed_md5": "9992c7372dbf47dde164cc60f7072b7c",
+      "download_url": "https://ndownloader.figshare.com/files/53937791",
+      "id": 53937791,
+      "name": "S301.csv",
+      "size": 9275,
+      "supplied_md5": "9992c7372dbf47dde164cc60f7072b7c"
+    },
+    {
+      "computed_md5": "6558184fcffddca13cda5bedc85f7d75",
+      "download_url": "https://ndownloader.figshare.com/files/53937794",
+      "id": 53937794,
+      "name": "S302.csv",
+      "size": 9275,
+      "supplied_md5": "6558184fcffddca13cda5bedc85f7d75"
+    },
+    {
+      "computed_md5": "7eaabff963642e7e8aaa32ec1229b45a",
+      "download_url": "https://ndownloader.figshare.com/files/53937797",
+      "id": 53937797,
+      "name": "S303.csv",
+      "size": 17239,
+      "supplied_md5": "7eaabff963642e7e8aaa32ec1229b45a"
+    },
+    {
+      "computed_md5": "8edd69c6f7d1f4daeccf1f08dc7e1a19",
+      "download_url": "https://ndownloader.figshare.com/files/53937800",
+      "id": 53937800,
+      "name": "S401.csv",
+      "size": 9275,
+      "supplied_md5": "8edd69c6f7d1f4daeccf1f08dc7e1a19"
+    },
+    {
+      "computed_md5": "dd70129f5fb6bf55395299cc6568e1f8",
+      "download_url": "https://ndownloader.figshare.com/files/53937803",
+      "id": 53937803,
+      "name": "S402.csv",
+      "size": 9275,
+      "supplied_md5": "dd70129f5fb6bf55395299cc6568e1f8"
+    },
+    {
+      "computed_md5": "219feb0991ba1930d919cfce1274170b",
+      "download_url": "https://ndownloader.figshare.com/files/53937806",
+      "id": 53937806,
+      "name": "S403.csv",
+      "size": 6806,
+      "supplied_md5": "219feb0991ba1930d919cfce1274170b"
+    },
+    {
+      "computed_md5": "17f1974eea599e98a0982b6cb58d2689",
+      "download_url": "https://ndownloader.figshare.com/files/53937809",
+      "id": 53937809,
+      "name": "SA403.csv",
+      "size": 3545,
+      "supplied_md5": "17f1974eea599e98a0982b6cb58d2689"
+    },
+    {
+      "computed_md5": "a0c81d4f42d83c6e67136ebb6eb5c379",
+      "download_url": "https://ndownloader.figshare.com/files/53937812",
+      "id": 53937812,
+      "name": "SIP notes.txt",
+      "size": 1718,
+      "supplied_md5": "a0c81d4f42d83c6e67136ebb6eb5c379"
+    },
+    {
+      "computed_md5": "b7c75c4f61516baadc209465d98c266b",
+      "download_url": "https://ndownloader.figshare.com/files/53937815",
+      "id": 53937815,
+      "name": "surface_conduction_results.pptx",
+      "size": 854492,
+      "supplied_md5": "b7c75c4f61516baadc209465d98c266b"
+    },
+    {
+      "computed_md5": "d4a76a284909d1a954fb79a1a07cb2fc",
+      "download_url": "https://ndownloader.figshare.com/files/53937818",
+      "id": 53937818,
+      "name": "24SHO012UTM.csv",
+      "size": 3186,
+      "supplied_md5": "d4a76a284909d1a954fb79a1a07cb2fc"
+    },
+    {
+      "computed_md5": "3c51f933231b59ae67f58b9398b1c0ca",
+      "download_url": "https://ndownloader.figshare.com/files/53937821",
+      "id": 53937821,
+      "name": "d10d60Cu.png",
+      "size": 72739,
+      "supplied_md5": "3c51f933231b59ae67f58b9398b1c0ca"
+    },
+    {
+      "computed_md5": "fbd5eb7e9da898ed076c291bc71381a5",
+      "download_url": "https://ndownloader.figshare.com/files/53937824",
+      "id": 53937824,
+      "name": "Particle Size Analysis with HAzen Ksat.csv",
+      "size": 7439,
+      "supplied_md5": "fbd5eb7e9da898ed076c291bc71381a5"
+    },
+    {
+      "computed_md5": "cbf793e42f7e265ed170f51b7913d12c",
+      "download_url": "https://ndownloader.figshare.com/files/53937827",
+      "id": 53937827,
+      "name": "Particle Size Analysis.txt",
+      "size": 135,
+      "supplied_md5": "cbf793e42f7e265ed170f51b7913d12c"
+    },
+    {
+      "computed_md5": "715a94a9ff1aea7843cff7621ddf0774",
+      "download_url": "https://ndownloader.figshare.com/files/53937830",
+      "id": 53937830,
+      "name": "Soil coring positions.csv",
+      "size": 696,
+      "supplied_md5": "715a94a9ff1aea7843cff7621ddf0774"
+    },
+    {
+      "computed_md5": "4f03ed3b57ba3d82dfaf9b996399de9b",
+      "download_url": "https://ndownloader.figshare.com/files/53937833",
+      "id": 53937833,
+      "name": "averagedSMAll.csv",
+      "size": 659,
+      "supplied_md5": "4f03ed3b57ba3d82dfaf9b996399de9b"
+    },
+    {
+      "computed_md5": "d2fb68328f09a9c3edb33bc596637f84",
+      "download_url": "https://ndownloader.figshare.com/files/53937836",
+      "id": 53937836,
+      "name": "Mag Sus notes.txt",
+      "size": 107,
+      "supplied_md5": "d2fb68328f09a9c3edb33bc596637f84"
+    },
+    {
+      "computed_md5": "cb6b7df6a85446d93aec7c1959a20be2",
+      "download_url": "https://ndownloader.figshare.com/files/53937839",
+      "id": 53937839,
+      "name": "MagSGraphAllSamples.png",
+      "size": 57817,
+      "supplied_md5": "cb6b7df6a85446d93aec7c1959a20be2"
+    },
+    {
+      "computed_md5": "37154979b1741f4bca3bf3554bdaa70e",
+      "download_url": "https://ndownloader.figshare.com/files/53937842",
+      "id": 53937842,
+      "name": "S1x3SM.csv",
+      "size": 2142,
+      "supplied_md5": "37154979b1741f4bca3bf3554bdaa70e"
+    },
+    {
+      "computed_md5": "af5c46a770c58cd584b2381350618124",
+      "download_url": "https://ndownloader.figshare.com/files/53937845",
+      "id": 53937845,
+      "name": "S2x3SM.csv",
+      "size": 1865,
+      "supplied_md5": "af5c46a770c58cd584b2381350618124"
+    },
+    {
+      "computed_md5": "8623a20c9ca4a1be488019bd3ec0ac49",
+      "download_url": "https://ndownloader.figshare.com/files/53937848",
+      "id": 53937848,
+      "name": "S3x4SM.txt",
+      "size": 20496,
+      "supplied_md5": "8623a20c9ca4a1be488019bd3ec0ac49"
+    },
+    {
+      "computed_md5": "8603d85ca8adf89b55eeb4cfe5364460",
+      "download_url": "https://ndownloader.figshare.com/files/53937851",
+      "id": 53937851,
+      "name": "S4x3SM.csv",
+      "size": 2978,
+      "supplied_md5": "8603d85ca8adf89b55eeb4cfe5364460"
+    },
+    {
+      "computed_md5": "a6a0e33fca062753141f5366104dcdbe",
+      "download_url": "https://ndownloader.figshare.com/files/53937854",
+      "id": 53937854,
+      "name": "20170524_115553.jpg",
+      "size": 1788761,
+      "supplied_md5": "a6a0e33fca062753141f5366104dcdbe"
+    },
+    {
+      "computed_md5": "aa43d8e41f2c00e39e604fc603a3aeb8",
+      "download_url": "https://ndownloader.figshare.com/files/53937857",
+      "id": 53937857,
+      "name": "20170524_115601.jpg",
+      "size": 1964108,
+      "supplied_md5": "aa43d8e41f2c00e39e604fc603a3aeb8"
+    },
+    {
+      "computed_md5": "676ec17795e2a7bd1ceed492e5c030c0",
+      "download_url": "https://ndownloader.figshare.com/files/53937860",
+      "id": 53937860,
+      "name": "20170524_115605.jpg",
+      "size": 2018665,
+      "supplied_md5": "676ec17795e2a7bd1ceed492e5c030c0"
+    },
+    {
+      "computed_md5": "3a52c6230390c60f2d91dfaaa1e70873",
+      "download_url": "https://ndownloader.figshare.com/files/53937863",
+      "id": 53937863,
+      "name": "20170524_193021 (1).jpg",
+      "size": 2286291,
+      "supplied_md5": "3a52c6230390c60f2d91dfaaa1e70873"
+    },
+    {
+      "computed_md5": "8c0c2b5b2d99286eddc79f21509a2065",
+      "download_url": "https://ndownloader.figshare.com/files/53937866",
+      "id": 53937866,
+      "name": "20170524_193035.jpg",
+      "size": 2005306,
+      "supplied_md5": "8c0c2b5b2d99286eddc79f21509a2065"
+    },
+    {
+      "computed_md5": "6810e29da00cf0bbd44df863cc924263",
+      "download_url": "https://ndownloader.figshare.com/files/53937869",
+      "id": 53937869,
+      "name": "20170524_193047.jpg",
+      "size": 2241810,
+      "supplied_md5": "6810e29da00cf0bbd44df863cc924263"
+    },
+    {
+      "computed_md5": "3a52c6230390c60f2d91dfaaa1e70873",
+      "download_url": "https://ndownloader.figshare.com/files/53937872",
+      "id": 53937872,
+      "name": "20170524_193021.jpg",
+      "size": 2286291,
+      "supplied_md5": "3a52c6230390c60f2d91dfaaa1e70873"
+    },
+    {
+      "computed_md5": "38c1610937fe702480fa0535c1da2370",
+      "download_url": "https://ndownloader.figshare.com/files/53937884",
+      "id": 53937884,
+      "name": "conc_data_by_depth.xlsx",
+      "size": 10313,
+      "supplied_md5": "38c1610937fe702480fa0535c1da2370"
+    },
+    {
+      "computed_md5": "0459b1c1b184ee615e265c3a510a3bb4",
+      "download_url": "https://ndownloader.figshare.com/files/53937887",
+      "id": 53937887,
+      "name": "Lysimeter and well locations.xlsx",
+      "size": 19855,
+      "supplied_md5": "0459b1c1b184ee615e265c3a510a3bb4"
+    },
+    {
+      "computed_md5": "e0face206513c7897e992de4f0c58267",
+      "download_url": "https://ndownloader.figshare.com/files/53937890",
+      "id": 53937890,
+      "name": "tracer notes.txt",
+      "size": 1086,
+      "supplied_md5": "e0face206513c7897e992de4f0c58267"
+    }
+  ],
+  "folder_structure": {
+    "53936099": "1D Vertical Electrical Sound",
+    "53936102": "1D Vertical Electrical Sound",
+    "53936105": "1D Vertical Electrical Sound",
+    "53936108": "1D Vertical Electrical Sound",
+    "53936111": "1D Vertical Electrical Sound",
+    "53936114": "1D Vertical Electrical Sound",
+    "53936117": "1D Vertical Electrical Sound",
+    "53936120": "1D Vertical Electrical Sound",
+    "53936123": "1D Vertical Electrical Sound",
+    "53936126": "1D Vertical Electrical Sound",
+    "53936129": "1D Vertical Electrical Sound",
+    "53936132": "1D Vertical Electrical Sound",
+    "53936135": "1D Vertical Electrical Sound",
+    "53936138": "1D Vertical Electrical Sound",
+    "53936141": "1D Vertical Electrical Sound",
+    "53936144": "1D Vertical Electrical Sound",
+    "53936147": "1D Vertical Electrical Sound",
+    "53936150": "1D Vertical Electrical Sound",
+    "53936153": "1D Vertical Electrical Sound",
+    "53936156": "1D Vertical Electrical Sound",
+    "53936159": "3D Time domain induce polarization survey",
+    "53936162": "3D Time domain induce polarization survey",
+    "53936165": "3D Time domain induce polarization survey",
+    "53936168": "3D Time domain induce polarization survey",
+    "53936171": "3D Timelapse Electrical Resistivity Imaging",
+    "53936174": "3D Timelapse Electrical Resistivity Imaging",
+    "53936177": "3D Timelapse Electrical Resistivity Imaging",
+    "53936180": "3D Timelapse Electrical Resistivity Imaging",
+    "53936183": "3D Timelapse Electrical Resistivity Imaging",
+    "53936186": "3D Timelapse Electrical Resistivity Imaging",
+    "53936189": "3D Timelapse Electrical Resistivity Imaging",
+    "53936192": "3D Timelapse Electrical Resistivity Imaging",
+    "53936195": "3D Timelapse Electrical Resistivity Imaging",
+    "53936198": "3D Timelapse Electrical Resistivity Imaging",
+    "53936201": "3D Timelapse Electrical Resistivity Imaging",
+    "53936204": "3D Timelapse Electrical Resistivity Imaging",
+    "53936207": "3D Timelapse Electrical Resistivity Imaging",
+    "53936210": "3D Timelapse Electrical Resistivity Imaging",
+    "53936213": "3D Timelapse Electrical Resistivity Imaging",
+    "53936216": "3D Timelapse Electrical Resistivity Imaging",
+    "53936219": "3D Timelapse Electrical Resistivity Imaging",
+    "53936222": "3D Timelapse Electrical Resistivity Imaging",
+    "53936225": "3D Timelapse Electrical Resistivity Imaging",
+    "53936324": "Ground Penetrating Radar/GPR 2022",
+    "53936327": "Ground Penetrating Radar/GPR 2022",
+    "53936330": "Ground Penetrating Radar/GPR 2018",
+    "53936333": "Ground Penetrating Radar/GPR 2022",
+    "53936336": "Ground Penetrating Radar/GPR 2022",
+    "53936339": "Ground Penetrating Radar/GPR 2018",
+    "53936342": "Ground Penetrating Radar/GPR 2022",
+    "53936345": "Ground Penetrating Radar/GPR 2022",
+    "53936348": "Ground Penetrating Radar/GPR 2022",
+    "53936351": "Ground Penetrating Radar/GPR 2018",
+    "53936354": "Ground Penetrating Radar/GPR 2018",
+    "53936357": "Ground Penetrating Radar/GPR 2022",
+    "53936360": "Ground Penetrating Radar/GPR 2022",
+    "53936363": "Ground Penetrating Radar/GPR 2018",
+    "53936366": "Ground Penetrating Radar/GPR 2018",
+    "53936369": "Ground Penetrating Radar/GPR 2018",
+    "53936372": "Ground Penetrating Radar/GPR 2018",
+    "53936375": "Ground Penetrating Radar/GPR 2018",
+    "53936378": "Ground Penetrating Radar/GPR 2022",
+    "53936381": "Ground Penetrating Radar/GPR 2022",
+    "53936384": "Ground Penetrating Radar/GPR 2022",
+    "53936387": "Ground Penetrating Radar/GPR 2018",
+    "53936390": "Ground Penetrating Radar/GPR 2022",
+    "53936393": "Ground Penetrating Radar/GPR 2022",
+    "53936396": "Ground Penetrating Radar",
+    "53936399": "Ground Penetrating Radar/GPR 2022",
+    "53936402": "Ground Penetrating Radar/GPR 2022",
+    "53936405": "Ground Penetrating Radar/GPR 2018",
+    "53936408": "Ground Penetrating Radar/GPR 2018",
+    "53936411": "Ground Penetrating Radar/GPR 2018",
+    "53936414": "Ground Penetrating Radar/GPR 2018",
+    "53936417": "Ground Penetrating Radar/GPR 2018",
+    "53936420": "Ground Penetrating Radar/GPR 2018",
+    "53936423": "Ground Penetrating Radar/GPR 2018",
+    "53936426": "Ground Penetrating Radar/GPR 2018",
+    "53936429": "Ground Penetrating Radar/GPR 2018",
+    "53936432": "Ground Penetrating Radar/GPR 2018",
+    "53936435": "Ground Penetrating Radar/GPR 2018",
+    "53936438": "Ground Penetrating Radar/GPR 2018",
+    "53936441": "Ground Penetrating Radar/GPR 2018",
+    "53936444": "Ground Penetrating Radar/GPR 2018",
+    "53936447": "Ground Penetrating Radar/GPR 2018",
+    "53936450": "Ground Penetrating Radar/GPR 2018",
+    "53936453": "Ground Penetrating Radar/GPR 2018",
+    "53936456": "Ground Penetrating Radar/GPR 2018",
+    "53936459": "Ground Penetrating Radar/GPR 2018",
+    "53936462": "Ground Penetrating Radar/GPR 2018",
+    "53936465": "Ground Penetrating Radar/GPR 2018",
+    "53936468": "Ground Penetrating Radar/GPR 2018",
+    "53936471": "Ground Penetrating Radar/GPR 2018",
+    "53936474": "Ground Penetrating Radar/GPR 2018",
+    "53936477": "Ground Penetrating Radar/GPR 2018",
+    "53936480": "Ground Penetrating Radar/GPR 2018",
+    "53936486": "Ground Penetrating Radar/GPR 2018",
+    "53936489": "Ground Penetrating Radar/GPR 2018",
+    "53936492": "Ground Penetrating Radar/GPR 2018",
+    "53936495": "Ground Penetrating Radar/GPR 2018",
+    "53936498": "Ground Penetrating Radar",
+    "53936501": "Ground Penetrating Radar/GPR 2018",
+    "53936504": "Ground Penetrating Radar/GPR 2018",
+    "53936507": "Ground Penetrating Radar",
+    "53936510": "Ground Penetrating Radar/GPR 2018",
+    "53936513": "Ground Penetrating Radar",
+    "53936516": "Ground Penetrating Radar/GPR 2018",
+    "53936519": "Ground Penetrating Radar/GPR 2018",
+    "53936522": "Ground Penetrating Radar",
+    "53936525": "Ground Penetrating Radar/GPR 2018",
+    "53936528": "Ground Penetrating Radar/GPR 2018",
+    "53936531": "Ground Penetrating Radar",
+    "53936534": "Ground Penetrating Radar",
+    "53936537": "Ground Penetrating Radar/GPR 2018",
+    "53936540": "Ground Penetrating Radar/GPR 2018",
+    "53936543": "Ground Penetrating Radar/GPR 2018",
+    "53936546": "Ground Penetrating Radar/GPR 2018",
+    "53936549": "Ground Penetrating Radar/GPR 2018",
+    "53936552": "Ground Penetrating Radar/GPR 2018",
+    "53936555": "Ground Penetrating Radar/GPR 2018",
+    "53936558": "Ground Penetrating Radar/GPR 2018",
+    "53936561": "Ground Penetrating Radar/GPR 2018",
+    "53936564": "Ground Penetrating Radar/GPR 2018",
+    "53936567": "Ground Penetrating Radar/GPR 2018",
+    "53936570": "Ground Penetrating Radar/GPR 2018",
+    "53936573": "Ground Penetrating Radar/GPR 2018",
+    "53936576": "Ground Penetrating Radar/GPR 2018",
+    "53936579": "Ground Penetrating Radar/GPR 2018",
+    "53936582": "Ground Penetrating Radar/GPR 2018",
+    "53936585": "Ground Penetrating Radar/GPR 2018",
+    "53936588": "Ground Penetrating Radar/GPR 2018",
+    "53936591": "Ground Penetrating Radar/GPR 2018",
+    "53936594": "Ground Penetrating Radar/GPR 2018",
+    "53936597": "Ground Penetrating Radar/GPR 2018",
+    "53936600": "Ground Penetrating Radar/GPR 2018",
+    "53936603": "Ground Penetrating Radar/GPR 2022",
+    "53936606": "Ground Penetrating Radar/GPR 2018",
+    "53936609": "Ground Penetrating Radar/GPR 2018",
+    "53936612": "Ground Penetrating Radar/GPR 2018",
+    "53936615": "Ground Penetrating Radar/GPR 2018",
+    "53936618": "Ground Penetrating Radar/GPR 2018",
+    "53936621": "Ground Penetrating Radar/GPR 2018",
+    "53936624": "Ground Penetrating Radar/GPR 2018",
+    "53936627": "Ground Penetrating Radar/GPR 2018",
+    "53936630": "Ground Penetrating Radar/GPR 2018",
+    "53936633": "Ground Penetrating Radar/GPR 2018",
+    "53936636": "Ground Penetrating Radar/GPR 2018",
+    "53936639": "Ground Penetrating Radar/GPR 2018",
+    "53936642": "Ground Penetrating Radar/GPR 2018",
+    "53936645": "Ground Penetrating Radar/GPR 2018",
+    "53936648": "Ground Penetrating Radar/GPR 2018",
+    "53936651": "Ground Penetrating Radar/GPR 2018",
+    "53936654": "Ground Penetrating Radar/GPR 2018",
+    "53936657": "Ground Penetrating Radar/GPR 2018",
+    "53936660": "Ground Penetrating Radar/GPR 2018",
+    "53936663": "Ground Penetrating Radar/GPR 2018",
+    "53936666": "Ground Penetrating Radar/GPR 2018",
+    "53936669": "Ground Penetrating Radar/GPR 2018",
+    "53936672": "Ground Penetrating Radar/GPR 2018",
+    "53936675": "Ground Penetrating Radar/GPR 2018",
+    "53936681": "Ground Penetrating Radar/GPR 2018",
+    "53936684": "Ground Penetrating Radar/GPR 2018",
+    "53936687": "Ground Penetrating Radar/GPR 2018",
+    "53936690": "Ground Penetrating Radar/GPR 2018",
+    "53936693": "Ground Penetrating Radar/GPR 2018",
+    "53936696": "Ground Penetrating Radar/GPR 2018",
+    "53936699": "Ground Penetrating Radar/GPR 2018",
+    "53936702": "Ground Penetrating Radar/GPR 2018",
+    "53936705": "Ground Penetrating Radar/GPR 2018",
+    "53936714": "Ground Penetrating Radar/GPR 2018",
+    "53936717": "Ground Penetrating Radar/GPR 2018",
+    "53936720": "Ground Penetrating Radar/GPR 2018",
+    "53936723": "Ground Penetrating Radar/GPR 2018",
+    "53936726": "Ground Penetrating Radar/GPR 2018",
+    "53936729": "Ground Penetrating Radar/GPR 2018",
+    "53936732": "Ground Penetrating Radar/GPR 2018",
+    "53936735": "Ground Penetrating Radar/GPR 2018",
+    "53936738": "Ground Penetrating Radar/GPR 2018",
+    "53936741": "Ground Penetrating Radar/GPR 2018",
+    "53936744": "Ground Penetrating Radar/GPR 2018",
+    "53936747": "Ground Penetrating Radar/GPR 2018",
+    "53936750": "Ground Penetrating Radar/GPR 2018",
+    "53936753": "Ground Penetrating Radar/GPR 2018",
+    "53936756": "Ground Penetrating Radar/GPR 2018",
+    "53936759": "Ground Penetrating Radar/GPR 2018",
+    "53936762": "Ground Penetrating Radar/GPR 2018",
+    "53936765": "Ground Penetrating Radar/GPR 2018",
+    "53936768": "Ground Penetrating Radar/GPR 2018",
+    "53936771": "Ground Penetrating Radar/GPR 2018",
+    "53936774": "Ground Penetrating Radar/GPR 2018",
+    "53936777": "Ground Penetrating Radar/GPR 2018",
+    "53936780": "Ground Penetrating Radar/GPR 2018",
+    "53936783": "Ground Penetrating Radar/GPR 2018",
+    "53936786": "Ground Penetrating Radar/GPR 2018",
+    "53936789": "Ground Penetrating Radar/GPR 2018",
+    "53936792": "Ground Penetrating Radar/GPR 2018",
+    "53936795": "Ground Penetrating Radar/GPR 2018",
+    "53936798": "Ground Penetrating Radar/GPR 2018",
+    "53936801": "Ground Penetrating Radar/GPR 2018",
+    "53936804": "Ground Penetrating Radar/GPR 2018",
+    "53936807": "Ground Penetrating Radar/GPR 2018",
+    "53936810": "Ground Penetrating Radar/GPR 2018",
+    "53936813": "Ground Penetrating Radar/GPR 2018",
+    "53936816": "Ground Penetrating Radar/GPR 2018",
+    "53936819": "Ground Penetrating Radar/GPR 2018",
+    "53936822": "Ground Penetrating Radar/GPR 2018",
+    "53936825": "Ground Penetrating Radar/GPR 2018",
+    "53936828": "Ground Penetrating Radar/GPR 2018",
+    "53936831": "Ground Penetrating Radar/GPR 2018",
+    "53936834": "Ground Penetrating Radar/GPR 2018",
+    "53936837": "Ground Penetrating Radar/GPR 2018",
+    "53936840": "Ground Penetrating Radar/GPR 2018",
+    "53936843": "Ground Penetrating Radar/GPR 2018",
+    "53936846": "Ground Penetrating Radar/GPR 2018",
+    "53936849": "Ground Penetrating Radar/GPR 2018",
+    "53936852": "Ground Penetrating Radar/GPR 2018",
+    "53936855": "Ground Penetrating Radar/GPR 2018",
+    "53936858": "Ground Penetrating Radar/GPR 2018",
+    "53936861": "Ground Penetrating Radar/GPR 2018",
+    "53936864": "Ground Penetrating Radar/GPR 2018",
+    "53936867": "Ground Penetrating Radar/GPR 2018",
+    "53936870": "Ground Penetrating Radar/GPR 2018",
+    "53936873": "Ground Penetrating Radar/GPR 2018",
+    "53936876": "Ground Penetrating Radar/GPR 2018",
+    "53936879": "Ground Penetrating Radar/GPR 2018",
+    "53936882": "Ground Penetrating Radar/GPR 2018",
+    "53936885": "Ground Penetrating Radar/GPR 2018",
+    "53936888": "Ground Penetrating Radar/GPR 2018",
+    "53936891": "Ground Penetrating Radar/GPR 2018",
+    "53936894": "Ground Penetrating Radar/GPR 2018",
+    "53936897": "Ground Penetrating Radar/GPR 2018",
+    "53936900": "Ground Penetrating Radar/GPR 2018",
+    "53936903": "Ground Penetrating Radar/GPR 2018",
+    "53936906": "Ground Penetrating Radar/GPR 2018",
+    "53936909": "Ground Penetrating Radar/GPR 2018",
+    "53936912": "Ground Penetrating Radar/GPR 2018",
+    "53936915": "Ground Penetrating Radar/GPR 2018",
+    "53936918": "Ground Penetrating Radar/GPR 2018",
+    "53936921": "Ground Penetrating Radar/GPR 2018",
+    "53936924": "Ground Penetrating Radar/GPR 2018",
+    "53936927": "Ground Penetrating Radar/GPR 2018",
+    "53936930": "Ground Penetrating Radar/GPR 2018",
+    "53936933": "Ground Penetrating Radar/GPR 2018",
+    "53936936": "Ground Penetrating Radar/GPR 2018",
+    "53936939": "Ground Penetrating Radar/GPR 2018",
+    "53936942": "Ground Penetrating Radar/GPR 2018",
+    "53936945": "Ground Penetrating Radar/GPR 2018",
+    "53936948": "Ground Penetrating Radar/GPR 2018",
+    "53936951": "Ground Penetrating Radar/GPR 2018",
+    "53936954": "Ground Penetrating Radar/GPR 2018",
+    "53936957": "Ground Penetrating Radar/GPR 2018",
+    "53936960": "Ground Penetrating Radar/GPR 2018",
+    "53936963": "Ground Penetrating Radar/GPR 2018",
+    "53936966": "Ground Penetrating Radar/GPR 2018",
+    "53936969": "Ground Penetrating Radar/GPR 2018",
+    "53936972": "Ground Penetrating Radar/GPR 2018",
+    "53936975": "Ground Penetrating Radar/GPR 2018",
+    "53936978": "Ground Penetrating Radar/GPR 2018",
+    "53936981": "Ground Penetrating Radar/GPR 2018",
+    "53936984": "Ground Penetrating Radar/GPR 2018",
+    "53936990": "Ground Penetrating Radar/GPR 2018",
+    "53936993": "Ground Penetrating Radar/GPR 2018",
+    "53936996": "Ground Penetrating Radar/GPR 2018",
+    "53936999": "Ground Penetrating Radar/GPR 2018",
+    "53937002": "Ground Penetrating Radar/GPR 2018",
+    "53937005": "Ground Penetrating Radar/GPR 2018",
+    "53937011": "Ground Penetrating Radar/GPR 2018",
+    "53937014": "Ground Penetrating Radar/GPR 2018",
+    "53937017": "Ground Penetrating Radar/GPR 2018",
+    "53937020": "Ground Penetrating Radar/GPR 2018",
+    "53937023": "Ground Penetrating Radar/GPR 2018",
+    "53937026": "Ground Penetrating Radar/GPR 2018",
+    "53937029": "Ground Penetrating Radar/GPR 2018",
+    "53937032": "Ground Penetrating Radar/GPR 2018",
+    "53937035": "Ground Penetrating Radar/GPR 2018",
+    "53937038": "Ground Penetrating Radar/GPR 2018",
+    "53937041": "Ground Penetrating Radar/GPR 2018",
+    "53937044": "Ground Penetrating Radar/GPR 2018",
+    "53937047": "Ground Penetrating Radar/GPR 2018",
+    "53937050": "Ground Penetrating Radar/GPR 2018",
+    "53937053": "Ground Penetrating Radar/GPR 2018",
+    "53937056": "Ground Penetrating Radar/GPR 2018",
+    "53937059": "Ground Penetrating Radar/GPR 2018",
+    "53937062": "Ground Penetrating Radar/GPR 2018",
+    "53937065": "Ground Penetrating Radar/GPR 2018",
+    "53937068": "Ground Penetrating Radar/GPR 2018",
+    "53937071": "Ground Penetrating Radar/GPR 2018",
+    "53937074": "Ground Penetrating Radar/GPR 2018",
+    "53937077": "Ground Penetrating Radar/GPR 2018",
+    "53937086": "Ground Penetrating Radar/GPR 2018",
+    "53937089": "Ground Penetrating Radar/GPR 2018",
+    "53937092": "Ground Penetrating Radar/GPR 2018",
+    "53937095": "Ground Penetrating Radar/GPR 2018",
+    "53937098": "Ground Penetrating Radar/GPR 2018",
+    "53937101": "Ground Penetrating Radar/GPR 2018",
+    "53937104": "Ground Penetrating Radar/GPR 2022",
+    "53937107": "Ground Penetrating Radar/GPR 2022",
+    "53937113": "Ground Penetrating Radar/GPR 2022",
+    "53937116": "Ground Penetrating Radar/GPR 2018",
+    "53937119": "Ground Penetrating Radar/GPR 2018",
+    "53937122": "Ground Penetrating Radar/GPR 2018",
+    "53937125": "Ground Penetrating Radar/GPR 2018",
+    "53937128": "Ground Penetrating Radar/GPR 2018",
+    "53937131": "Ground Penetrating Radar/GPR 2018",
+    "53937134": "Ground Penetrating Radar/GPR 2018",
+    "53937137": "Ground Penetrating Radar/GPR 2018",
+    "53937140": "Ground Penetrating Radar",
+    "53937149": "Ground Penetrating Radar/GPR 2018",
+    "53937152": "Ground Penetrating Radar/GPR 2018",
+    "53937155": "Ground Penetrating Radar/GPR 2018",
+    "53937158": "Ground Penetrating Radar/GPR 2018",
+    "53937161": "Ground Penetrating Radar/GPR 2018",
+    "53937164": "Ground Penetrating Radar/GPR 2018",
+    "53937167": "Ground Penetrating Radar/GPR 2018",
+    "53937170": "Ground Penetrating Radar/GPR 2018",
+    "53937173": "Ground Penetrating Radar/GPR 2018",
+    "53937179": "Ground Penetrating Radar/GPR 2018",
+    "53937182": "Ground Penetrating Radar/GPR 2018",
+    "53937185": "Ground Penetrating Radar/GPR 2018",
+    "53937188": "Ground Penetrating Radar/GPR 2018",
+    "53937191": "Ground Penetrating Radar/GPR 2018",
+    "53937746": "Hydrological Data",
+    "53937749": "Hydrological Data",
+    "53937752": "Hydrological Data",
+    "53937755": "Hydrological Data",
+    "53937758": "Hydrological Data",
+    "53937761": "Hydrological Data",
+    "53937767": "Soil Data/Spectral Induced Polarization",
+    "53937770": "Soil Data/Spectral Induced Polarization",
+    "53937773": "Soil Data/Spectral Induced Polarization",
+    "53937776": "Soil Data/Spectral Induced Polarization",
+    "53937779": "Soil Data/Spectral Induced Polarization",
+    "53937782": "Soil Data/Spectral Induced Polarization",
+    "53937785": "Soil Data/Spectral Induced Polarization",
+    "53937788": "Soil Data/Spectral Induced Polarization",
+    "53937791": "Soil Data/Spectral Induced Polarization",
+    "53937794": "Soil Data/Spectral Induced Polarization",
+    "53937797": "Soil Data/Spectral Induced Polarization",
+    "53937800": "Soil Data/Spectral Induced Polarization",
+    "53937803": "Soil Data/Spectral Induced Polarization",
+    "53937806": "Soil Data/Spectral Induced Polarization",
+    "53937809": "Soil Data/Spectral Induced Polarization",
+    "53937812": "Soil Data/Spectral Induced Polarization",
+    "53937815": "Soil Data/Spectral Induced Polarization",
+    "53937818": "Soil Data/Soil Texture",
+    "53937821": "Soil Data/Soil Texture",
+    "53937824": "Soil Data/Soil Texture",
+    "53937827": "Soil Data/Soil Texture",
+    "53937830": "Soil Data/Soil Texture",
+    "53937833": "Soil Data/Magnetic Susceptibility",
+    "53937836": "Soil Data/Magnetic Susceptibility",
+    "53937839": "Soil Data/Magnetic Susceptibility",
+    "53937842": "Soil Data/Magnetic Susceptibility",
+    "53937845": "Soil Data/Magnetic Susceptibility",
+    "53937848": "Soil Data/Magnetic Susceptibility",
+    "53937851": "Soil Data/Magnetic Susceptibility",
+    "53937854": "Soil Data/Field notes from Robinson2020",
+    "53937857": "Soil Data/Field notes from Robinson2020",
+    "53937860": "Soil Data/Field notes from Robinson2020",
+    "53937863": "Soil Data/Field notes from Robinson2020",
+    "53937866": "Soil Data/Field notes from Robinson2020",
+    "53937869": "Soil Data/Field notes from Robinson2020",
+    "53937872": "Soil Data/Field notes from Robinson2020",
+    "53937884": "Tracer data",
+    "53937887": "Tracer data",
+    "53937890": "Tracer data"
+  },
+  "license": {
+    "name": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "value": 2
+  },
+  "version": 1
+}

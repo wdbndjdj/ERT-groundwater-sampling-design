@@ -1,0 +1,5 @@
+# Additional numbering sensitivity
+
+The initial probe replay has been completed. A duplicated maximum-separation value was then noticed for the deep-to-shallow cross-hole direction: keys 580 and 711 have equal absolute separation to 12 decimals in the primary analysis but opposite predicted signed contrasts. The canonical smaller-key convention is well-defined and remains the main decision. It is not a unique physical optimum.
+
+Before scoring the alternatives, fix three rules for every available quota, direction and variant. Keep all strictly larger separation values. At a tied boundary fill remaining positions by the lowest key IDs (original), highest key IDs (reversal), or enumerate equally all subsets of the tied keys with the required size. Average the **losses of the decisions** under the last rule, not the probe measurements, the amplitudes or the final predictions. Reuse the same thresholding and disjoint final test. No best-performing key or ranking alternative is selected. Report the conditional effect of an arbitrary label, not a new competitor or a confidence interval.

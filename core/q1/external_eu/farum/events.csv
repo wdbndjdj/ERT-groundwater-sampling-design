@@ -1,0 +1,4 @@
+event,source,start_date,end_date,baseline_round,first_post_round,first_post_date,days_after_reported_end,horizontal_points,depth_min_m,depth_max_m,interval_basis
+F1,WRR_Table3_and_thesis,2019-08-27,2019-08-29,3,4,2019-08-30,1,7,13,17,WRR_section_2.2_and_thesis_section_2.1.4
+F2,WRR_Table3_and_thesis,2020-12-17,2020-12-19,8,9,2021-01-15,27,14,13.75,16.25,thesis_section_2.1.4_detailed_interval
+F2,DTU_report_Table2,2020-12-20,2020-12-22,8,9,2021-01-15,24,14,13,17,report_p3_broad_envelope

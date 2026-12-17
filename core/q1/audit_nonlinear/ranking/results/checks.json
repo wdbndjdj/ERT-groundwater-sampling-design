@@ -1,0 +1,82 @@
+{
+  "diagnostics": {
+    "eligible": 3138,
+    "fold_test_counts": [
+      397,
+      397,
+      397,
+      397,
+      397,
+      397
+    ],
+    "irls_max_field_delta": 5.162537064506978e-15,
+    "max_gradient": 3.0149635522006053e-15,
+    "nesting_error": 2.220446049250313e-16,
+    "port_depths": [
+      7.26,
+      9.09,
+      10.85,
+      12.77,
+      14.61,
+      16.43,
+      18.28,
+      20.12,
+      21.94,
+      23.78,
+      25.61,
+      27.46,
+      29.23
+    ],
+    "quadrature_error": 1.2434497875801753e-14
+  },
+  "hashes": {
+    "changes.csv": "08b28a750be116f2be7ba8b828c86356f0e7cd0bcb129b09af28bbceea8f07b3",
+    "cross.csv": "7d8d90219e0a4ff1be979897dec9d336b4a715a361c83c286fbd7dea505d39f6",
+    "decisions.csv": "9fe8ecbe291946973911abff54d537f4872f2461c82e10e95653e17d7ee3b0f8",
+    "fixed_pairs.csv": "4496ee48bbca5662467f1b5b136af0aa982fc2a57ec77c0ebc6227f33974f579",
+    "folds.csv": "786b41316d0d5250a65786cdbbcd9a6caea3bfeafab39ebe4d3091d9951c2a92",
+    "irls.csv": "423dc86d75dd0df53474bca35476fec40ba5259ee0c951e7bb82a2fc1e1e6f12",
+    "minima.csv": "8815646a94153c919674255bbba4300bab9b99083ec88b07a311fd320085ec4a",
+    "profiles.csv": "26406b93e28f4a16edcca1363995cb6e267c5124683ea34df10c3a2ac78cdb48",
+    "summary.csv": "0cbeb200ab914cfa8e5913385feb7837762e8fda9f6cf43d1742d0de7e6c2c96",
+    "truth.csv": "031de43289816fb369dd32306c936450ba07d9238914aa16f34332c157ccc072"
+  },
+  "inputs": {
+    "../ert_stage2/configs/inversion.json": "d708382bd667c958f8ab298a145d5d831ffa9543422623c7dad4adba608ade06",
+    "../ert_stage2/configs/study.json": "e0011328aa5dfe7e91f712b28df1046c4664738f4ec5af8868ed093c695e417d",
+    "../ert_stage2/dc3d.py": "1722da851fe4b96145b4afd44b172253910358edb95de26cb55f44353e3d3886",
+    "../ert_stage2/ertstudy.py": "cd5688a5685215fec2006d6a92d0a9deb8daecc29a68a0039e837d8cf778d93e",
+    "../ert_stage2/run_field.py": "61705f33767daaac38646fedf405d8436f217c1072dff16390d26a8a39d6b9e6",
+    "../ert_stage2/wet_controls.py": "8340a4323798b4312c929ee7d10f38b87577cf986b6287418aa38ec0c95b3db6",
+    "baselines/smooth_transfer.py": "7f03aa69c89a7616608937e1a52f102d9b5a68a97b236470be426a976af2a45d",
+    "cape/cape_data.py": "c3d326dfbc733fa19a92dc92180365beca8f5781b86422ca27c27e1604088461",
+    "cape/operator_cape.py": "af924aa97dac8a134533b43200470b1a0ea0e53924069ce868361ca287556802",
+    "cape/operators/primary.npz": "7d98dbac6fb9623923a6848772d7402d0c8a7c047c9609595dedb3744733b628",
+    "cape/operators/refined.npz": "4abc4a661ef9e61f2b599d1a93f485529180a234f7bfe572a206d408a03b2da1",
+    "challenge/common.py": "1ed634f5a60e2a7b02088ebfbae6fee764a006f9c044aca30ad5a39ef56f450f",
+    "external_na/derived/electrodes.csv": "121cabad785bed0f43540e4bd01e693e17bb810db7a590f068750588e3f29b4d",
+    "external_na/derived/geometry.csv": "b3418d519fb60fc821c2a3f3439780c298cea4d3537b596f4dd9a5cabc1f4ff2",
+    "external_na/derived/water_channels.csv": "40cd202727345803cbb84a449ede5d0579bb7a426bbfe85e2c5e2283bcd92c56",
+    "physics/buried.py": "275885309bd191717981b78990e2f41182ed1613612955e7dbf01eeb70eabd1a",
+    "physics/spectral.py": "80cb7bed9cb5ba8b35c4dc9c829d7f5edcca51eebcf050fdb4d275123eee4f73",
+    "sampling/rank.py": "6bc37bb5850b611b4f9b2b57671cb16d6241d0b95f85795bac1bf88e83d03975"
+  },
+  "n_disjoint": 8,
+  "numpy": "2.4.6",
+  "protocol": "cca22eab7a9a271ad473ac89a1c21ec9ee4cc851dadbe6252a024aa481bc7128",
+  "python": "3.13.12",
+  "rows": {
+    "changes": 120,
+    "cross": 36,
+    "decisions": 210,
+    "fixed_pairs": 78,
+    "folds": 720,
+    "irls": 24,
+    "minima": 30,
+    "profiles": 120,
+    "summary": 84,
+    "truth": 30
+  },
+  "scipy": "1.17.1",
+  "script": "5f73279e4e37e5f7a3f2ed9ff26011a54d87ffb03d3b4853a0fda0273c67aa94"
+}

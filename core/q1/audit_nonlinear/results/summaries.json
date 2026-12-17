@@ -1,0 +1,39 @@
+{
+  "B_minus_choice": {
+    "max_abs_fine_minus_coarse": 0.01557477444418292,
+    "opposite_nonzero_signs": 0,
+    "sign_changes": 0
+  },
+  "coarse": {
+    "blank_cells": 2700,
+    "max_score_difference": 1.7763568394002505e-15,
+    "n_decision_rows": 100100,
+    "n_loss_entries": 1401400,
+    "n_midpoint_decisions": 706,
+    "numeric_cells": 59700,
+    "paired_rows": 1040,
+    "realizations": 5005,
+    "score_rows": 3120
+  },
+  "fine": {
+    "blank_cells": 2700,
+    "max_score_difference": 1.7763568394002505e-15,
+    "n_decision_rows": 100100,
+    "n_loss_entries": 1401400,
+    "n_midpoint_decisions": 700,
+    "numeric_cells": 59700,
+    "paired_rows": 1040,
+    "realizations": 5005,
+    "score_rows": 3120
+  },
+  "mid_minus_choice": {
+    "max_abs_fine_minus_coarse": 0.015598799426305654,
+    "opposite_nonzero_signs": 1,
+    "sign_changes": 1
+  },
+  "uniform_minus_choice": {
+    "max_abs_fine_minus_coarse": 0.01135774738144546,
+    "opposite_nonzero_signs": 5,
+    "sign_changes": 5
+  }
+}

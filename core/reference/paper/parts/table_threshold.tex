@@ -1,0 +1,33 @@
+\begin{table}[!htbp]
+\centering
+\caption{What can an updated schedule gain over keeping the same pair? The first comparison values the size of the missed increase. The last three columns allow different ways of valuing detections above a threshold. All static competitors are optimized with hindsight.}
+\label{tab:threshold}
+\smallskip\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Mean shortfall} & \multicolumn{3}{c}{Largest advantage}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-7}
+Record & Selection rule & Tested & Fixed & One cutoff & $\Gamma$ & $\Gamma_{\rm well}$ \\
+\midrule
+Cape Cod & K & $76.34$ & $30.50$ & $0$ & $0$ & $0$ \\
+ & F & $75.41$ &  & $0$ & $0$ & $0$ \\
+ & Z & $45.57$ &  & $0$ & $0$ & $0$ \\
+ & ZK & $45.48$ &  & $0$ & $0.0033$ & $0.0033$ \\
+ & Smooth & $123.27$ &  & $0$ & $0.0048$ & $0.0048$ \\
+ & Two observed, four eligible & $67.98$ &  & $0$ & $0$ & $0$ \\
+ & Full profile & $31.93$ &  & $0.1333$ & $0.1667$ & $0.1667$ \\
+\addlinespace[5pt]
+Tank & K & $6.375$ & $0.019$ & $0$ & $0$ & $0$ \\
+ & F & $7.542$ &  & $0$ & $0.0104$ & $0.0046$ \\
+ & First K & $11.102$ &  & $0$ & $0$ & $0$ \\
+ & First F & $6.784$ &  & $0$ & $0.0111$ & $0$ \\
+ & Full profile & $0.794$ &  & $0$ & $0.0167$ & $0$ \\
+\addlinespace[5pt]
+Rifle & Two observed & $0.02368$ & $0.01828$ & $0.0048$ & $0.0110$ & $0.0103$ \\
+ & Full profile & $0.00385$ &  & $0.0172$ & $0.0248$ & $0.0233$ \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Shortfall units: $\mu\mathrm{S\,cm^{-1}}$ for Cape Cod specific conductance and tank conductivity; $\mathrm{mmol\,L^{-1}}$ for Rifle bromide. Fixed minimizes mean shortfall separately in each well. One cutoff is the largest difference in exceedance frequency against the best fixed pair per well at that cutoff. $\Gamma$ and $\Gamma_{\rm well}$ permit mixtures of cutoffs, against a common fixed pair or a separate pair at each well. These three columns are dimensionless; zero includes equality. The thresholds and weights are common to all wells of a record, not to different records. Cape Cod uses 4~m blocks. Two observed uses earlier two-depth results; Full profile uses all current depths. First K and First F retain the first distribution at each well.\end{minipage}
+\end{table}

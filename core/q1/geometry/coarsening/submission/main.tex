@@ -1,0 +1,123 @@
+% SI fragment. Requires amsmath and booktabs. No external files or main-text labels.
+\subsection{Vertical support, score rounding and fixed depth rankings}
+\label{sec:port-support}
+
+We repeated the Cape Cod sampling comparison in the main text with
+4, 2 and 1~m vertical inversion blocks. The forward mesh, observations,
+horizontal grid and each model's original coefficient penalty were held
+fixed. For each fit we used either the mean in the block containing the
+port or the smoothed intervals evaluated at the port itself. The point
+readout uses the same coefficients, not a new fit or additional data.
+These retrospective checks retain the main text's next-date shortfall
+and uniform averaging over tied selections.
+
+\begin{table}[htbp]
+\centering
+\caption{Depth choices over 15 dates. Counts give unsplit/split
+policies before and after allowing score rounding. Mean shortfalls
+are in $\mu\mathrm{S\,cm^{-1}}$. Matches count dates when Z and the
+upper template gave identical selection distributions; wins count
+dates when the template reduced shortfall.}
+\label{tab:port-support}
+\vspace{0.5em}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrrrrrrrr@{}}
+\toprule
+Block & Readout & \multicolumn{2}{c}{Policies, $k=2$}
+ & \multicolumn{2}{c}{Shortfall, $k=2$}
+ & \multicolumn{3}{c}{Matches} & Wins \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}
+(m) & & Before & After & K & Z and upper & $k=1$ & $k=2$ & $k=4$ & $k=4$ \\
+\midrule
+4 & Block mean & 3/11 & 9/29   &  76.34 & 45.57 & 14 & 14 & 11 & 2 \\
+2 & Block mean & 3/13 & 15/158 & 143.26 & 66.80 & 12 & 11 &  7 & 5 \\
+1 & Block mean & 3/11 & 13/139 & 144.85 & 66.80 & 11 & 11 & 10 & 3 \\
+\addlinespace
+4 & Point      & 3/11 & 11/137 &  90.69 & 66.80 & 14 & 13 & 10 & 3 \\
+2 & Point      & 3/11 & 11/137 & 144.85 & 66.80 & 12 & 12 &  9 & 3 \\
+1 & Point      & 3/11 & 11/137 & 144.85 & 66.80 & 11 & 11 &  9 & 3 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Fixed versus changing rankings.}
+The upper template ranks the ports by the weight of the 7.0--14.6~m
+interval alone, without daily electrical updates. Its two highest
+ports are 10.85 and 12.77~m for 4~m block means but 9.09 and 10.85~m
+for the other five readouts. The former pair is one of six tied
+completions under K on the original grid. Keeping that pair for
+all other readouts would lose to Z on 20 and 21 July 2002.
+
+Across supports, at eight decimals the template matched Z's shortfall
+in 251 of the 270 comparisons and reduced it in the other 19, all
+at four ports (Table~\ref{tab:port-support}). These comparisons reuse
+the same water profiles. At one and two ports the 34 differences in
+choice all gave zero clipped utility under both rules, not zero
+shortfall. At four decimals Z did better on 20 and 21 July for the
+4 and 2~m point readouts at two ports: the template tied three ports
+whereas Z selected a single pair.
+
+Equality of expected utility for \emph{every possible} water profile
+would identify the selection distribution $\pi$: for any $k$-set $A$,
+assign zero to its ports and one elsewhere. Expected utility is then
+$1-\pi(A)$. Equality on the archived profiles is weaker. For the 4~m
+block means, the three subset hulls, one per budget, have a decagonal
+Minkowski sum. Maximizing a common linear projection on the sum
+maximizes it on each hull separately. The ten vertices,
+ten edges and complete tie give 21 possible triples of selection
+distributions. Z used three. Only the upper template's triple was
+never worse than Z in all 45 comparisons.
+
+\pagebreak[2]
+\begin{samepage}
+\paragraph{Which ties are attainable?}
+With vertical weights fixed at eight decimals, the exact projections
+in the main text depend on direction alone. Rounding the fitted
+scores can merge adjacent levels. On the 2~m block grid K had a positive
+slope on 14 dates: four ports tied at the top on eight dates and a
+fifth, at 18.28~m, joined them on six. The remaining slope was negative.
+The five-way tie is impossible by exact projection even with both
+intervals: tying the first four requires equal coefficients, whereas
+the two weights at the fifth port sum to 0.99999998 rather than one.
+Only the zero direction would tie all five, but it ties every port.
+\par\end{samepage}
+
+For a given $k$, let $M$ and $J$ contain the ports strictly above and
+at or above the rounded cutoff, respectively. They must be nested
+prefixes of the same projected order, with \mbox{$|M|<k\leq |J|$}. Conversely,
+choose $\ell<u$ in the gaps just below and above the scores of
+$J\setminus M$, extending beyond the range if necessary. For each
+projected score $x$ and any spacing $q>0$, round
+\[
+ q\,\frac{x-(\ell+u)/2}{u-\ell}
+\]
+to the nearest multiple of $q$. The result is positive on $M$, zero
+on $J\setminus M$ and negative elsewhere. This gives precisely the
+uniform choice among $k$-sets containing $M$ and contained in $J$.
+The construction allows arbitrary scale and intercept for one budget
+at a time.
+
+We independently checked the enumeration by solving the strict linear
+inequalities that separate each prefix from its complement in one
+common direction. The enlarged classes contained all 1,080 fitted
+choices, compared with 18 exceptions for exact projections (the six
+five-way ties at three budgets). These scales need not be plausible
+for the data. For two ports and 4~m block means, the mean datewise hindsight
+minima fell from 70.27 to 66.72 for one interval and from 6.15 to
+4.68 for two; the best fixed values stayed at 76.34 and 45.57.
+
+\paragraph{Can a fixed selection rule reproduce Z exactly?}
+At four ports on the original block grid, even an arbitrary fixed
+lottery cannot match Z's daily shortfalls exactly. Let $d_t(A)$ be
+the shortfall of set $A$ minus that of Z on water date $t$. All 715
+sets satisfy
+\[
+ 16d_{\mathrm{29\,Jul}}(A)-13d_{\mathrm{4\,Aug}}(A)\geq128 .
+\]
+For any fixed mixture, the maximum absolute error is therefore at
+least $128/29~\mu\mathrm{S\,cm^{-1}}$. This bound is attained by
+keeping 9.09, 10.85 and 12.77~m and drawing the fourth port from
+14.61, 16.43, 25.61 and 27.46~m with probabilities $(19,1,1,8)/29$.
+This is a retrospective certificate, not a sampling recommendation.
+The static upper ranking matched Z on 13 dates and beat it twice.

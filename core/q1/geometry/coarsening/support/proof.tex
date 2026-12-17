@@ -1,0 +1,20 @@
+\paragraph{Independent check of the quantized class.}
+For a given budget, let $M$ be the ports strictly above the selection
+threshold and $B$ those at or above it. Rounding is monotone, so $M$
+and $B$ are nested prefixes of the same projected order, with
+$|M|<k\leq |B|$. Conversely, suppose one direction strictly separates
+both prefixes from their complements. Choose $\ell<u$ in the gaps
+immediately below and above the scores of $B\setminus M$, extending
+beyond the observed range when necessary. For any lattice spacing
+$q>0$, map each projected score $x$ to
+\[
+ q\,\frac{x-(\ell+u)/2}{u-\ell}.
+\]
+Rounding to the nearest multiple of $q$ gives positive scores on $M$,
+zero on $B\setminus M$ and negative scores elsewhere. No endpoint tie
+is needed. Thus every such pair produces exactly the uniform law on
+$k$-sets containing $M$ and contained in $B$. We checked all pairs
+by solving the strict separation inequalities directly, without an
+angular sweep. This characterization is for one budget at a time and
+allows unrestricted scale and intercept; it does not describe how
+often a fitted model enters a particular rounding bin.

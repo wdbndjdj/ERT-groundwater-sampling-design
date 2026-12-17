@@ -1,0 +1,59 @@
+{
+  "experiment": "Cape Cod F626 weak-doublet NaCl tracer test, 2002, Massachusetts, USA",
+  "data_doi": "10.4211/hs.d2481d34e4414494a24a0be0f14bd3a1",
+  "source_doi": "10.1029/2004WR003460",
+  "source_labels": "Singha & Gorelick (2005), paragraphs 8, 26, 36–41, 50; Figure 2. Positions in the local experimental coordinates, not a GPS survey.",
+  "geometry_source": "geometry.zip: elecposi.txt and irisseq.txt; 96 electrodes (24 per well). No surface or remote electrodes.",
+  "coordinate_system": "x,y in metres; z in metres positive down from land surface. x increases from F626I toward F626P.",
+  "injection_well": "F626I",
+  "injection_xy_m": [
+    2,
+    5
+  ],
+  "injection_well_depth_m": 26.5,
+  "injection_well_screen_description": "fully screened; the line interval is not the full well screen",
+  "injection_line_depth_m": [
+    7,
+    22.2
+  ],
+  "injection_distribution": "Depth-varying; not a point release. No digitised depth profile assumed.",
+  "pumping_well": "F626P",
+  "pumping_xy_m": [
+    12,
+    5
+  ],
+  "pumping_screen_depth_m": [
+    5.2,
+    26.2
+  ],
+  "pumping_intake_depth_approx_m": 7,
+  "multilevel_sampler_xy_m": [
+    7,
+    5
+  ],
+  "multilevel_sampler_xy_status": "nominal centre from published layout",
+  "water_table_approx_depth_m": 5.5,
+  "injection_start_nominal": "2002-07-16T08:08",
+  "injection_end_nominal": "2002-07-16T17:08",
+  "clock_basis": "No time zone specified. All 222 rows with cached HOURS in MLSdata2002.xls return this origin by subtraction. End inferred from 9 h duration. ERT has 15 header times, not per-shot clocks.",
+  "salt_duration_h": 9,
+  "freshwater_before_days": 8,
+  "freshwater_after_days": 20,
+  "injection_L_min": 13.3,
+  "pumping_L_min": 38.6,
+  "NaCl_mg_L": 2200,
+  "salt_mass_reported_kg": 15.3,
+  "nominal_injected_volume_L_from_rate_times_duration": 7182,
+  "water_specific_conductance_units": "uS/cm",
+  "nominal_injected_conductivity_mS_m": 470,
+  "forced_interwell_horizontal_groundwater_velocity_estimate_m_day": 1.9,
+  "natural_groundwater_velocity_estimate_m_day": 0.4,
+  "natural_gradient": 0.001,
+  "estimated_forced_gradient": 0.0055,
+  "hydraulic_conductivity_used_for_velocity_scale_m_day": 100,
+  "effective_porosity_used_for_velocity_scale": 0.28,
+  "velocity_caution": "Approximate forced-gradient interwell horizontal groundwater speed, not within-well velocity or timing of a tracer peak.",
+  "nominal_ert_snapshot_duration_h": 6,
+  "ert_times": "Use filename dates and suffixes. Fifteen monitor files have a matching B1 time label, whose clock semantics (start, midpoint or end) are not explicit. No measured time per row.",
+  "nonindependence": "One field injection. Repeated shots, shared dipoles, intersecting sensitivities and same-site times are not independent site replicates."
+}

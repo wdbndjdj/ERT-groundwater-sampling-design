@@ -1,0 +1,82 @@
+% Standalone fragment. Requires graphicx. Set \CoveragePlot to the graphic path before input if needed.
+\providecommand{\CoveragePlot}{coverage.pdf}
+\subsection{Training coverage on a fixed far test set}
+\label{sec:md-coverage}
+We classified a reciprocal key as far if all four electrodes lay more than
+2\,m horizontally from the surveyed injection well. The excluded disc contained
+21 of 96 electrodes. In each of five strict folds we withheld every training
+key sharing an electrode with the original fold, before applying quality or
+distance restrictions. The same far keys were then scored for all fits:
+591 of 1,810 common keys (87, 178, 59, 73 and 194 by fold), or 638 of 1,932
+and 649 of 1,947 under the separate t03 and t09 endpoint masks.
+These populations overlap.
+
+We compared full purged training ($T$) with far-only training ($N$).
+On the common set, $N$ retained 389, 335, 280, 340 and 221 of 1,058,
+1,085, 859, 749 and 640 training keys. All three controls matched those
+retained counts exactly: uniform row sampling ($U$); sampling stratified by
+quartiles of both acquisition positions and array span ($S$); and complete
+electrode deletions ($D$) also matching the number of represented electrodes.
+For each population and fold, we kept the closest 512 of 2,048 distinct
+eligible $D$ masks by root-mean-square imbalance in ten standardised order
+and geometry features. We paired independent fold draws by index and reused
+common masks across windows. The choices were fixed before these new scores
+were computed, not before earlier analyses of this experiment.
+
+Both the uniform-plus-shallow model $B$ and its extension $K$ with the
+screen signature used Huber loss and refitted order and electrode terms.
+Fixed penalties retained the original sum-loss precisions; scaled penalties
+multiplied all precisions by retained/full training size. Write $R$ for the
+equal-fold mean of within-fold median absolute errors and $G=R_B-R_K$.
+Percentage gain is $100G/R_B$ for that training condition; all contrasts
+below use absolute gains, not differences of percentages.
+
+\begin{table}[htbp]
+\centering
+\caption{Far-test gains in units of $100\ln|R|$ change. Subscripts $f$ and
+$s$ denote fixed and scaled penalties. Controls are means over 512 draws.
+The last column is the difference of unrounded gains.}
+\label{tab:md-coverage}
+\small\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\hline
+Window & $T$ & $N_f$ & $N_s$ & $U_s$ & $S_s$ & $D_s$ & $D_s-N_s$\\
+\hline
+Common t03 & .2580 & .0165 & .0286 & .2351 & .2333 & .2148 & .1862\\
+Common t04 & .2081 & .0141 & .0331 & .1993 & .1996 & .1736 & .1405\\
+Common t09 & $-.0431$ & .0334 & .0471 & .0360 & $-.0020$ & .0404 & $-.0067$\\
+Endpoint t03 & .2432 & $-.0036$ & .0039 & .2232 & .2097 & .2127 & .2088\\
+Endpoint t09 & .0059 & .0030 & .0267 & .0332 & $-.0131$ & .0326 & .0059\\
+\hline
+\end{tabular}
+\end{table}
+
+At common t03 and t04 the full gains of 44.57\% and 50.00\% fell to
+3.68\% and 5.54\% under $N_f$, or 5.86\% and 12.11\% under $N_s$.
+The contrasts $G(D_s)-G(N_s)$ exceeded both the row-reduction contrasts
+$G(T)-G(U_s)$ (0.0230 and 0.0088) and the penalty shifts
+$G(N_s)-G(N_f)$ (0.0121 and 0.0190). Omitting any one fold left the
+former contrasts positive (0.148--0.225 and 0.115--0.168).
+This depended on the error summary: at t04 the 90th-percentile contrast
+was 0.0451, versus a penalty shift of 0.0735.
+A smaller gain need not mean that $K$ failed: at t04, moving from $T$ to
+$N_f$ reduced $R_B$ by 0.1610 but increased $R_K$ by only 0.0329.
+
+The $D$ masks retained an average 11.23 near electrodes and 32.87\% of
+the original squared screen-column norm on the common panel, versus none
+and 7.48\% for $N$. Mean log-span imbalance was still 0.352 training
+standard deviations. The controls therefore distinguish the early gain
+loss from simple thinning or a change in penalty per key, but cannot
+separate spatial coverage from aperture, leverage or local error structure.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{\CoveragePlot}
+\caption{Prediction on unchanged far keys. (a) Signed median-error gains;
+positive values favour $K$. Horizontal ranges are the 2.5th--97.5th
+percentiles of the 512 matched electrode-deletion gains, not confidence
+intervals. (b) Separate errors for the two early common windows;
+lower values are better. Reduced training uses scaled penalties in both
+panels. Endpoint masks are shown separately, not as independent replications.}
+\label{fig:md-coverage}
+\end{figure}

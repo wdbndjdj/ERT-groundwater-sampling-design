@@ -1,0 +1,182 @@
+{
+  "units": "microSiemens per centimetre",
+  "exact_values": "Rational strings. Positive differences favour current.",
+  "models": {
+    "K": {
+      "mean_shortfall": {
+        "current": "6829/84",
+        "previous": "6829/84",
+        "first": "6829/84"
+      },
+      "previous": {
+        "comparator_minus_current": "0",
+        "changed_laws": 0,
+        "current_lower_equal_higher": [
+          0,
+          14,
+          0
+        ],
+        "leave_one_out_range": [
+          "0",
+          "0"
+        ]
+      },
+      "first": {
+        "comparator_minus_current": "0",
+        "changed_laws": 0,
+        "current_lower_equal_higher": [
+          0,
+          14,
+          0
+        ],
+        "leave_one_out_range": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "Z": {
+      "mean_shortfall": {
+        "current": "1353/28",
+        "previous": "1353/28",
+        "first": "1353/28"
+      },
+      "previous": {
+        "comparator_minus_current": "0",
+        "changed_laws": 1,
+        "current_lower_equal_higher": [
+          0,
+          14,
+          0
+        ],
+        "leave_one_out_range": [
+          "0",
+          "0"
+        ]
+      },
+      "first": {
+        "comparator_minus_current": "0",
+        "changed_laws": 1,
+        "current_lower_equal_higher": [
+          0,
+          14,
+          0
+        ],
+        "leave_one_out_range": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "ZK": {
+      "mean_shortfall": {
+        "current": "1353/28",
+        "previous": "357/4",
+        "first": "4264/21"
+      },
+      "previous": {
+        "comparator_minus_current": "573/14",
+        "changed_laws": 3,
+        "current_lower_equal_higher": [
+          1,
+          13,
+          0
+        ],
+        "leave_one_out_range": [
+          "0",
+          "573/13"
+        ]
+      },
+      "first": {
+        "comparator_minus_current": "12997/84",
+        "changed_laws": 10,
+        "current_lower_equal_higher": [
+          5,
+          7,
+          2
+        ],
+        "leave_one_out_range": [
+          "8699/78",
+          "4435/26"
+        ]
+      }
+    },
+    "F": {
+      "mean_shortfall": {
+        "current": "6745/84",
+        "previous": "961/12",
+        "first": "6829/84"
+      },
+      "previous": {
+        "comparator_minus_current": "-3/14",
+        "changed_laws": 2,
+        "current_lower_equal_higher": [
+          1,
+          12,
+          1
+        ],
+        "leave_one_out_range": [
+          "-17/13",
+          "14/13"
+        ]
+      },
+      "first": {
+        "comparator_minus_current": "1",
+        "changed_laws": 1,
+        "current_lower_equal_higher": [
+          1,
+          13,
+          0
+        ],
+        "leave_one_out_range": [
+          "0",
+          "14/13"
+        ]
+      }
+    },
+    "smooth": {
+      "mean_shortfall": {
+        "current": "1843/14",
+        "previous": "923/7",
+        "first": "6857/28"
+      },
+      "previous": {
+        "comparator_minus_current": "3/14",
+        "changed_laws": 2,
+        "current_lower_equal_higher": [
+          1,
+          12,
+          1
+        ],
+        "leave_one_out_range": [
+          "-1/13",
+          "4/13"
+        ]
+      },
+      "first": {
+        "comparator_minus_current": "453/4",
+        "changed_laws": 12,
+        "current_lower_equal_higher": [
+          3,
+          2,
+          9
+        ],
+        "leave_one_out_range": [
+          "787/13",
+          "3205/26"
+        ]
+      }
+    }
+  },
+  "eligible_surveys": 30,
+  "common_dates": 14,
+  "assignments": 210,
+  "gap_counts_days": {
+    "1": 10,
+    "2": 4
+  },
+  "checked_current_scores": 70,
+  "checked_alignment_means": 10,
+  "choice_seal_sha256": "92efd20b5f722687a7002bf452ae29d5b1fcaf56d210ac5efccae9ca936b8e44",
+  "water_aggregate_sha256": "0ef8098073976534b8e1b50da57038bd996b1de00efc792c569f46ff00d3e8f0"
+}

@@ -1,0 +1,279 @@
+% SI fragment. Requires amsmath, amssymb, booktabs and natbib. No global macros.
+\subsection{Reflection in the training wells and prediction on unseen wells}
+\label{sec:mirror-training}
+
+The symmetry of a single electrode layer in impedance tomography and of
+profile sensitivities in resistivity imaging is established
+\citep{Voutilainen2010,RobbinsPlattner2018}. Here we ask when it survives
+discretisation, regularisation and the selection of a location, and what it
+implies for prediction in the Cape Cod experiment
+\citep{SinghaGorelick2005,SinghaData2019}.
+
+\paragraph{From a reflected medium to the same training objective.}
+Let $R$ reflect the domain in a vertical plane, preserving the boundary
+conditions. Take bounded, uniformly positive scalar conductivity $\sigma$
+and balanced source and voltage-difference functionals $\ell$ and $r$,
+each unchanged by composition with $R$. For insulating boundaries on a
+connected bounded domain the weak equation is
+\[
+  \int_\Omega \sigma\,\nabla U\cdot\nabla\varphi\,dx=\ell(\varphi).
+\]
+For bounded functionals on $H^1(\Omega)/\mathbb R$ the solution is unique
+modulo constants. An orthogonal change of variables shows that $U\circ R$
+solves the reflected problem with conductivity $\sigma\circ R$; the
+measured difference $r(U)$ is unchanged. In three dimensions point
+evaluation is not bounded on this space. The argument applies to electrode
+averages, or to separated point poles where a reflection-compatible
+Green-function limit exists. For a tensor background the transformation
+is $Q^\top\sigma(Rx)Q$, with $Q$ the linear part of $R$.
+
+On the actual mesh let $K$ be the conductance matrix before fixing a
+potential, $\Pi$ the nodal reflection and $J$ the block reflection, with
+the exterior block fixed. For a reflection-closed mesh and weights, and
+actual training dipoles $s,r$ fixed by the reflection,
+\[
+ K(Jm)=\Pi K(m)\Pi^\top,\qquad \Pi^\top s=s,\qquad \Pi^\top r=r ,
+\]
+where $m$ is log conductivity. If $K(m)x=s$, the reflected solution is
+$\Pi x$ up to a constant. Because $r$ annihilates constants, the potential
+reference need not be on the plane. A shared return in a basis of pole
+solutions cancels on forming the physical dipole. This is distinct from
+moving a physical return electrode.
+
+At an invariant background, equality along each pair of reflected
+perturbations implies equality of their derivatives, also for the log
+absolute transfer when the reference transfer is nonzero. Write $S_T$
+for these derivatives on training rows $T$. For common modes $U$, local
+template $g_j$ and physical precision $H$, suppose
+\[
+ S_TJ=S_T,\qquad JU=U,\qquad Jg_j=g_{j'},\qquad J^\top HJ=H .
+\]
+Then $M_j=[U,g_j]$ and $M_{j'}$ give the same $S_TM_j$ and the same
+$M_j^\top H M_j$, including cross terms. Order and gain columns and their
+penalties depend on the same rows and electrode identities. With a
+positive-definite coefficient penalty, the two Huber objectives have the
+same unique minimiser for every response vector. Any restriction to
+inner fitting or validation rows preserves these equalities. The argument
+conditions on common eligibility; it does not equate data-selection
+mechanisms or assume a symmetric aquifer.
+
+\paragraph{Which locations are paired?}
+In fold~1, training wells 3 and 4 lie on $x=7$\,m. Reflection
+$(x,y)\mapsto(14-x,y)$ gives 54 pairs and nine fixed centres on the
+$13\times9$ grid. The injection and pumping sites form one such pair.
+In fold~6, training wells 1 and 2 lie on $y=5$\,m; reflection
+$(x,y)\mapsto(x,10-y)$ gives 52 pairs and 13 fixed centres, including
+each of the two reported sites separately. In each of the other four
+folds, the ideal isotropic half-space has an oblique reflection plane,
+but the mesh does not. Exact rational reflection of the grid returns
+none of its 117 centres to the grid in those folds.
+
+In the primary analysis the maximum absolute difference in inner scores
+between reflected candidates was $1.43\times10^{-14}$ or less. A pair
+won 29 of 198 outer comparisons, including the pre-salt and flagged
+contrasts. We ranked a pair by its mean inner score, broke ties between
+groups by minimum grid index and averaged the predictions within the
+winning group. At a top-ten boundary we split any remaining weight
+equally within the pair. Neither rule uses the outer responses.
+
+\paragraph{Separation, preference and fit.}
+For two frozen predictions $u,v$ on the same test rows let
+$\|a\|_w=\sum_i w_i|a_i|$ with $w_i>0$, $\sum_iw_i=1$,
+and $D=\|u-v\|_w/2$. For any single prediction $a$,
+\[
+ 2D\leq\|u-a\|_w+\|v-a\|_w
+ \leq 2\max(\|u-a\|_w,\|v-a\|_w).
+\]
+The midpoint $m_*=(u+v)/2$ attains the radius $D$ against the two
+vectors. It need not represent a single physical source. This result
+does not extend to median absolute error: for $u=(0,0,0)$, $v=(0,1,1)$
+and $a=(0,0,1)$ both median errors are zero although the median
+separation is one.
+
+For observations $y$ put $L_a=\|a-y\|_w$, $C=(L_v-L_u)/(2D)$ for
+$D>0$ and $E=(L_u+L_v)/2-D$. The triangle inequality gives $|C|\leq1$.
+Clipping each $y_i$ between $u_i$ and $v_i$ gives a vector $z$ with
+\[
+ \begin{aligned}
+ E&=\|y-z\|_w, &
+ L_u&=E+D(1-C), & L_v&=E+D(1+C),\\
+ L_{m_*}&=E+\|z-m_*\|_w, &
+ E+D|C|&\leq L_{m_*}\leq E+D .
+ \end{aligned}
+\]
+These identities follow coordinatewise, with the lower bound from
+$\max(L_u,L_v)\leq L_{m_*}+D$. The distance $E$ is to a box, not to
+the line segment obtained from one mixing weight. At $D=0$ the contrast
+$C$ is undefined. In fold~1 before saline injection, $D=0.373$ and
+$C=0.781$ favoured the injection template ($u$), yet $E=3.347$ in
+$100\,\Delta\ln|R|$ units. A strong preference can thus accompany poor
+fit to both predictions. With the same phase weights on all losses,
+the contrast of averaged losses is a $D$-weighted mean of defined
+contrasts, not their ordinary mean.
+
+\paragraph{Fixed-target noise comparison.}
+For two \emph{fixed} clean training vectors $t_0,t_1$ associated with
+fixed targets $u,v$, norm balls of training error radius $\rho$ overlap
+if and only if $\|t_0-t_1\|\leq2\rho$. A common observation then forces
+worst-case loss at least $D$, attained by the constant midpoint.
+Disjoint balls allow exact identification if these two hypotheses are
+exhaustive. For stochastic training laws with densities $p_0,p_1$ and
+total variation $\tau=1-\int\min(p_0,p_1)$, let $u_0=u,u_1=v$. Then
+\[
+ D(1-\tau)\leq\inf_{\widehat a}\max_{j=0,1}
+ \mathbb E_j\|\widehat a-u_j\|_w\leq D .
+\]
+For the lower bound, average the two risks, retain their common density
+and apply the triangle inequality. For Gaussian laws with common positive
+definite covariance $\Sigma$, the equal-prior likelihood test has equal
+error probabilities $\Phi(-d/2)$, $d=\|\Sigma^{-1/2}(t_0-t_1)\|_2$.
+Choosing the corresponding endpoint attains the lower bound
+$2D\Phi(-d/2)$. These are two-hypothesis examples, not an assumed survey
+noise law. The realised distance between \emph{fitted} vectors is not a
+lower bound on error against the field observations.
+
+\subsection{When the geometry is only approximately symmetric}
+\label{sec:mirror-certificate}
+
+\paragraph{A bound that includes coefficient refitting.}
+For aligned coefficient coordinates, let $X$ be the training design,
+$Z$ the test design and $P\succ0$ the full coefficient precision.
+For Huber loss with derivative $\psi_\delta$ equal to clipping at
+$\pm\delta$, define
+\[
+ F(\beta)=\sum_i\rho_\delta(x_i^\top\beta-y_i)
+            +\tfrac12\beta^\top P\beta,\qquad
+ g=X^\top\psi_\delta(Xb-y)+Pb .
+\]
+Here $b$ is any trial vector, $h=\arg\min_\beta F(\beta)-b$ and
+$\|h\|_A^2=h^\top Ah$. Initially set $A=P$. Monotonicity of the clipped
+score gives $\|h\|_A^2\leq-g^\top h$, so
+$\|h\|_A\leq r=\|g\|_{A^{-1}}$. With $e=Xb-y$, refine this bound by
+\[
+ s_i=r\sqrt{x_i^\top A^{-1}x_i},\qquad
+ \omega_i=\min\{1,(\delta-|e_i|)_+/s_i\},\qquad
+ A_{\rm new}=P+X^\top\operatorname{diag}(\omega_i)X .
+\]
+Set $\omega_i=0$ when $s_i=0$. Since $|x_i^\top h|\leq s_i$, at least
+the first fraction $\omega_i$ of the residual chord remains in the
+quadratic region whenever $\omega_i>0$. The score increment times
+$x_i^\top h$ is therefore at least $\omega_i(x_i^\top h)^2$.
+Summing yields the same bound with $A_{\rm new}$ and an updated $r$;
+no assumption about a fixed set of quadratic residuals is required.
+
+With evaluation rows $z_i^\top$ and $W=\operatorname{diag}(w_i)$,
+rowwise duality and the weighted root-mean-square bound give
+\[
+ \|Zh\|_w\leq B_j=r\min\left\{
+ \sum_i w_i\sqrt{z_i^\top A^{-1}z_i},\
+ \|W^{1/2}ZA^{-1/2}\|_2\right\}.
+\]
+Compute this separately for $j=0,1$ at the \emph{same} $b$, retaining
+both numerical gradients. Put $D_0=\|(Z_1-Z_0)b\|_w/2$,
+$B=B_0+B_1$ and $T=\|Z_1h_1-Z_0h_0\|_w$. The reverse triangle
+inequality gives
+\[
+ 2|D-D_0|\leq T\leq B,\qquad
+ \max(0,D_0-B/2)\leq D\leq D_0+B/2 .
+\]
+Thus a nonzero separation can be certified without first solving both
+problems to optimality. To bound a pooled validation median instead,
+use the maximum row leverage $r\max_i\sqrt{z_i^\top A^{-1}z_i}$ for
+each fit, add the maximum absolute direct difference and take the
+maximum over validation groups. A median changes by at most the largest
+absolute change of its inputs. This does not ensure a stable winner
+when score gaps are smaller.
+
+\paragraph{Numerical checks.}
+In 96 synthetic regressions we perturbed one design column and its
+penalty at four scales ($10^{-6},10^{-4},10^{-2},10^{-1}$).
+Each had 160 training rows, seven coefficients, 20 additional outliers
+among the training responses and 60 evaluation rows. All nine bounds
+from the initial penalty through eight refinements covered the refitted
+change. Median final bound-to-change ratios across the four groups
+ranged from 1.62 to 1.67.
+
+We next held field responses and support fixed and displaced all
+24 contacts of one \emph{training} well in the forward model. In fold~1
+we moved well~3 in $+x$ and used $(2,5)$ versus $(12,5)$\,m. In fold~6
+we moved well~1 in $+y$ and used the outermost grid pair on $x=7$,
+$(7,1)$ versus $(7,9)$\,m. The original plane rotates; the two wells
+remain coplanar. The templates were not rotated. The offsets were
+retrospective sensitivity scenarios, not estimates of survey error.
+We retained the 1\,m mesh, trilinear electrode interpolation, unit
+background, 1.25\,m horizontal width, 7--22.2\,m interval with 0.45\,m
+vertical smoothing, $H/64$ physical penalty, order and gain precisions
+3 and 1.2, and $\delta=1.5$. We used the first fit at each offset as
+$b$, explicitly refitted the other location to check the bound and did
+not repeat the grid search.
+
+\begin{table}[tbp]
+\centering
+\caption{Sensitivity to moving a training well. The signature gap is
+$100\|X_{1,\mathrm{local}}-X_{0,\mathrm{local}}\|_2/
+\|X_{0,\mathrm{local}}\|_2$. The relative half-width
+$q=100B/(2D_0)$ uses either the initial penalty ($q_0$) or eight
+refinements ($q_8$). Entries are medians over 30 unflagged monitoring
+files per fold, except for the indicated maximum. $D$ is in
+$100\,\Delta\ln|R|$ units.}
+\label{tab:mirror-bound}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+Fold & cm & Gap (\%) & $D$ & $q_0$ (\%) & $q_8$ (\%) &
+   Max $q_8$ (\%) & $B^{(8)}/T$ \\
+\midrule
+1 & 1  & 0.56 & 0.0933 &  6.46 & 0.39 &  0.73 & 2.30 \\
+1 & 5  & 2.84 & 0.0937 & 32.65 & 1.97 &  3.71 & 2.30 \\
+1 & 10 & 5.77 & 0.0941 & 66.15 & 3.96 &  7.55 & 2.31 \\
+6 & 1  & 0.34 & 0.1776 &  1.61 & 0.54 &  5.28 & 1.24 \\
+6 & 5  & 1.70 & 0.1781 &  8.10 & 2.76 & 27.18 & 1.24 \\
+6 & 10 & 3.43 & 0.1788 & 16.33 & 5.61 & 55.73 & 1.24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Including the pre-salt contrast, two flagged files and zero offset gave
+264 paired comparisons. No retained training row changed sign or failed
+the numerical screen. Independent tangent and edge-product derivatives
+agreed within $1.7\times10^{-15}$ in relative Euclidean norm. At zero
+offset the largest absolute discrepancy from the archived predictions
+was $1.13\times10^{-12}$ or less. An independent calculation using
+linear solves and a generalised eigenproblem agreed with the
+Cholesky-based bounds to within $1.6\times10^{-13}$ after scaling by
+the larger of one and the independently computed bound. No explicit
+refit violated its interval.
+
+In the 180 nonzero-offset comparisons in Table~\ref{tab:mirror-bound},
+the initial bound certified $D>0$ in 174 and the refined bound in all
+180. The other 18 nonzero-offset comparisons, kept separate, also had
+positive refined lower bounds. The bounds were not uniformly tight:
+the largest refined bound-to-change ratio was 29.26 in fold~1, and
+the largest relative half-width was 55.73\% in fold~6. A bound on
+separation between two specified predictions neither establishes that
+the training data distinguish their locations nor quantifies the error
+of either forecast against the aquifer.
+
+\paragraph{A counterexample to exact equality after displacement.}
+In a homogeneous half-space with depth positive, use
+$A_\epsilon=(\epsilon,0,1)$, $B=(0,1,1)$, $C'=(0,0,2)$,
+$M=(0,1,2)$ and $N=(0,1,3)$. Consider $A_\epsilon B MN$ and $C'B MN$
+at reflected targets $s_\pm=(\pm1,0,1)$. Suppressing a common constant,
+put $G_a(s)=|s-a|^{-1}+|s-a^*|^{-1}$ with surface image $a^*$.
+For the first row the point kernel is
+$k=-\nabla(G_{A_\epsilon}-G_B)\cdot\nabla(G_M-G_N)$.
+At zero offset the two columns coincide. Differentiating
+$k(s_+)-k(s_-)$ at zero gives $-0.539279$ to six decimal places.
+At $\epsilon=0.01$ the two-row matrix, to the precision shown, is
+\[
+ \begin{pmatrix}
+ -0.0357642 & -0.0303703\\
+  0.0530702 &  0.0530702
+ \end{pmatrix},
+ \qquad \det\simeq-2.86255\times10^{-4}.
+\]
+Both reference transfers are nonzero, so rowwise log normalisation
+preserves rank. Here moving a single electrode defeats a rescaling of
+one local column into the other. This is not a rank statement after
+adding nuisance columns or a claim of useful separation in field noise.

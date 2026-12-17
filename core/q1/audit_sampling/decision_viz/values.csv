@@ -1,0 +1,13 @@
+panel,series,condition,decision_dates,target_ports_selected,q,q_exact,mean_shortfall_uS_per_cm,shortfall_exact
+a,K_four,hold,15,2,,,76.3444444444,6871/90
+a,K_four,before_d,15,2,,,67.9834705075,991199/14580
+a,K_four,through_d,15,2,,,60.4856394689,142864661/2361960
+a,all_13,hold,15,2,,,145.584188034,340667/2340
+a,all_13,before_d,15,2,,,150.916394065,30369122350747/201231433728
+a,all_13,through_d,15,2,,,133.729187574,5580164628189781807/41727350097838080
+b,upper_and_Z,both_usable,15,2,0,0,45.5666666667,1367/30
+b,upper_and_Z,crossover,15,2,0.427824267782,409/956,47.9553521618,2750719/57360
+b,upper_and_Z,one_usable,15,2,1,1,51.15,1023/20
+b,persistence_13,both_usable,15,2,0,0,31.9333333333,479/15
+b,persistence_13,crossover,15,2,0.427824267782,409/956,47.9553521618,2750719/57360
+b,persistence_13,one_usable,15,2,1,1,69.3833333333,4163/60

@@ -1,0 +1,33 @@
+# Tank replay: two depths at each well
+
+This exploratory extension uses the original Foster & Singha (2021) laboratory archive, HydroShare DOI 10.4211/hs.2a2ccab0b4ff4c9f9be97a9aff4f0b27 (CC BY-NC 4.0). Obtain it separately under its terms through the companion tank workflow. No source measurements, individual estimates or workbooks are included here. These results are from this reanalysis; no endorsement by the dataset authors is implied.
+
+## Reproduce
+
+After completing the tank reproduction, from `OUT/study/q1` run:
+
+```text
+python -B external_candidates/tank_eval/replay.py --tank ../../tank_private/q1/external_lab/tank --out ../../tank_decisions --reference external_candidates/tank_eval/reference
+python -B external_candidates/tank_eval/readback.py --tank ../../tank_private/q1/external_lab/tank --results ../../tank_decisions
+```
+
+The first command requires a **new** output directory and a trusted, already built private tank tree including its companion `ert_stage2`, `q1/challenge` and `q1/physics` modules. It verifies the local input hashes, reuses the DC operator and imports the original tank design, splitting and fitting code. It uses one process and one BLAS thread. No downloads or PDE solves. A changed output path suffices to repeat. NumPy and SciPy are needed; the optional second command requires openpyxl as in the tank dependencies. The archived workbook is opened in memory, read-only; an Excel extension warning does not affect the checked cells. The second command independently checks 55 primary means by reading the original EC worksheet, using its 20 cm above base, 10 cm above base and base columns, rebuilding the panel and enumerating all consistent orders for each tied score vector. It does not refit.
+
+The input lock is `../../protocols/14_tank_decisions.md` (SHA-256 eb679a611242f12feacc7f54060685cdec8cd53ca48115d9887e8f58f45471d3). Only the surface-based, within-well task is implemented. The optional across-well task is not part of this module. For typesetting, input `external_candidates/tank_eval/tank_decision` immediately after the tank analysis.
+
+## Time, support and scoring
+
+- Each of six wells has two embedded channels but three handheld depths. No embedded voltage enters this test. The decision on positive round r uses the last 12 h bin for which **both** the nominal end and last observed electrical timestamp have passed. The target is strictly r+1, not the next complete visit. Handheld EC is in microS/cm without an assumption of temperature compensation. The water reference is each port at time zero; the electrical reference is the median of 100 ln |R| over 99 complete pre-injection scans. The clocks share an origin, not an averaging window.
+- All 153 surface keys pass the pre-checks. Only key 29 fails the 80% test, in bins 2 and 3, so the cumulative mask matches the archived 152 from bin 2 onward. Bin 1 is never used. The 46-scan structural exclusion is retrospective, not information assumed available in the field. K/F coefficients and F's search are separate for each bin and outer training set. At each depth the four physical fields are averaged, not the predictions of an all-electrode fit. No current or later handheld value is passed to the fitter.
+- For the reference-plus-present-bin alternative only, 12 distinct masks-by-time require fresh fits on all 153 keys (48 outer training sets). Bins 2 and 3 retain the same 152 and use the archived fields. The same folds, physical basis, nuisance terms, penalty and nested 118-position search are used. No current-bin-only fit is substituted for the main cumulative comparison.
+- Depths below the sand surface are 0.16, 0.26 and 0.36 m (second through fourth blocks, last clipped to the tank base). At all three the upper sheet vanishes. Every field must be a constant plus a multiple of the same decreasing depth vector; this is checked before scoring. After rounding the signed scores to eight places, omit one of the lowest-ranked depths uniformly. Compute the maximum positive EC rise captured by each pair **before** averaging over ties. Loss is the difference from the largest rise at that well. The first field's pair distribution is held per well, not a common draw.
+- In the main panel the six named wells must have every depth available at both rounds and at time zero. Transitions are r=6--23 and 26--31, 24 in total, representing 14 electrical bins. The 144 well-transitions are **not** independent replicates. Rounds are 2.80--27.24 h apart. Choice frequencies are retrospective; no within-round sampling clocks are inferred.
+
+## Aggregate files
+
+`summary.csv` has 185 rows. `--reference` checks non-metric fields exactly and the two mean columns to absolute error below 1e-7. `audit.json` includes the panel, refit counts, changes relative to the main support, protocol hash and a fingerprint of the selection probabilities. Alternative private outputs from the canonical reproduction should be checked numerically, not by comparing container bytes.
+
+- `primary` and `baseline_and_bin` use exactly the same 24 transitions. `transition` weights supported wells equally within each transition, then transitions equally. `bin` also averages transitions inside each bin before giving each bin equal weight. `first_per_bin` retains only its first eligible decision. Injection denotes electrical bins 1--6; the six-well phase totals are 8 and 16 transitions. Phase subsets retain the first distribution from the full panel.
+- `target_complete` and `all_target_complete` need all targets but not current readings; hence no water persistence rule. `six_available` and `all_available` keep each well's complete consecutive triples. `well` weights wells equally after averaging that well's eligible transitions. `all_complete` needs complete current and target panels at all 44 wells (only seven transitions).
+- `upper`, `extremes` and `lower` are the three fixed pairs in increasing depth order. `uniform` draws a pair uniformly. `current_water` uses the signed changes at **all three** depths on r, not feedback limited to the selected two. `fixed_pooled` and `fixed_per_well` minimize the mean with hindsight, in each reported subset and weighting. Positive `gain_over_upper` means less loss. Counts are unweighted well-transitions, even under bin weighting. Distribution changes are relative to each well's first or preceding **eligible** choice in that panel, with both distributions evaluated on the same target. This diagnostic never joins nonadjacent water rounds as a prediction pair. A payoff change requires an absolute difference above 1e-9; `mixed` counts non-deterministic choices at the selection boundary.
+

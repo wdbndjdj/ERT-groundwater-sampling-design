@@ -1,0 +1,13 @@
+{
+  "sha256_lf": {
+    "../../ert_stage2/configs/study.json": "addbb07af5a360f25e870243ca9087d492f96e142bfd39f5c83941f68bf96ff4",
+    "../../ert_stage2/identifiability/basis.csv": "96a91c8117d55b1eecc5e205e733cc50c3f9e8e851a00448ceedd8130956fb34",
+    "../baselines/DESIGN.md": "b434b83aba34254f38a97e916b11c2f8b1707c939f5303cbfff1b67cabe3749c",
+    "../baselines/nested.py": "478cbf320771fdebcc9b012cd866895de1fdfaf12ab5ebaf42206b7aaf7ebc7c",
+    "COMPARISON_PLAN.md": "55eb64b77f292e1b11baf575b248faf30860cb8b080fbbc764510451163e9d4e",
+    "score_chemistry.py": "713098d5b930aa8558f206f1dfa9c00877e01bb6b19ce16d9655c8804c4f97cd",
+    "tables/chem_lock.json": "7e14bda6cbc3dd61aee8b1ebb9189905974b58f3ea386ec5fe4e0920937bf7e7",
+    "tables/site_grid.csv": "dffec1cbcb404d8b0b07349f75f8fd65ad963539198e1f9001ebd423c9ebf9c3"
+  },
+  "version": 1
+}

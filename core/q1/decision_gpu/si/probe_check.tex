@@ -1,0 +1,24 @@
+\paragraph{Exact probe probabilities and sensitivity to ties.}
+For each of 33 Cape Cod contrasts and four directions, we counted all
+one- and four-probe subsets without replacement. We selected the frozen
+prediction ($I$ or $P$) with lower probe mean absolute error (MAE), using
+their predictive midpoint for differences within $10^{-10}$. A joint win
+required strictly lower MAE than both the midpoint and the background
+model $B$ on the same held-out electrodes. We averaged these indicators,
+not the MAEs, over possible selections within each task. We retained ties
+separately; no comparison was undefined. Within each design, we averaged
+directions and unflagged contrasts within dates, then weighted dates
+equally within phases. Two flagged contrasts remain in the task tables.
+Neither subsets nor dates were treated as independent replicates.
+
+Exact integer counts agreed with direct enumeration of all 3,001,629,376
+four-probe subsets across tasks. Relative to the exact values, the
+original 1,024 draws per task differed by at most 0.00191 in phase-mean
+MAE and 0.68 percentage points in phase-mean joint wins. Rank ties mattered
+more in some comparisons. For one cross-hole probe during passage, drawing
+uniformly among keys tied at the cutoff changed the joint win rate from
+50.0\% under the canonical key order to 66.7\%. In a separate deterministic
+check, we observed every member of a tied cluster and split the remaining
+weight equally before choosing a prediction. This required two rather
+than one or five rather than four observations when a tie crossed the
+cutoff, so it was not a matched-budget comparison.

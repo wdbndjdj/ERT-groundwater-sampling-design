@@ -1,0 +1,130 @@
+% Input from the analysis root. Requires graphicx; no external references.
+\section{Electrical checks and two-depth monitoring}
+\label{sec:monitoring-checks}
+
+\subsection{From signed readings to prediction errors}
+
+Reversing one dipole reverses the resistance sign; exchanging current
+and potential dipoles does not. We verified polarity against the
+half-space for each field site and the perforated insulating box for the
+tank. The tank retained 148 configurations with at least 80\% valid
+readings per endpoint.
+
+\begin{table}[!htbp]
+\centering
+\caption{Signed inputs and primary grids. The extra block groups exterior
+cells. The tank grid precedes excision. Checks count model, test set
+and time combinations.}
+\label{tab:unit-checks}
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrr@{}}
+\hline
+Site & Resistance ($\Omega$) & Forward cells & Blocks & Checks\\
+\hline
+Maryland & $V_{\rm p}/I_{\rm n}$ (mV/mA) & $38\times39\times11$ & $8\times8\times4+1$ & 105\\
+Cape Cod & Column J & $30\times26\times39$ & $8\times6\times6+1$ & 12\\
+Farum & TX2 \texttt{Res} & $49\times45\times88$ & $15\times13\times11+1$ & 48\\
+Tank & $V_{\rm p}/I_{\rm n}$ (mV/mA) & $131\times88\times12$ & $20\times12\times4$ & 312\\
+\hline
+\end{tabular}
+\endgroup
+\end{table}
+
+Sensitivity row sums differed from $-1$ by less than $4.1\times10^{-10}$.
+This checks normalization, not accuracy. In the 477 checks in
+Table~\ref{tab:unit-checks}, the median, mean and 90th percentile of
+absolute errors recomputed from stored predictions agreed with the
+reported scores to within $4\times10^{-13}$ scaled log units.
+
+\subsection{What can two monitored depths tell us on the next visit?}
+\label{sec:budget-feedback}
+
+We kept the Cape Cod baseline fixed and used only the two monitored
+depths for feedback. We drew the first pair uniformly from all 13
+ports or from the four tied under K at eight decimals (10.85, 12.77,
+14.61 and 16.43~m). Holding a draw from the four reproduces K's expected
+daily reward, not necessarily its sequence of visits.
+
+From the latest available pair we retained the port with the larger signed
+increase (uniform tie break) and drew the next port uniformly from the rest,
+including the dropped port. The strict rule used visits before decision
+day $d$; the alternative included visits on $d$. Until results arrived,
+we kept the first pair. Ten gaps between decisions were one day and four
+were two days. We propagated the probabilities of the last two pairs
+exactly to account for pending results.
+
+Feedback reduced mean shortfall under both rules for four candidates
+but increased it under the strict rule for 13 (Fig.~\ref{fig:feedback-loss}a).
+Using the top two of \emph{all} 13 ports at the latest available visit,
+with a uniform pair until then, gave 138.40~$\mu$S\,cm$^{-1}$ before
+$d$ and 32.82 through $d$.
+Decision-day persistence also uses a full profile on dates without a
+scheduled visit. Neither full-profile rule meets the two-depth budget.
+
+\subsection{One large increase or two?}
+\label{sec:two-endpoints}
+
+We rescored the original pairs retrospectively without refitting.
+We applied each criterion to nonnegative increases before averaging over
+ties. Among all 78 pairs, the two largest increases jointly attain all
+three daily optima (Table~\ref{tab:two-endpoints}). The pair mean and
+its shortfall are halfway between their respective extremes, so these
+are not three independent tests. Full-profile persistence had less
+shortfall than the fixed upper pair for the maximum but more for both
+alternatives.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\linewidth]{audit_sampling/decision_viz/decision_viz.pdf}
+\caption{Next-day shortfall in specific conductance. Scales differ.
+(a) Dashed lines hold the first pair fixed. (b) Loss affects target
+records only, not the choice of ports.}
+\label{fig:feedback-loss}
+\end{figure}
+
+\begin{table}[!htb]
+\centering
+\caption{Mean shortfall over 15 dates ($\mu$S\,cm$^{-1}$). The daily
+optima averaged 240.533, 210.633 and 180.733. Grouped rules had identical
+daily pair distributions.}
+\label{tab:two-endpoints}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\hline
+Rule & Maximum & Mean & Minimum\\
+\hline
+B, K, positive unsplit template & 76.344 & 104.633 & 132.922\\
+F & 75.411 & 103.700 & 131.989\\
+Z & 45.567 & 51.150 & 56.733\\
+ZK & 45.478 & 51.106 & 56.733\\
+Smooth & 123.267 & 124.117 & 124.967\\
+Background and matched & 126.283 & 126.158 & 126.033\\
+Well-favoured, retuned & 125.411 & 125.722 & 126.033\\
+Fixed upper template & 45.567 & 51.150 & 56.733\\
+Negative unsplit template & 228.967 & 202.183 & 175.400\\
+Uniform pair & 145.584 & 156.403 & 167.221\\
+Nearest midpoint & 95.000 & 121.125 & 147.250\\
+Shallowest pair & 124.033 & 125.033 & 126.033\\
+Full-profile persistence & 31.933 & 69.383 & 106.833\\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{samepage}
+Z selected the upper pair (10.85 and 12.77~m) on 14 dates and matched
+its rewards on all 15. ZK selected the pair on nine dates. Its
+expected maximum and mean differed on only one date; its minimum never
+differed. No fixed pair reproduced K's expected daily rewards. All
+three criteria target high local responses, not a representative profile.\par
+\end{samepage}
+
+Suppose exactly one record is lost with probability $q$, each equally
+likely regardless of value; otherwise both are usable. With no
+replacement, expected reward is $(1-q)$ times the maximum plus $q$
+times the mean. Before losses, the top two still attain the optimum.
+Mean shortfall for persistence minus that for the upper pair or Z is
+\mbox{$(956q-409)/30$~$\mu$S\,cm$^{-1}$}. Persistence does better below
+$q=409/956$ and worse above it (Fig.~\ref{fig:feedback-loss}b). This
+scenario estimates neither failure rates nor costs.

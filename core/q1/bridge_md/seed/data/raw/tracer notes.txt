@@ -1,0 +1,5 @@
+conc_data_by_depth
+is the concetration data that was sampled before during and after the tracer and rainfall experiment. The tracer was a sodium bromide tracer.
+
+Groundwater samples were collected from the multilevel samplers before the experiment (June 9, 2022) and on the morning of day three (June 22, 2022, the day after the simulated rainfall event). Samples were collected using a multi-channel peristaltic pump for discrete depth sampling. Before sample collection, all multilevel ports (ten per sampler) were fully purged. In general, the purging process removed ∼ 180 ml of groundwater, equivalent to three times the tubing volume of the deepest sampling port. Samples were stored at 4 °C in 20 ml polyethylene bottles prior to laboratory analysis and filtered to 0.45 
+ with cellulose membrane syringe filters. Concentrations of Br- were determined by colorimetry on a flow injection analyzer (Lachat Quickchem 8500 Series 2). The method detection limit was 0.18 mg/L, and analytical uncertainty was <6 % based on the reproducibility of a 1 mg/L check standard for Br-.

@@ -1,0 +1,153 @@
+\subsection{Maryland: injection, sprinkling and survey coverage}
+\label{sec:md-event-time}
+
+\paragraph{Survey timing.}
+S denotes a survey and t a contrast: t03 uses only S02 and S04.
+The published timeline places injection at about 18:30--21:30 on
+20 June 2022 and sprinkling at about 10:00--21:00 on 21 June
+\citep[Figs.~3.3, 3.4 and 3.8]{ThompsonThesis2025}. These are graphical
+estimates, not valve records. S07 mixed acquisition settings. No retained
+contrast spans the start of sprinkling.
+
+For each well and each 5~cm time-domain reflectometry (TDR) probe,
+we took the median from the first through the last stamped survey minute
+\citep{ThompsonData2026}. We then took the median across the three probes.
+Table~\ref{tab:md-event-time} uses two clocks for the same TDR record:
+the workbook is one hour ahead of the reconstructed logger.
+
+\begin{table}[htbp]
+\centering
+\caption{Maryland survey starts (June day and time) and changes in water
+level (m) and volumetric water content (\(\mathrm{m^3\,m^{-3}}\)),
+later minus earlier. Dashes denote missing well observations.}
+\label{tab:md-event-time}
+\smallskip
+\small
+\setlength{\tabcolsep}{1.7pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllrrrrr@{}}
+\hline
+& & \multicolumn{2}{c}{Survey starts} & \multicolumn{3}{c}{Water level} &
+\multicolumn{2}{c}{TDR} \\
+\cline{3-4}\cline{5-7}\cline{8-9}
+Window & Surveys & Earlier & Later & WMD1 & WMD2 & WMD3 & Sheet & Logger \\
+\hline
+t03 & S02--S04 & 20 18:42 & 20 21:37 & \(-0.861\) & \(-0.030\) & \(-0.027\) & \(-0.0040\) & \(-0.0010\) \\
+t04 & S03--S05 & 20 19:37 & 20 23:37 & \(-0.906\) & \(-0.037\) & \(-0.031\) & \(-0.0010\) & \(+0.0050\) \\
+t05 & S04--S06 & 20 21:37 & 21 01:37 & \(-0.044\) & \(-0.025\) & \(-0.023\) & \(+0.0020\) & \(+0.0040\) \\
+\hline
+t09 & S08--S10 & 21 13:24 & 21 18:42 & \(+0.590\) & \(+0.719\) & \(+0.376\) & \(+0.0655\) & \(+0.0780\) \\
+t10 & S09--S11 & 21 16:06 & 22 08:35 & \(-0.111\) & \(-0.110\) & \(+0.232\) & \(-0.0205\) & \(-0.0225\) \\
+t11 & S10--S12 & 21 18:42 & 22 13:22 & -- & -- & -- & \(-0.0535\) & \(-0.0730\) \\
+t12 & S11--S13 & 22 08:35 & 23 08:15 & -- & -- & -- & \(0.0000\) & \(+0.0245\) \\
+\hline
+\end{tabular*}
+\end{table}
+
+\paragraph{Before sprinkling.}
+Both t03 and t04 begin during injection. Water levels fell most at the
+nearest well, WMD1. Omitting two flagged readings in S02 changes the
+t03 fall from 0.861 to 0.873~m. On the 1,810 common configurations, K
+reduced mean fold MdAE relative to B by 40.40\%, 54.00\% and 1.59\%
+at t03, t04 and t05. The gain had therefore almost disappeared before
+sprinkling. These changes do not isolate bromide from the hydraulic
+response to injection.
+
+\paragraph{During and after sprinkling.}
+Both t09 surveys fell within sprinkling. Shallow water content increased
+under both clocks. Shifting both survey intervals by \(\pm30\)~min
+preserved all three water-level rises. We omit WMD4 because
+three of six corrected water columns in S08 were nonpositive. At t09
+with full training, K reduced mean fold MdAE relative to B by 5.72\%
+overall but not on the distant subset below. Both t10 and t11 span
+sprinkler shutoff and the following
+night. S12 and S13 lack concurrent well records. The reported absence
+of measurable natural rain covers 20--22 June, not 23 June. The t12 TDR
+change establishes neither rain nor recovery.
+
+\paragraph{Fixed distant tests.}
+Of 96 contacts, 21 were within 2~m horizontally of the well. We excluded
+all contacts in each original test fold from training before filtering.
+A distant configuration requires all four distances to exceed 2~m.
+The five common folds scored 87, 178, 59, 73 and 194 such configurations.
+Full training (T) used 640--1,085 configurations per fold, distant-only
+training (N) 221--389. For both, F used the same distant validation
+sets (44--161 configurations per inner fold). Although the exact well
+location was not a candidate for F, it defined the distance mask.
+
+\begin{table}[htbp]
+\centering
+\caption{Gains \(G=R_{\rm B}-R_{\rm K}\) in scaled log units on 591 common
+distant configurations. The last two rows use endpoint-only masks
+(638 of 1,932 and 649 of 1,947), not replications. The last two columns
+split \(G(T)-G(N_s)\) before rounding.}
+\label{tab:md-coverage}
+\smallskip
+\small
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\hline
+Window & T & \(N_f\) & \(N_s\) & \(U_s\) & \(S_s\) & \(D_s\) & \(\Delta L\) & \(\Delta P\) \\
+\hline
+Common t03 & 0.2580 & 0.0165 & 0.0286 & 0.2351 & 0.2333 & 0.2148 & 0.1431 & 0.0863 \\
+Common t04 & 0.2081 & 0.0141 & 0.0331 & 0.1993 & 0.1996 & 0.1736 & 0.2142 & \(-0.0392\) \\
+Common t05 & 0.0005 & \(-0.0032\) & \(-0.0018\) & 0.0016 & 0.0021 & 0.0021 & 0.0119 & \(-0.0096\) \\
+Common t09 & \(-0.0431\) & 0.0334 & 0.0471 & 0.0360 & \(-0.0020\) & 0.0404 & 0.1771 & \(-0.2674\) \\
+Common t10 & \(-0.0250\) & 0.0055 & \(-0.0001\) & \(-0.0101\) & \(-0.0010\) & \(-0.0101\) & 0.0822 & \(-0.1071\) \\
+Common t11 & 0.0018 & 0.0232 & \(-0.0011\) & 0.0018 & \(-0.0076\) & \(-0.0176\) & \(-0.0041\) & 0.0070 \\
+Common t12 & \(-0.0237\) & \(-0.0064\) & \(-0.0144\) & \(-0.0137\) & \(-0.0170\) & \(-0.0172\) & 0.0082 & \(-0.0175\) \\
+\hline
+Endpoint t03 & 0.2432 & \(-0.0036\) & 0.0039 & 0.2232 & 0.2097 & 0.2127 & 0.2211 & 0.0182 \\
+Endpoint t09 & 0.0059 & 0.0030 & 0.0267 & 0.0332 & \(-0.0131\) & 0.0326 & \(-0.3433\) & 0.3225 \\
+\hline
+\end{tabular*}
+\end{table}
+
+\begin{samepage}
+\paragraph{Matched deletions.}
+In Table~\ref{tab:md-coverage}, \(f\) fixes penalties and \(s\) scales
+all precisions by the retained fraction per fit. Controls report mean
+\(G\) over 512 masks with as many training rows as N: random rows (U),
+rows stratified by quartiles of both reading positions and span (S),
+or whole-electrode deletions (D). We fitted only B and K for these masks.
+D also matched active contact counts. Of 2,048 candidates per fold we
+kept the closest 512 on ten geometry and order features. On common
+support, D retained 11.23 near contacts on average. The seven windows
+reused these masks.\par
+\end{samepage}
+
+Here \(\Delta\) denotes T minus \(N_s\), \(L=R_{\rm B}-R_{\rm F}\)
+is the gain from a searched local response and \(P=R_{\rm F}-R_{\rm K}\)
+the additional gain from specifying the location. At t03 and t04 the loss
+was larger for \(L\) than for \(P\). At t04 with fixed penalties,
+near removal lowered B's error by 0.1610 but raised K's by only 0.0329.
+These differences do not separate coverage from aperture or local errors.
+
+\paragraph{Electrode 5.}
+This contact lay 2.549~m from the well, outside the exclusion radius.
+It appeared in 456 of 1,810 common configurations and 150 of 591 distant
+ones, but in no training or validation set. Rescoring fixed predictions on
+the 441 distant configurations without it increased \(G(T)-G(N_s)\)
+from 0.2294 to 0.3102 at t03 and from 0.1749 to 0.2358 at t04.
+At t09 this difference reversed sign
+(\(-0.0903\) to \(+0.0620\)). This does not diagnose an electrode fault.
+
+\paragraph{Bromide detections.}
+Of 15 samplers \citep{Thompson2025}, MP1, MP2, MP3, MP6 and MP9 had
+mapped detections \citep[Fig.~3.7a]{ThompsonThesis2025}. A separate
+comparison used S01
+before injection and S11 on the sampling morning of 22 June
+(1,949 configurations; acquisition setting 250 to 200). Port-specific
+sampling times were unavailable.
+We averaged five overlapping distributed background fits without using
+chemistry, interpolated the physical field at each sampler and averaged
+eight depths (0.91--3.05~m, clipping the last to 2.925~m). Only two
+rows contained both detections and nondetections. Larger conductivity
+increases and shorter distances to the surveyed well each ranked
+detections higher in 0/4 within-row comparisons; overall they scored
+2/50 and 44/50. The workbook gives MP4's coordinates for MP6.
+Reassigning that detection to
+MP4 gave both rules 2/4 within rows; omitting both sites gave 0/2.
+Neither missing entries nor zeros defined nondetections. The pairs
+reuse stations and do not validate tracer concentrations.

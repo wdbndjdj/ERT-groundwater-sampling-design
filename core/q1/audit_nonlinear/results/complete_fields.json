@@ -1,0 +1,12 @@
+{
+  "gauge_electrode": 48,
+  "max_abs_relative_delta": 1.9800420236801155e-11,
+  "max_abs_transfer_delta": 2.845501612114276e-13,
+  "max_equation_residual": 4.994976668067953e-13,
+  "max_iterations": 29,
+  "max_log_response_delta": 2.2464510863497156e-09,
+  "max_reciprocity": 4.157785227221211e-13,
+  "n_pcgs": 2470,
+  "n_states": 28,
+  "n_transfer_checks": 88032
+}

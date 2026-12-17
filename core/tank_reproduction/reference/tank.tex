@@ -1,0 +1,105 @@
+% Standalone fragment. Requires graphicx. Override \TankPlot before input if needed.
+\providecommand{\TankPlot}{tank_check.pdf}
+\subsection{Transfer between surface lines in a controlled sand tank}
+\label{sec:tank-transfer}
+Foster et al.\ (2021, doi:10.1016/j.jconhyd.2021.103811, Sect.~2)
+injected saline solution into sand at the water table, about 0.08\,m
+below the surface, for 72\,h. We used the three active transport-model
+cells ($x=0.495$\,m; $y=0.815$, 1.215 and 1.625\,m) as horizontal
+proxies, not surveyed locations. The archived sequence used 44 surface
+contacts on four disjoint lines: one along flow and three transverse.
+We reserved the 12 embedded quadripoles for comparison with fluid
+electrical conductivity (EC). Foster and Singha (2021) archived the data
+on HydroShare under CC BY-NC 4.0
+(doi:10.4211/hs.2a2ccab0b4ff4c9f9be97a9aff4f0b27).
+
+For each surface quadripole we subtracted the median $100\ln|V/I|$
+of 99 complete pre-injection scans from its median in each 12\,h bin.
+We omitted the two scans crossing injection start or stop. The remaining
+412 injection and 1,283 washout scans occupied six and 19 bins,
+respectively. Each endpoint, including the first and last 49 pre-injection
+scans used as a control, required at least 80\% finite, nonzero readings
+of the predicted sign. Of 153 quadripoles, 148 passed at every endpoint.
+
+We computed signed sensitivities in a $4.2926\times2.4384\times0.36$\,m
+insulating box with four full-depth insulating barriers. This idealisation
+omits reservoir connections and the unsaturated cover. The background
+$B$ allowed a uniform change and an additional change in the upper
+0.09\,m. Model $K$ added one signed coefficient for the sum of three
+Gaussians at the injection proxies (horizontal and vertical standard
+deviations 0.20 and 0.06\,m). Model $F$ translated the same triplet,
+selecting among 118 positions by holding out each of the three training
+lines in turn. All Huber fits included order and electrode terms unless
+noted. We refitted on the three lines before predicting the fourth.
+We averaged median absolute errors equally over held lines within bins,
+then equally over bins within periods.
+
+\paragraph{Post hoc acquisition check.}
+Inspection of the nominal errors prompted an audit. In scans 374--419
+(47.73--55.62\,h), 1,194 adjacent same-second pairs had different nominal
+current dipoles. Channel progression independently flagged the same 46
+scans. We excluded those scans without relabelling readings, first on
+the original keys and then reapplying the eligibility rule. Both analyses
+are post hoc. All bins remained, but the 48--60\,h bin retained only
+23 scan midpoints at 55.91--59.86\,h. Its $B$ error fell from 101.60 to
+7.78 on unchanged keys. The other 587 scans with altered but consistent
+channel layouts were retained.
+
+\begin{table}[htbp]
+\centering
+\caption{Held-line errors in $100\ln|V/I|$ units. The last two columns
+give $100(B-F)/B$ and $100(F-K)/B$ using the same background error
+as denominator. Their sum before rounding is the percentage gain of
+$K$ over $B$. On unchanged keys the washout errors were identical
+before and after exclusion.}
+\label{tab:tank-transfer}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}llrrrrr@{}}
+\hline
+Analysis, keys & Period & $B$ & $K$ & $F$ & Search & Fixed \\
+\hline
+Nominal, 148 & Injection & 21.4544 & 21.4535 & 21.5492 & $-0.442$ & $+0.446$\\
+Exclusion, 148 & Injection & 5.8198 & 5.8420 & 5.9172 & $-1.673$ & $+1.292$\\
+Both, 148 & Washout & 4.5137 & 4.5114 & 4.3865 & $+2.818$ & $-2.766$\\
+Exclusion, 152 & Pre-control & 0.4128 & 0.4414 & 0.4357 & $-5.561$ & $-1.390$\\
+Exclusion, 152 & Injection & 5.6242 & 5.6557 & 5.6643 & $-0.713$ & $+0.154$\\
+Exclusion, 152 & Washout & 4.5916 & 4.5908 & 4.4935 & $+2.138$ & $-2.121$\\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{samepage}
+On 152 keys the injection gain of $K$ over $B$ was $-0.560$\%,
+compared with $-0.561$\% on a finer mesh, $-0.250$\% without barriers
+and $+0.950$\% without order and electrode terms. The small fixed-location
+advantage over $F$ during injection did not offset the loss from adding
+a translated triplet to $B$. In washout, $F$ outperformed both.
+Relative to $F$ itself, $K$ reduced injection error by 0.153\% but
+increased washout error by 2.167\%.\par
+\end{samepage}
+
+\begin{samepage}
+\paragraph{Spatial and temporal checks.}
+Handheld EC did not enter fitting. At 0.16, 0.26 and 0.36\,m, median
+injection-period spatial Spearman correlations of EC log change since
+time zero with the mean $K$ field across four fits were 0.057, $-0.017$
+and 0.007 (5, 8 and 5 rounds with at least eight wells). Two rounds
+within the acquisition gap used the later observations in their bin.
+By contrast, temporal correlations of EC change with negative embedded
+log-resistance change were positive at both depths in all six instrumented
+wells (318 pairs within $\pm15$\,min; median 0.853 after exclusion,
+versus 0.790 nominally). Local agreement over time does not validate
+a spatial map or provide independent replications of this release.\par
+\end{samepage}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{\TankPlot}
+\caption{Tank measurements and held-line predictions. (a) Background
+error at bin centres on 148 keys; shading marks injection. (b) Percentage
+gain of $K$ over the indicated comparator, using that comparator's error
+as denominator. (c) Gain over $F$ by test line after exclusion on 152 keys.
+Positive gains favour $K$. (d) Temporal correlations between embedded
+and handheld measurements after exclusion; the dashed line marks their median.}
+\label{fig:tank-transfer}
+\end{figure}

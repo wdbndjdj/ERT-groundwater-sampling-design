@@ -1,0 +1,13 @@
+% Requires graphicx. Override \ProbeVisualPath with the relative path
+% to this folder including its trailing slash when compiling elsewhere.
+\providecommand{\ProbeVisualPath}{}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{\ProbeVisualPath final/SI_probe_budget.pdf}
+\input{\ProbeVisualPath budget_caption.tex}
+\end{figure}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{\ProbeVisualPath final/SI_nonlinear_stress.pdf}
+\input{\ProbeVisualPath nonlinear_caption.tex}
+\end{figure}

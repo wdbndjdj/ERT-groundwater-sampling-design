@@ -1,0 +1,40 @@
+Scope: repeat of the 30 synthetic linear cases only; no acquisition or field-data fit.
+
+> python -B layers.py --out repeat
+exit 0
+stdout:
+PASS {'truth': 30, 'profiles': 120, 'folds': 720, 'decisions': 210, 'fixed_pairs': 78, 'irls': 24, 'summary': 84, 'minima': 30, 'changes': 120, 'cross': 36} {'eligible': 3138, 'quadrature_error': 1.2434497875801753e-14, 'nesting_error': 2.220446049250313e-16, 'max_gradient': 3.0149635522006053e-15, 'irls_max_field_delta': 5.162537064506978e-15, 'port_depths': [7.26, 9.09, 10.85, 12.77, 14.61, 16.43, 18.28, 20.12, 21.94, 23.78, 25.61, 27.46, 29.23], 'fold_test_counts': [397, 397, 397, 397, 397, 397]}
+Disjoint model minima 8 of 30
+{'group': 'all', 'value': 'all', 'policy': 'B', 'n': 30, 'mdae': 0.239026014177026, 'mae': 0.36972062748200474, 'p90': 0.845181116422351, 'hit': 0.2777777777777778, 'peak': 5.36252592028018, 'utility': 1.3064382147220948, 'gap': 4.0560877055580855, 'gap_ratio': 0.6528545397215473}
+{'group': 'all', 'value': 'all', 'policy': 'K', 'n': 30, 'mdae': 0.22296353228779334, 'mae': 0.34949250351951267, 'p90': 0.8069692781902855, 'hit': 0.25, 'peak': 5.36252592028018, 'utility': 1.296917854035653, 'gap': 4.065608066244527, 'gap_ratio': 0.6819783257511448}
+{'group': 'all', 'value': 'all', 'policy': 'Z', 'n': 30, 'mdae': 0.2240844117502944, 'mae': 0.36686851276177623, 'p90': 0.8943531532298702, 'hit': 0.43333333333333335, 'peak': 5.36252592028018, 'utility': 2.4175805743591794, 'gap': 2.9449453459210004, 'gap_ratio': 0.4667520618427568}
+{'group': 'all', 'value': 'all', 'policy': 'ZK', 'n': 30, 'mdae': 0.210411048227608, 'mae': 0.3440244942041996, 'p90': 0.8281091721009605, 'hit': 0.3333333333333333, 'peak': 5.36252592028018, 'utility': 1.8409491937927591, 'gap': 3.5215767264874214, 'gap_ratio': 0.5743668198288506}
+{'group': 'all', 'value': 'all', 'policy': 'static_z1', 'n': 30, 'mdae': '', 'mae': '', 'p90': '', 'hit': 0.16666666666666666, 'peak': 5.36252592028018, 'utility': 1.3073994152968138, 'gap': 4.055126504983367, 'gap_ratio': 0.7561970916816557}
+{'group': 'all', 'value': 'all', 'policy': 'static_z2', 'n': 30, 'mdae': '', 'mae': '', 'p90': '', 'hit': 0.16666666666666666, 'peak': 5.36252592028018, 'utility': 1.3091662815135345, 'gap': 4.053359638766645, 'gap_ratio': 0.7558676077326758}
+{'group': 'all', 'value': 'all', 'policy': 'uniform', 'n': 30, 'mdae': '', 'mae': '', 'p90': '', 'hit': 0.3162393162393162, 'peak': 5.36252592028018, 'utility': 2.1783592537931917, 'gap': 3.1841666664869885, 'gap_ratio': 0.5937811236389553}
+stderr:
+(empty)
+
+> python -B verify.py --results repeat
+exit 0
+stdout:
+PASS 10 CSV hashes; 30 synthetic fields; 120 fitted profiles; 720 held-out fold summaries
+PASS 210 actions and utilities; 78 fixed pairs; 84 summaries; 30 minima; 120 matched changes
+Max absolute discrepancy: true profile 1.7763568394002505e-15 coefficient readout 4.440892098500626e-16
+PASS all four fixed models chose 27.46 and 29.23 m in all six centred cases
+stderr:
+(empty)
+
+> python -B table.py --results repeat
+exit 0
+stdout:
+PASS 10 CSV hashes; 30 synthetic fields; 120 fitted profiles; 720 held-out fold summaries
+PASS 210 actions and utilities; 78 fixed pairs; 84 summaries; 30 minima; 120 matched changes
+Max absolute discrepancy: true profile 1.7763568394002505e-15 coefficient readout 4.440892098500626e-16
+PASS all four fixed models chose 27.46 and 29.23 m in all six centred cases
+PASS eight layer-control table rows
+stderr:
+(empty)
+
+All ten CSVs and checks.json byte-identical to results/ on repeat.
+Reference checks.json SHA-256: e02d2df16c67e0b8ccd495d925141c95330015e9ad6d69e856eb1a49ecb91eb7

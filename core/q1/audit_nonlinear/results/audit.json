@@ -1,0 +1,34 @@
+{
+  "code": {
+    "all_fields.py": "a181ef1848a088eefba7568e556dd200aa5b90f556f8051f469153d2388b0652",
+    "forward.py": "08e86edb064f671e4487969a51b11fc9d85c5b55c20a0d997ac46a5bb99e7ab0",
+    "likelihood.py": "ff8423abcaf11f309b8927d6cf8e26a6af9c20391b2f5d39f008d1acad0dad16",
+    "refit.py": "f1d69bc6a75f2736f694662d941c214a396b739c9e77f8fa9acac434af4895c8",
+    "run.py": "b329634c6cbe8cef27689a4ed65b75a544779331735ca68aea57c41e1417840d",
+    "summaries.py": "5c61b1e6a1809237f35faf328d2b7a7edbfe350b219ef467b681bbf2d92b9705",
+    "support.py": "1f25a59c90a78b3c96b16010bf405b310cbfb56437a9a7f11a0f68552c86d142",
+    "table.py": "64e189b7761b2ab9611ae92b237f556a1adc02200ef67dd4253482554ebec7ac"
+  },
+  "numpy": "2.4.6",
+  "outputs": {
+    "complete_fields.csv": "e12c2fd92522b8ad10600f16fbcb5835c550f0790613a7a6d32f8ecfd86e4da1",
+    "complete_fields.json": "09cf9c5b61a305b19001680a786d3c426d4090080249bc295e055d607dab373c",
+    "failure_counts.csv": "d18eea29796bb42c60adea2f34fc05b011931ef17c78cb58a62a8841cf04be8c",
+    "fields.csv": "583681faa2a3a59995c2d079310236c0d4766a2a1b09616a267c569cae6400c3",
+    "forward.json": "bbf6a31abc5d3170572263f69f7e1c01ccaa9beff21d79f19d05f45c010b70d6",
+    "inputs.json": "c0cfc202093899bae21e0f38f8cfe7d1a33d26b322c24a08913c47b1ece2222f",
+    "known_means.csv": "a89f975ff3707fa370a32499ee04c1f3eb07e91f263db88eb7b2d3270118ee54",
+    "likelihood.json": "2d4948d718b02ecb39e5ec8b6b7a940de8ef7d9668346ef786ad6f9b3f1845d7",
+    "nonlinear_table.tex": "d08f8f9044c3563d878a601e61b33da9851c595c0087361532bf13d82837ea59",
+    "paired_grid.csv": "7299b3b8ae3d9ce8aab1dbb30f50346ef0120f32fbcfda162ec6889f53fdf78f",
+    "pcg_sample.csv": "a94e4c2960789f62e418ce2eea7a13ebcef12d6fa3cb0d6df7cf639926300be3",
+    "seed.json": "19c37cbdee224e8c1f898779fdbbe22c6d7287c87c5dd880d8b67eeae9e17ecb",
+    "seed_sample.csv": "fb18513fcf2bf7418dfc9b0a9a72bb76ea0a03827fd558ac312c53f279630bce",
+    "sensitivity.csv": "eaab3d254ab53720793c45f694a07a10085bdac2dbcff0429f3796e78552c218",
+    "si_table.csv": "ab4af2cd776bf4601c40b8c220047c87329f1ecdc84bc8c888d6d4b24713f1cc",
+    "summaries.json": "7b6b2f303a44c74fd5a881739db59547b99e82bfa91178e72666f7ab630b8926"
+  },
+  "python": "3.13.12",
+  "quick": false,
+  "scipy": "1.17.1"
+}

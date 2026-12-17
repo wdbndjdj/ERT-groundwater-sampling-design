@@ -1,0 +1,297 @@
+{
+  "scope": "primary, uniform without replacement, four probes only",
+  "sources_sha256": {
+    "protocols/05_probe.md": "eb22f0fb1bee39ac3e61b43fc2fb25f378e47fbd391db20bdbb333faa3265f29",
+    "decision/probe.py": "e8a93036fa747a966baa1f45bd394dd9b0210449f03ae1d1b00d4a1c97c4f678",
+    "cape/cape_data.py": "c3d326dfbc733fa19a92dc92180365beca8f5781b86422ca27c27e1604088461",
+    "cape/operator_cape.py": "af924aa97dac8a134533b43200470b1a0ea0e53924069ce868361ca287556802",
+    "cape/transfer.py": "b649ba0a6238c0f41bb5ba6789b03424b9b88c733e5ae4893e6daab3bd860e21",
+    "challenge/common.py": "1ed634f5a60e2a7b02088ebfbae6fee764a006f9c044aca30ad5a39ef56f450f",
+    "physics/buried.py": "275885309bd191717981b78990e2f41182ed1613612955e7dbf01eeb70eabd1a",
+    "physics/spectral.py": "80cb7bed9cb5ba8b35c4dc9c829d7f5edcca51eebcf050fdb4d275123eee4f73",
+    "cape/operators/primary.npz": "7d98dbac6fb9623923a6848772d7402d0c8a7c047c9609595dedb3744733b628",
+    "external_na/derived/resistance.csv": "02d0cdd85801a4c53c2f74ee8f62809b1c3aecc377e19cf456fbe7f9bacf6d99",
+    "external_na/derived/surveys.csv": "01c05b09f41304edf5eb11016763b8387172ada84220d8189ee720cb89598345",
+    "external_na/derived/geometry.csv": "b3418d519fb60fc821c2a3f3439780c298cea4d3537b596f4dd9a5cabc1f4ff2",
+    "external_na/derived/electrodes.csv": "121cabad785bed0f43540e4bd01e693e17bb810db7a590f068750588e3f29b4d",
+    "decision/field/splits.csv": "e9b20031aab31562667ac34097facfeb6e76a04ae612b4a80a8b1ce9f405962e",
+    "decision/field/scores.csv": "c8d0b1bdd9266e8a617b730b698d009d5817f99f6da4e499e09f144c2c25d2d9",
+    "decision/field/dates.csv": "86d6d03bf6abb356413eecdad000ae61ecbd8d440fc3e3c0d948b0a230488002",
+    "decision/field/phases.csv": "98238165ec6b954e97dfcd9c1f890543d86dab22ad61bc651b961487a37f1e5c",
+    "decision_gpu/SCOPE.md": "30e8ab29a6116be3af69a91d5644314d4fade73d852e20db9b4087993931a5fc",
+    "decision_gpu/replay.py": "574c2beb0460767fabb809b82f937a7b71c393eb9b0ddce123125d9ba66a4172",
+    "decision_gpu/four.py": "aec3261bd95c6b9c1d609f0a686facf5f442be1e6a4e6739d97c7d8449ff71dc",
+    "decision_gpu/enumerate4.cl": "4cfa56084ec6c4d3a27e2317c4fbb1da9a92610c617c5dcb37ab5e722ff65126"
+  },
+  "backend": "CPU + OpenCL",
+  "fallback": null,
+  "numpy": "2.4.6",
+  "python": "3.13.12",
+  "synthetic_cases": 16,
+  "GPU": {
+    "platform": "AMD Accelerated Parallel Processing",
+    "device": "gfx1201",
+    "driver": "3686.0 (PAL,LC)",
+    "pyopencl": "2026.1.5",
+    "fp64_flags": 63,
+    "work_group": 64,
+    "max_left_pairs_per_tile": 1024,
+    "launches": 1323,
+    "final_tile": 1024,
+    "kernel_seconds": 0.24558916000000003,
+    "median_kernel_ms": 0.2232,
+    "max_kernel_ms": 0.38424
+  },
+  "decision_sha256": "8078a603600b4ca5a67372eb48532432ee17f220772384f3af96e75de7e1cf72",
+  "draw_index_sha256": {
+    "shallow_to_deep:89": "9c688e40159c21b174bf99b2b6c8a3f1267acd3424558f1729ee443b74b6513a",
+    "deep_to_shallow:74": "02b3598b1c82a3244dd40e6b9f3572ef2229026d5b4445eafbd2825f6bb8e440",
+    "west_to_east:177": "23a746a589611d297f9f3ca8217ba01331c98d7b0bc72d2ed7212927af0fcd2f",
+    "east_to_west:185": "a755d6b761de5986d2f31db79a28b61c0d1d500b74020c5e13bf38e2e8549590",
+    "west_to_east:179": "e46e4f3b95299d62721adce473b283dfa800a9c79bb3542d033ca8f527cd51bc",
+    "deep_to_shallow:73": "396daad15077a9cbcb35353c3f7c51c3e16057537a19a85169c2d273cef76b4a",
+    "west_to_east:91": "a069ef1efb090f8e2edc5338d98448a4765477b4bed7168e71ec38499e89ddda"
+  },
+  "exact_boundary_band_subsets": 0,
+  "gpu_boundary_band_subsets": 0,
+  "all_draw_signs_integer_checked": 135168,
+  "max_abs_endpoint_MAE_difference": 0.0,
+  "max_abs_uniform4_MAE_difference": 0.0,
+  "subsets": 3001629376,
+  "unflagged_subsets": 2855999502,
+  "midpoint_subsets": 22412,
+  "max_abs_archived_date_value_difference": 8.881784197001252e-16,
+  "max_abs_archived_phase_value_difference": 4.440892098500626e-16,
+  "monte_carlo_minus_exact": {
+    "all": {
+      "rows": 132,
+      "I": {
+        "mean": -0.0039012022401785605,
+        "mean_abs": 0.010974594422472048,
+        "rms": 0.013951705998261975,
+        "max_abs": 0.04556705612750478,
+        "signed_at_max": -0.04556705612750478,
+        "at": {
+          "survey": "t0716_2",
+          "direction": "shallow_to_deep",
+          "design": "cross",
+          "phase": "near",
+          "day": 0,
+          "flag": 0
+        }
+      },
+      "mid": {
+        "mean": -0.0001019664057176978,
+        "mean_abs": 0.0001019664057176978,
+        "rms": 0.00016499914150639523,
+        "max_abs": 0.0005049425269375105,
+        "signed_at_max": -0.0005049425269375105,
+        "at": {
+          "survey": "t0723_1",
+          "direction": "deep_to_shallow",
+          "design": "cross",
+          "phase": "late",
+          "day": 7,
+          "flag": 1
+        }
+      },
+      "P": {
+        "mean": 0.004003168645896261,
+        "mean_abs": 0.010950837202663873,
+        "rms": 0.013946649209891053,
+        "max_abs": 0.045751769101563866,
+        "signed_at_max": 0.045751769101563866,
+        "at": {
+          "survey": "t0716_2",
+          "direction": "shallow_to_deep",
+          "design": "cross",
+          "phase": "near",
+          "day": 0,
+          "flag": 0
+        }
+      },
+      "MAE": {
+        "mean": -0.00010127151409267121,
+        "mean_abs": 0.0015165306291389875,
+        "rms": 0.0027221226407578986,
+        "max_abs": 0.017309287259393624,
+        "signed_at_max": 0.017309287259393624,
+        "at": {
+          "survey": "t0730_1",
+          "direction": "east_to_west",
+          "design": "single",
+          "phase": "late",
+          "day": 14,
+          "flag": 0
+        }
+      }
+    },
+    "unflagged": {
+      "rows": 124,
+      "I": {
+        "mean": -0.004274634557845236,
+        "mean_abs": 0.010858461232177359,
+        "rms": 0.013609416410988822,
+        "max_abs": 0.04556705612750478,
+        "signed_at_max": -0.04556705612750478,
+        "at": {
+          "survey": "t0716_2",
+          "direction": "shallow_to_deep",
+          "design": "cross",
+          "phase": "near",
+          "day": 0,
+          "flag": 0
+        }
+      },
+      "mid": {
+        "mean": -0.00010005630106934155,
+        "mean_abs": 0.00010005630106934155,
+        "rms": 0.0001598331775445447,
+        "max_abs": 0.00044671335429583546,
+        "signed_at_max": -0.00044671335429583546,
+        "at": {
+          "survey": "t0721_3",
+          "direction": "deep_to_shallow",
+          "design": "cross",
+          "phase": "passage",
+          "day": 5,
+          "flag": 0
+        }
+      },
+      "P": {
+        "mean": 0.00437469085891458,
+        "mean_abs": 0.010839274256833257,
+        "rms": 0.013616993345303618,
+        "max_abs": 0.045751769101563866,
+        "signed_at_max": 0.045751769101563866,
+        "at": {
+          "survey": "t0716_2",
+          "direction": "shallow_to_deep",
+          "design": "cross",
+          "phase": "near",
+          "day": 0,
+          "flag": 0
+        }
+      },
+      "MAE": {
+        "mean": -0.00014064641909623674,
+        "mean_abs": 0.0015350947263153111,
+        "rms": 0.00275744670962543,
+        "max_abs": 0.017309287259393624,
+        "signed_at_max": 0.017309287259393624,
+        "at": {
+          "survey": "t0730_1",
+          "direction": "east_to_west",
+          "design": "single",
+          "phase": "late",
+          "day": 14,
+          "flag": 0
+        }
+      }
+    },
+    "dates": {
+      "rows": 32,
+      "I": {
+        "mean": -0.0033262051610128823,
+        "mean_abs": 0.0056441943386120385,
+        "rms": 0.008339752355622183,
+        "max_abs": 0.034484022588662344,
+        "signed_at_max": -0.034484022588662344,
+        "at": {
+          "design": "cross",
+          "phase": "near",
+          "day": 0
+        }
+      },
+      "mid": {
+        "mean": -9.195251136160772e-05,
+        "mean_abs": 9.195251136160772e-05,
+        "rms": 0.000143279323488734,
+        "max_abs": 0.0002995017175027734,
+        "signed_at_max": -0.0002995017175027734,
+        "at": {
+          "design": "cross",
+          "phase": "late",
+          "day": 6
+        }
+      },
+      "P": {
+        "mean": 0.003418157672374491,
+        "mean_abs": 0.00565345251253261,
+        "rms": 0.008373070342162269,
+        "max_abs": 0.034672818400944716,
+        "signed_at_max": 0.034672818400944716,
+        "at": {
+          "design": "cross",
+          "phase": "near",
+          "day": 0
+        }
+      },
+      "MAE": {
+        "mean": -1.5008644623164265e-05,
+        "mean_abs": 0.001194923609896007,
+        "rms": 0.0020460370911334048,
+        "max_abs": 0.008251691964965113,
+        "signed_at_max": 0.008251691964965113,
+        "at": {
+          "design": "single",
+          "phase": "late",
+          "day": 14
+        }
+      }
+    },
+    "phases": {
+      "rows": 8,
+      "I": {
+        "mean": -0.0033261218049447363,
+        "mean_abs": 0.004398038476111753,
+        "rms": 0.006418366446998795,
+        "max_abs": 0.016154991990312385,
+        "signed_at_max": -0.016154991990312385,
+        "at": {
+          "design": "cross",
+          "phase": "near"
+        }
+      },
+      "mid": {
+        "mean": -8.239435790737999e-05,
+        "mean_abs": 8.239435790737999e-05,
+        "rms": 0.00012155862016792147,
+        "max_abs": 0.00021852617316958393,
+        "signed_at_max": -0.00021852617316958393,
+        "at": {
+          "design": "cross",
+          "phase": "passage"
+        }
+      },
+      "P": {
+        "mean": 0.003408516162852115,
+        "mean_abs": 0.004458725889779978,
+        "rms": 0.006479722153354104,
+        "max_abs": 0.016319014348827262,
+        "signed_at_max": 0.016319014348827262,
+        "at": {
+          "design": "cross",
+          "phase": "near"
+        }
+      },
+      "MAE": {
+        "mean": -0.00015968989058529677,
+        "mean_abs": 0.0008658133844055869,
+        "rms": 0.0010462981132811648,
+        "max_abs": 0.0019099363073329378,
+        "signed_at_max": -0.0019099363073329378,
+        "at": {
+          "design": "cross",
+          "phase": "pre"
+        }
+      }
+    }
+  },
+  "outputs_sha256": {
+    "comparisons.csv": "be207fc5074757e80ce9dcd8a8eb850a1714aca48dbb8b9abdea76b8ec1efd3d",
+    "dates.csv": "fb52a1e1813f986481c841ea67292842e85c2d75cef0f3a6dcb01a917d31cb9f",
+    "phases.csv": "6dfa244d7374569fa95354703661c9ce854205a1c9b914efb6ade5748983e981"
+  },
+  "total_seconds": 9.095930399998906
+}

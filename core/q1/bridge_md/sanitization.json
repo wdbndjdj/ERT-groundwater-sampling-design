@@ -1,0 +1,117 @@
+{
+  "doi": "10.15482/USDA.ADC/28849928.v1",
+  "metadata_api": "https://api.figshare.com/v2/articles/28849928/versions/1",
+  "omitted_top_level": [
+    "authors",
+    "categories",
+    "citation",
+    "confidential_reason",
+    "created_date",
+    "custom_fields",
+    "defined_type",
+    "defined_type_name",
+    "description",
+    "download_disabled",
+    "embargo_date",
+    "embargo_options",
+    "embargo_reason",
+    "embargo_title",
+    "embargo_type",
+    "figshare_url",
+    "funding",
+    "funding_list",
+    "group_id",
+    "handle",
+    "has_linked_file",
+    "id",
+    "is_confidential",
+    "is_embargoed",
+    "is_metadata_record",
+    "is_public",
+    "keywords",
+    "metadata_reason",
+    "modified_date",
+    "published_date",
+    "references",
+    "related_materials",
+    "resource_doi",
+    "resource_title",
+    "size",
+    "status",
+    "tags",
+    "thumb",
+    "timeline",
+    "title",
+    "url",
+    "url_private_api",
+    "url_private_html",
+    "url_public_api",
+    "url_public_html"
+  ],
+  "prior_manifest_sha256": "44fcc96238805731cfb4075d3d74949631326c4fa16542f1344d62cf44aeb9d5",
+  "removed_workbook_fields": [
+    "xl/workbook.xml: mc:AlternateContent containing only x15ac:absPath",
+    "docProps/core.xml: dc:creator",
+    "docProps/core.xml: cp:lastModifiedBy"
+  ],
+  "retained_file_fields": [
+    "computed_md5",
+    "download_url",
+    "id",
+    "name",
+    "size",
+    "supplied_md5"
+  ],
+  "retained_top_level": [
+    "doi",
+    "files",
+    "folder_structure",
+    "license",
+    "version"
+  ],
+  "roster_sha256": "b716ced0d5ffd89c16f41f5eeadfb9b0db3a3a385aaa7068fb103b0237d40733",
+  "source_count": 366,
+  "workbooks": {
+    "Lysimeter and well locations.xlsx": {
+      "all_data_parts_exact": true,
+      "cached_values": {
+        "formulas": 0,
+        "nonblank_cells": 77,
+        "numeric": 50,
+        "sheets": 1,
+        "unchanged": true
+      },
+      "formulas_and_literals": {
+        "formulas": 0,
+        "nonblank_cells": 77,
+        "numeric": 50,
+        "sheets": 1,
+        "unchanged": true
+      },
+      "original_sha256": "6a506967b5e6aa44718059c2b5ac290dcd43b1fe65d86656e01874ef8a16b704",
+      "release_sha256": "0ad113551848da6f571372f3d59593563149c49cc4b6626357a077f47afbb619",
+      "unchanged_xml_parts": 16
+    },
+    "conc_data_by_depth.xlsx": {
+      "all_data_parts_exact": true,
+      "cached_values": {
+        "formulas": 0,
+        "nonblank_cells": 230,
+        "numeric": 180,
+        "sheets": 1,
+        "unchanged": true
+      },
+      "formulas_and_literals": {
+        "formulas": 0,
+        "nonblank_cells": 230,
+        "numeric": 180,
+        "sheets": 1,
+        "unchanged": true
+      },
+      "original_sha256": "a100b33bb4bbed3d12c4cfe5c137ced71a4be424b411e13dcc504f31cabc19e3",
+      "release_sha256": "331f83902ad2a5498aa4f8152b56bf2d86db28f3338cce4233e08ea92f8e0094",
+      "unchanged_xml_parts": 8
+    }
+  },
+  "zip_metadata": "Repacked selected workbooks with fixed timestamps, permissions and order."
+}

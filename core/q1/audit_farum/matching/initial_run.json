@@ -1,0 +1,102 @@
+{
+  "error_source": "Writing nested/audit.json: TypeError: Object of type int64 is not JSON serializable; corrected by a native int cast for the boundary count.",
+  "first_reselection_exit": 1,
+  "initial_fixed": {
+    "bfgs_status_histogram": {
+      "0": 155,
+      "2": 615
+    },
+    "common": {
+      "SB_MN_flips": 166,
+      "by_mask_before_geometry": {
+        "main": 1109,
+        "omit_E7": 476,
+        "positive": 1135,
+        "three": 847
+      },
+      "cross_before_geometry": 943,
+      "ordered_ABMN_sha256": "a9103190daeb33b95925fee9d6f262a62b60d0c56e3a8472d0040476b9c417fb",
+      "raw_intersection": 1202,
+      "three_by_line": {
+        "NS": 404,
+        "TZ": 443
+      },
+      "unequal_R3_across_lines": 35,
+      "unmatched_line_pre": 36
+    },
+    "counts": {
+      "main": {
+        "all": 1068,
+        "cross": 943,
+        "pairs": 6
+      },
+      "omit_E7": {
+        "all": 441,
+        "cross": 326,
+        "pairs": 2
+      },
+      "positive": {
+        "all": 1092,
+        "cross": 960,
+        "pairs": 6
+      },
+      "refined_native": {
+        "all": 1069,
+        "cross": 943,
+        "pairs": 6
+      },
+      "three": {
+        "all": 836,
+        "cross": 784,
+        "pairs": 6
+      }
+    },
+    "independent_fits": 770,
+    "inputs_sha256": {
+      "inputs.csv": "c6afdb7bb9054a97855a9098bf529b21328774fe97c2932554e08c282c8e3b71",
+      "marker_pixels.csv": "477d7e429177da53305bf0c9b86377336f3d5e90b2f6af2209e734c0d0fb030b",
+      "primary.npz": "fbf9497a2bacd6a1df8dff33abd45deea1ca14e5a03bc8b8351051de129a79ea",
+      "readback.py": "7e3c60dad710b969aa6a2782d04fb49f31aa43021ab6eea2f5ce29c2bb90f65d",
+      "refined.npz": "0bee3622a6b2cb2bc7920b3537dd7487f086a7dfd6585a3e6c5fb40bb10d0a20",
+      "refit.py": "3ee3714bdfac8cf422cc74bc4f44e1aa0478274b879bac877198e4d2634f2e03",
+      "selected_tx2.zip": "6e5102197e7ba61ee58889b42100ce536810a48e9a40e98613229488ad5cd12c"
+    },
+    "max_abs_sum_of_gains": 2.1882495815361835e-13,
+    "max_bfgs_rel_gradient": 1.0407057042311681e-07,
+    "max_certificate_train_shift": 7.191913233839387e-07,
+    "max_certified_rel_gradient": 3.0540808945753415e-15,
+    "quadrature_20_vs_32_max": 2.7755575615628914e-16,
+    "registration": {
+      "IP4_discrepancy_m": 1.1920854688926894,
+      "maximum_other_m": 0.20069822144709484
+    },
+    "tx2": {
+      "easting_E7_m": 711332.5,
+      "electrodes": 288,
+      "members": 21,
+      "northing_E7_m": 6191134.684,
+      "off_line_count": 28,
+      "readings": 74981
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "python": "3.13.12",
+      "scipy": "1.17.1"
+    }
+  },
+  "initial_nested": {
+    "inner_fits": 37584,
+    "max_certificate_train_shift": 1.308907814134841e-06,
+    "max_certified_rel_gradient": 6.476803551156387e-15,
+    "outer_refits": 132,
+    "reported_precision_warnings": 30405
+  },
+  "initial_sha256": {
+    "nested/all_shifts.csv": "823e145f52d36acc5dcf8073073fed12da40ec908199b3c9f8690d7ca05aa96d",
+    "nested/shortlist.npz": "d60800ec5e7a2af66eb00252ed7f4959aa6ef51f538ab6506c0ba4882c83d772",
+    "refit.py": "3ee3714bdfac8cf422cc74bc4f44e1aa0478274b879bac877198e4d2634f2e03",
+    "tables/contrasts.csv": "b8523be20e71e63503cf11db66ed599f883db2fee80a986dc3362ef75d1f11b6",
+    "tables/predictions.npz": "5fa3170615df518b7e36dbc20ed5333f0dd4ce56c10921f88856a887560d44aa"
+  },
+  "scope": "Pre-reconciliation one-pass BFGS with a fixed-region certificate. All model outputs had been written before the final metadata TypeError."
+}

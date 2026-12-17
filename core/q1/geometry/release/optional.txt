@@ -1,0 +1,7 @@
+geometry/anomaly/RULE_ADDITION.md
+geometry/anomaly/RULE_ADDITION.sha256
+geometry/anomaly/selectors_extra.py
+geometry/anomaly/audit_extra.py
+geometry/anomaly/extra.tex
+geometry/anomaly/README.md
+geometry/release/optional.txt

@@ -1,0 +1,168 @@
+{
+  "targets_with_positive_maximum": 15,
+  "absolute_anchor_m": "12.77",
+  "best_single_depth_m": "27.46",
+  "best_single_percent": 64.371866,
+  "best_pair_depths_m": [
+    "12.77",
+    "27.46"
+  ],
+  "with_anchor_count_min_max_percent": [
+    12,
+    34.100483,
+    68.949599
+  ],
+  "without_anchor_count_min_max_percent": [
+    66,
+    44.074133,
+    95.989367
+  ],
+  "fixed_pair_counts_better_equal_worse_than_Z": [
+    37,
+    1,
+    40
+  ],
+  "last_updates": [
+    "2002-07-16",
+    "2002-07-17",
+    "2002-07-18",
+    "2002-07-19",
+    "2002-07-20",
+    "2002-07-21",
+    "2002-07-22",
+    "2002-07-23",
+    "2002-07-24",
+    "2002-07-25",
+    "2002-07-26",
+    "2002-07-28",
+    "2002-07-30",
+    "2002-08-01"
+  ],
+  "comparisons": {
+    "K": {
+      "updated_percent": 67.382996,
+      "first_frozen_percent": 67.382996,
+      "subsequent_ties_by_stop": [
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "all_subsequent_scores_tied": 14,
+      "common15_gain_percentage_points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Z": {
+      "updated_percent": 68.563483,
+      "first_frozen_percent": 68.563483,
+      "subsequent_ties_by_stop": [
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "all_subsequent_scores_tied": 14,
+      "common15_gain_percentage_points": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "ZK": {
+      "updated_percent": 67.293642,
+      "first_frozen_percent": 87.765513,
+      "subsequent_ties_by_stop": [
+        7,
+        6,
+        5,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "all_subsequent_scores_tied": 11,
+      "common15_gain_percentage_points": [
+        20.471872,
+        20.471872,
+        20.471872,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "absolute_scale_omission": {
+    "omitted_target": "2002-07-23",
+    "remaining_targets": 14,
+    "units": "microSiemens/cm",
+    "best_single_depth_m": "12.77",
+    "best_single_mean": 52.178571,
+    "worst_with_anchor_mean": 52.178571,
+    "best_without_anchor_depths_m": [
+      "9.09",
+      "10.85"
+    ],
+    "best_without_anchor_mean": 50.214286,
+    "gap": -1.964286
+  }
+}

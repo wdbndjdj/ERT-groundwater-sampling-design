@@ -1,0 +1,1835 @@
+{
+  "source_doi": "10.1594/PANGAEA.830258",
+  "source_sha256": "ca845843cc2e30001eddfc3141aa9dc5ee330ca56ab4ff4fb2d8427f61537aa2",
+  "protocol_sha256": "d90997aa4ee2328c023381014b77b0cbfdfc8af25dcbd85d5780f38659e897a3",
+  "units": "mmol/L Br-",
+  "pairs_in_order": [
+    "upper",
+    "outer",
+    "lower"
+  ],
+  "positive_shortfall_except_signed": true,
+  "support": {
+    "CD-06": {
+      "baseline_date": "2010-08-06",
+      "baseline_clock_unspecified": true,
+      "recorded_visit_days": 33,
+      "incomplete_dates": [
+        "2010-10-11",
+        "2010-10-13",
+        "2010-11-04"
+      ],
+      "window_port_counts": {
+        "blank": 5,
+        "censored_or_nonnumeric": 0,
+        "absent": 0,
+        "finite": 94
+      },
+      "dropped_release_dates": [],
+      "complete_visits": 30,
+      "date_range": [
+        "2010-08-18",
+        "2010-11-15"
+      ],
+      "day_gap_histogram": {
+        "1": 3,
+        "2": 12,
+        "3": 8,
+        "4": 2,
+        "5": 1,
+        "7": 1,
+        "9": 2
+      },
+      "minutes_between_ports_min_max": [
+        9,
+        51
+      ],
+      "unspecified_clock_dates": [],
+      "over_60min_dates": []
+    },
+    "CD-15": {
+      "baseline_date": "2010-08-06",
+      "baseline_clock_unspecified": true,
+      "recorded_visit_days": 41,
+      "incomplete_dates": [
+        "2010-11-04"
+      ],
+      "window_port_counts": {
+        "blank": 3,
+        "censored_or_nonnumeric": 0,
+        "absent": 0,
+        "finite": 120
+      },
+      "dropped_release_dates": [],
+      "complete_visits": 40,
+      "date_range": [
+        "2010-08-12",
+        "2010-11-15"
+      ],
+      "day_gap_histogram": {
+        "1": 9,
+        "2": 14,
+        "3": 12,
+        "4": 2,
+        "5": 1,
+        "9": 1
+      },
+      "minutes_between_ports_min_max": [
+        4,
+        75
+      ],
+      "unspecified_clock_dates": [
+        "2010-08-17"
+      ],
+      "over_60min_dates": [
+        "2010-08-30",
+        "2010-08-31"
+      ]
+    }
+  },
+  "scenarios": {
+    "primary": {
+      "by_well": {
+        "CD-06": {
+          "n": 29,
+          "best_fixed_with_hindsight": [
+            "lower"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0368965517,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                29,
+                0
+              ],
+              "minus_frozen": -0.0264367816,
+              "gtl_vs_frozen": [
+                15,
+                6,
+                8
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1465517241,
+              "minus_upper": 0.1096551724,
+              "gtl_vs_upper": [
+                8,
+                10,
+                11
+              ],
+              "minus_frozen": 0.0832183908,
+              "gtl_vs_frozen": [
+                12,
+                6,
+                11
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0065517241,
+              "minus_upper": -0.0303448276,
+              "gtl_vs_upper": [
+                8,
+                17,
+                4
+              ],
+              "minus_frozen": -0.0567816092,
+              "gtl_vs_frozen": [
+                19,
+                6,
+                4
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0633333333,
+              "minus_upper": 0.0264367816,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                29,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0070114943,
+              "minus_upper": -0.0298850575,
+              "gtl_vs_upper": [
+                8,
+                20,
+                1
+              ],
+              "minus_frozen": -0.0563218391,
+              "gtl_vs_frozen": [
+                21,
+                7,
+                1
+              ],
+              "distributions_different_from_frozen": 26,
+              "mean_pair_probability": [
+                0.1034482759,
+                0.5172413793,
+                0.3793103448
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.027258385,
+              "minus_upper": -0.0096381668,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": -0.0360749484,
+              "gtl_vs_frozen": [
+                15,
+                8,
+                6
+              ],
+              "distributions_different_from_frozen": 26,
+              "mean_pair_probability": [
+                0.3319631993,
+                0.3138918822,
+                0.3541449185
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0633333333,
+              "minus_upper": 0.0264367816,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                29,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        },
+        "CD-15": {
+          "n": 39,
+          "best_fixed_with_hindsight": [
+            "upper"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.03,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                39,
+                0
+              ],
+              "minus_frozen": -0.0343589744,
+              "gtl_vs_frozen": [
+                25,
+                9,
+                5
+              ],
+              "distributions_different_from_frozen": 39,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1092307692,
+              "minus_upper": 0.0792307692,
+              "gtl_vs_upper": [
+                5,
+                22,
+                12
+              ],
+              "minus_frozen": 0.0448717949,
+              "gtl_vs_frozen": [
+                18,
+                9,
+                12
+              ],
+              "distributions_different_from_frozen": 39,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0538461538,
+              "minus_upper": 0.0238461538,
+              "gtl_vs_upper": [
+                5,
+                21,
+                13
+              ],
+              "minus_frozen": -0.0105128205,
+              "gtl_vs_frozen": [
+                17,
+                9,
+                13
+              ],
+              "distributions_different_from_frozen": 39,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0643589744,
+              "minus_upper": 0.0343589744,
+              "gtl_vs_upper": [
+                5,
+                9,
+                25
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                39,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0006837607,
+              "minus_upper": -0.0293162393,
+              "gtl_vs_upper": [
+                5,
+                32,
+                2
+              ],
+              "minus_frozen": -0.0636752137,
+              "gtl_vs_frozen": [
+                28,
+                10,
+                1
+              ],
+              "distributions_different_from_frozen": 30,
+              "mean_pair_probability": [
+                0.1282051282,
+                0.4871794872,
+                0.3846153846
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.0200929172,
+              "minus_upper": -0.0099070828,
+              "gtl_vs_upper": [
+                5,
+                9,
+                25
+              ],
+              "minus_frozen": -0.0442660571,
+              "gtl_vs_frozen": [
+                24,
+                10,
+                5
+              ],
+              "distributions_different_from_frozen": 30,
+              "mean_pair_probability": [
+                0.3915647034,
+                0.3154296875,
+                0.2930056091
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0643589744,
+              "minus_upper": 0.0343589744,
+              "gtl_vs_upper": [
+                5,
+                9,
+                25
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                39,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        }
+      },
+      "equal_wells": {
+        "mean_shortfall": {
+          "upper": 0.0334482759,
+          "outer": 0.1278912467,
+          "lower": 0.030198939,
+          "uniform": 0.0638461538,
+          "full_previous": 0.0038476275,
+          "two_only": 0.0236756511,
+          "frozen_first": 0.0638461538
+        },
+        "minus_upper": {
+          "upper": 0.0,
+          "outer": 0.0944429708,
+          "lower": -0.0032493369,
+          "uniform": 0.030397878,
+          "full_previous": -0.0296006484,
+          "two_only": -0.0097726248,
+          "frozen_first": 0.030397878
+        },
+        "minus_frozen": {
+          "upper": -0.030397878,
+          "outer": 0.0640450928,
+          "lower": -0.0336472149,
+          "uniform": 0.0,
+          "full_previous": -0.0599985264,
+          "two_only": -0.0401705028,
+          "frozen_first": 0.0
+        },
+        "best_common_fixed_with_hindsight": [
+          "lower"
+        ],
+        "best_common_fixed_mean": 0.030198939,
+        "best_by_well_fixed_mean": 0.0182758621
+      }
+    },
+    "adjacent_recorded": {
+      "by_well": {
+        "CD-06": {
+          "n": 27,
+          "best_fixed_with_hindsight": [
+            "lower"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0377777778,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                27,
+                0
+              ],
+              "minus_frozen": -0.0296296296,
+              "gtl_vs_frozen": [
+                15,
+                5,
+                7
+              ],
+              "distributions_different_from_frozen": 27,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1574074074,
+              "minus_upper": 0.1196296296,
+              "gtl_vs_upper": [
+                7,
+                9,
+                11
+              ],
+              "minus_frozen": 0.09,
+              "gtl_vs_frozen": [
+                11,
+                5,
+                11
+              ],
+              "distributions_different_from_frozen": 27,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.007037037,
+              "minus_upper": -0.0307407407,
+              "gtl_vs_upper": [
+                7,
+                16,
+                4
+              ],
+              "minus_frozen": -0.0603703704,
+              "gtl_vs_frozen": [
+                18,
+                5,
+                4
+              ],
+              "distributions_different_from_frozen": 27,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0674074074,
+              "minus_upper": 0.0296296296,
+              "gtl_vs_upper": [
+                7,
+                5,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                27,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0075308642,
+              "minus_upper": -0.0302469136,
+              "gtl_vs_upper": [
+                7,
+                19,
+                1
+              ],
+              "minus_frozen": -0.0598765432,
+              "gtl_vs_frozen": [
+                20,
+                6,
+                1
+              ],
+              "distributions_different_from_frozen": 24,
+              "mean_pair_probability": [
+                0.1111111111,
+                0.4814814815,
+                0.4074074074
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.028481807,
+              "minus_upper": -0.0092959708,
+              "gtl_vs_upper": [
+                7,
+                5,
+                15
+              ],
+              "minus_frozen": -0.0389256004,
+              "gtl_vs_frozen": [
+                15,
+                7,
+                5
+              ],
+              "distributions_different_from_frozen": 24,
+              "mean_pair_probability": [
+                0.3322882005,
+                0.3001060957,
+                0.3676057038
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0674074074,
+              "minus_upper": 0.0296296296,
+              "gtl_vs_upper": [
+                7,
+                5,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                27,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        },
+        "CD-15": {
+          "n": 38,
+          "best_fixed_with_hindsight": [
+            "upper"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0307894737,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                38,
+                0
+              ],
+              "minus_frozen": -0.0351754386,
+              "gtl_vs_frozen": [
+                24,
+                9,
+                5
+              ],
+              "distributions_different_from_frozen": 38,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1121052632,
+              "minus_upper": 0.0813157895,
+              "gtl_vs_upper": [
+                5,
+                21,
+                12
+              ],
+              "minus_frozen": 0.0461403509,
+              "gtl_vs_frozen": [
+                17,
+                9,
+                12
+              ],
+              "distributions_different_from_frozen": 38,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.055,
+              "minus_upper": 0.0242105263,
+              "gtl_vs_upper": [
+                5,
+                21,
+                12
+              ],
+              "minus_frozen": -0.0109649123,
+              "gtl_vs_frozen": [
+                17,
+                9,
+                12
+              ],
+              "distributions_different_from_frozen": 38,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0659649123,
+              "minus_upper": 0.0351754386,
+              "gtl_vs_upper": [
+                5,
+                9,
+                24
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                38,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0007017544,
+              "minus_upper": -0.0300877193,
+              "gtl_vs_upper": [
+                5,
+                31,
+                2
+              ],
+              "minus_frozen": -0.0652631579,
+              "gtl_vs_frozen": [
+                27,
+                10,
+                1
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.1315789474,
+                0.4736842105,
+                0.3947368421
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.020621621,
+              "minus_upper": -0.0101678527,
+              "gtl_vs_upper": [
+                5,
+                9,
+                24
+              ],
+              "minus_frozen": -0.0453432913,
+              "gtl_vs_frozen": [
+                23,
+                10,
+                5
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.388716865,
+                0.310572574,
+                0.300710561
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0659649123,
+              "minus_upper": 0.0351754386,
+              "gtl_vs_upper": [
+                5,
+                9,
+                24
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                38,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        }
+      },
+      "equal_wells": {
+        "mean_shortfall": {
+          "upper": 0.0342836257,
+          "outer": 0.1347563353,
+          "lower": 0.0310185185,
+          "uniform": 0.0666861598,
+          "full_previous": 0.0041163093,
+          "two_only": 0.024551714,
+          "frozen_first": 0.0666861598
+        },
+        "minus_upper": {
+          "upper": 0.0,
+          "outer": 0.1004727096,
+          "lower": -0.0032651072,
+          "uniform": 0.0324025341,
+          "full_previous": -0.0301673164,
+          "two_only": -0.0097319117,
+          "frozen_first": 0.0324025341
+        },
+        "minus_frozen": {
+          "upper": -0.0324025341,
+          "outer": 0.0680701754,
+          "lower": -0.0356676413,
+          "uniform": 0.0,
+          "full_previous": -0.0625698506,
+          "two_only": -0.0421344459,
+          "frozen_first": 0.0
+        },
+        "best_common_fixed_with_hindsight": [
+          "lower"
+        ],
+        "best_common_fixed_mean": 0.0310185185,
+        "best_by_well_fixed_mean": 0.0189132554
+      }
+    },
+    "timed_60min": {
+      "by_well": {
+        "CD-06": {
+          "n": 29,
+          "best_fixed_with_hindsight": [
+            "lower"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0368965517,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                29,
+                0
+              ],
+              "minus_frozen": -0.0264367816,
+              "gtl_vs_frozen": [
+                15,
+                6,
+                8
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1465517241,
+              "minus_upper": 0.1096551724,
+              "gtl_vs_upper": [
+                8,
+                10,
+                11
+              ],
+              "minus_frozen": 0.0832183908,
+              "gtl_vs_frozen": [
+                12,
+                6,
+                11
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0065517241,
+              "minus_upper": -0.0303448276,
+              "gtl_vs_upper": [
+                8,
+                17,
+                4
+              ],
+              "minus_frozen": -0.0567816092,
+              "gtl_vs_frozen": [
+                19,
+                6,
+                4
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0633333333,
+              "minus_upper": 0.0264367816,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                29,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0070114943,
+              "minus_upper": -0.0298850575,
+              "gtl_vs_upper": [
+                8,
+                20,
+                1
+              ],
+              "minus_frozen": -0.0563218391,
+              "gtl_vs_frozen": [
+                21,
+                7,
+                1
+              ],
+              "distributions_different_from_frozen": 26,
+              "mean_pair_probability": [
+                0.1034482759,
+                0.5172413793,
+                0.3793103448
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.027258385,
+              "minus_upper": -0.0096381668,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": -0.0360749484,
+              "gtl_vs_frozen": [
+                15,
+                8,
+                6
+              ],
+              "distributions_different_from_frozen": 26,
+              "mean_pair_probability": [
+                0.3319631993,
+                0.3138918822,
+                0.3541449185
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0633333333,
+              "minus_upper": 0.0264367816,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                29,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        },
+        "CD-15": {
+          "n": 34,
+          "best_fixed_with_hindsight": [
+            "upper"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0344117647,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                34,
+                0
+              ],
+              "minus_frozen": -0.0184313725,
+              "gtl_vs_frozen": [
+                22,
+                7,
+                5
+              ],
+              "distributions_different_from_frozen": 34,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.0623529412,
+              "minus_upper": 0.0279411765,
+              "gtl_vs_upper": [
+                5,
+                20,
+                9
+              ],
+              "minus_frozen": 0.0095098039,
+              "gtl_vs_frozen": [
+                18,
+                7,
+                9
+              ],
+              "distributions_different_from_frozen": 34,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0617647059,
+              "minus_upper": 0.0273529412,
+              "gtl_vs_upper": [
+                5,
+                16,
+                13
+              ],
+              "minus_frozen": 0.0089215686,
+              "gtl_vs_frozen": [
+                14,
+                7,
+                13
+              ],
+              "distributions_different_from_frozen": 34,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0528431373,
+              "minus_upper": 0.0184313725,
+              "gtl_vs_upper": [
+                5,
+                7,
+                22
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                34,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0007843137,
+              "minus_upper": -0.033627451,
+              "gtl_vs_upper": [
+                5,
+                27,
+                2
+              ],
+              "minus_frozen": -0.0520588235,
+              "gtl_vs_frozen": [
+                25,
+                8,
+                1
+              ],
+              "distributions_different_from_frozen": 27,
+              "mean_pair_probability": [
+                0.1274509804,
+                0.5392156863,
+                0.3333333333
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.0219723903,
+              "minus_upper": -0.0124393744,
+              "gtl_vs_upper": [
+                5,
+                7,
+                22
+              ],
+              "minus_frozen": -0.0308707469,
+              "gtl_vs_frozen": [
+                21,
+                8,
+                5
+              ],
+              "distributions_different_from_frozen": 27,
+              "mean_pair_probability": [
+                0.3875668657,
+                0.3400639553,
+                0.2723691791
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0528431373,
+              "minus_upper": 0.0184313725,
+              "gtl_vs_upper": [
+                5,
+                7,
+                22
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                34,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        }
+      },
+      "equal_wells": {
+        "mean_shortfall": {
+          "upper": 0.0356541582,
+          "outer": 0.1044523327,
+          "lower": 0.034158215,
+          "uniform": 0.0580882353,
+          "full_previous": 0.003897904,
+          "two_only": 0.0246153877,
+          "frozen_first": 0.0580882353
+        },
+        "minus_upper": {
+          "upper": 0.0,
+          "outer": 0.0687981744,
+          "lower": -0.0014959432,
+          "uniform": 0.0224340771,
+          "full_previous": -0.0317562542,
+          "two_only": -0.0110387706,
+          "frozen_first": 0.0224340771
+        },
+        "minus_frozen": {
+          "upper": -0.0224340771,
+          "outer": 0.0463640974,
+          "lower": -0.0239300203,
+          "uniform": 0.0,
+          "full_previous": -0.0541903313,
+          "two_only": -0.0334728476,
+          "frozen_first": 0.0
+        },
+        "best_common_fixed_with_hindsight": [
+          "lower"
+        ],
+        "best_common_fixed_mean": 0.034158215,
+        "best_by_well_fixed_mean": 0.0204817444
+      }
+    },
+    "one_calendar_day": {
+      "by_well": {
+        "CD-06": {
+          "n": 3,
+          "best_fixed_with_hindsight": [
+            "upper",
+            "lower"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                3,
+                0
+              ],
+              "minus_frozen": -0.0466666667,
+              "gtl_vs_frozen": [
+                2,
+                1,
+                0
+              ],
+              "distributions_different_from_frozen": 3,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.14,
+              "minus_upper": 0.14,
+              "gtl_vs_upper": [
+                0,
+                1,
+                2
+              ],
+              "minus_frozen": 0.0933333333,
+              "gtl_vs_frozen": [
+                0,
+                1,
+                2
+              ],
+              "distributions_different_from_frozen": 3,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                3,
+                0
+              ],
+              "minus_frozen": -0.0466666667,
+              "gtl_vs_frozen": [
+                2,
+                1,
+                0
+              ],
+              "distributions_different_from_frozen": 3,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0466666667,
+              "minus_upper": 0.0466666667,
+              "gtl_vs_upper": [
+                0,
+                1,
+                2
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                3,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                3,
+                0
+              ],
+              "minus_frozen": -0.0466666667,
+              "gtl_vs_frozen": [
+                2,
+                1,
+                0
+              ],
+              "distributions_different_from_frozen": 2,
+              "mean_pair_probability": [
+                0.1111111111,
+                0.1111111111,
+                0.7777777778
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.0294444444,
+              "minus_upper": 0.0294444444,
+              "gtl_vs_upper": [
+                0,
+                1,
+                2
+              ],
+              "minus_frozen": -0.0172222222,
+              "gtl_vs_frozen": [
+                1,
+                2,
+                0
+              ],
+              "distributions_different_from_frozen": 2,
+              "mean_pair_probability": [
+                0.2777777778,
+                0.2777777778,
+                0.4444444444
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0466666667,
+              "minus_upper": 0.0466666667,
+              "gtl_vs_upper": [
+                0,
+                1,
+                2
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                3,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        },
+        "CD-15": {
+          "n": 9,
+          "best_fixed_with_hindsight": [
+            "upper",
+            "lower"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                9,
+                0
+              ],
+              "minus_frozen": -0.0496296296,
+              "gtl_vs_frozen": [
+                4,
+                5,
+                0
+              ],
+              "distributions_different_from_frozen": 9,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1488888889,
+              "minus_upper": 0.1488888889,
+              "gtl_vs_upper": [
+                0,
+                5,
+                4
+              ],
+              "minus_frozen": 0.0992592593,
+              "gtl_vs_frozen": [
+                0,
+                5,
+                4
+              ],
+              "distributions_different_from_frozen": 9,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                9,
+                0
+              ],
+              "minus_frozen": -0.0496296296,
+              "gtl_vs_frozen": [
+                4,
+                5,
+                0
+              ],
+              "distributions_different_from_frozen": 9,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0496296296,
+              "minus_upper": 0.0496296296,
+              "gtl_vs_upper": [
+                0,
+                5,
+                4
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                9,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0007407407,
+              "minus_upper": 0.0007407407,
+              "gtl_vs_upper": [
+                0,
+                8,
+                1
+              ],
+              "minus_frozen": -0.0488888889,
+              "gtl_vs_frozen": [
+                3,
+                6,
+                0
+              ],
+              "distributions_different_from_frozen": 3,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.2222222222,
+                0.4444444444
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.0079166667,
+              "minus_upper": 0.0079166667,
+              "gtl_vs_upper": [
+                0,
+                5,
+                4
+              ],
+              "minus_frozen": -0.041712963,
+              "gtl_vs_frozen": [
+                3,
+                6,
+                0
+              ],
+              "distributions_different_from_frozen": 3,
+              "mean_pair_probability": [
+                0.3773148148,
+                0.2523148148,
+                0.3703703704
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0496296296,
+              "minus_upper": 0.0496296296,
+              "gtl_vs_upper": [
+                0,
+                5,
+                4
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                9,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        }
+      },
+      "equal_wells": {
+        "mean_shortfall": {
+          "upper": 0.0,
+          "outer": 0.1444444444,
+          "lower": 0.0,
+          "uniform": 0.0481481481,
+          "full_previous": 0.0003703704,
+          "two_only": 0.0186805556,
+          "frozen_first": 0.0481481481
+        },
+        "minus_upper": {
+          "upper": 0.0,
+          "outer": 0.1444444444,
+          "lower": 0.0,
+          "uniform": 0.0481481481,
+          "full_previous": 0.0003703704,
+          "two_only": 0.0186805556,
+          "frozen_first": 0.0481481481
+        },
+        "minus_frozen": {
+          "upper": -0.0481481481,
+          "outer": 0.0962962963,
+          "lower": -0.0481481481,
+          "uniform": 0.0,
+          "full_previous": -0.0477777778,
+          "two_only": -0.0294675926,
+          "frozen_first": 0.0
+        },
+        "best_common_fixed_with_hindsight": [
+          "upper",
+          "lower"
+        ],
+        "best_common_fixed_mean": 0.0,
+        "best_by_well_fixed_mean": 0.0
+      }
+    },
+    "signed": {
+      "by_well": {
+        "CD-06": {
+          "n": 29,
+          "best_fixed_with_hindsight": [
+            "lower"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.0368965517,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                29,
+                0
+              ],
+              "minus_frozen": -0.0264367816,
+              "gtl_vs_frozen": [
+                15,
+                6,
+                8
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1465517241,
+              "minus_upper": 0.1096551724,
+              "gtl_vs_upper": [
+                8,
+                10,
+                11
+              ],
+              "minus_frozen": 0.0832183908,
+              "gtl_vs_frozen": [
+                12,
+                6,
+                11
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0065517241,
+              "minus_upper": -0.0303448276,
+              "gtl_vs_upper": [
+                8,
+                17,
+                4
+              ],
+              "minus_frozen": -0.0567816092,
+              "gtl_vs_frozen": [
+                19,
+                6,
+                4
+              ],
+              "distributions_different_from_frozen": 29,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0633333333,
+              "minus_upper": 0.0264367816,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                29,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0070114943,
+              "minus_upper": -0.0298850575,
+              "gtl_vs_upper": [
+                8,
+                20,
+                1
+              ],
+              "minus_frozen": -0.0563218391,
+              "gtl_vs_frozen": [
+                21,
+                7,
+                1
+              ],
+              "distributions_different_from_frozen": 26,
+              "mean_pair_probability": [
+                0.1034482759,
+                0.5172413793,
+                0.3793103448
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.027258385,
+              "minus_upper": -0.0096381668,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": -0.0360749484,
+              "gtl_vs_frozen": [
+                15,
+                8,
+                6
+              ],
+              "distributions_different_from_frozen": 26,
+              "mean_pair_probability": [
+                0.3319631993,
+                0.3138918822,
+                0.3541449185
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0633333333,
+              "minus_upper": 0.0264367816,
+              "gtl_vs_upper": [
+                8,
+                6,
+                15
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                29,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        },
+        "CD-15": {
+          "n": 39,
+          "best_fixed_with_hindsight": [
+            "upper"
+          ],
+          "methods": {
+            "upper": {
+              "mean_shortfall": 0.03,
+              "minus_upper": 0.0,
+              "gtl_vs_upper": [
+                0,
+                39,
+                0
+              ],
+              "minus_frozen": -0.0343589744,
+              "gtl_vs_frozen": [
+                25,
+                9,
+                5
+              ],
+              "distributions_different_from_frozen": 39,
+              "mean_pair_probability": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "outer": {
+              "mean_shortfall": 0.1092307692,
+              "minus_upper": 0.0792307692,
+              "gtl_vs_upper": [
+                5,
+                22,
+                12
+              ],
+              "minus_frozen": 0.0448717949,
+              "gtl_vs_frozen": [
+                18,
+                9,
+                12
+              ],
+              "distributions_different_from_frozen": 39,
+              "mean_pair_probability": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "lower": {
+              "mean_shortfall": 0.0538461538,
+              "minus_upper": 0.0238461538,
+              "gtl_vs_upper": [
+                5,
+                21,
+                13
+              ],
+              "minus_frozen": -0.0105128205,
+              "gtl_vs_frozen": [
+                17,
+                9,
+                13
+              ],
+              "distributions_different_from_frozen": 39,
+              "mean_pair_probability": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "uniform": {
+              "mean_shortfall": 0.0643589744,
+              "minus_upper": 0.0343589744,
+              "gtl_vs_upper": [
+                5,
+                9,
+                25
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                39,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            },
+            "full_previous": {
+              "mean_shortfall": 0.0006837607,
+              "minus_upper": -0.0293162393,
+              "gtl_vs_upper": [
+                5,
+                32,
+                2
+              ],
+              "minus_frozen": -0.0636752137,
+              "gtl_vs_frozen": [
+                28,
+                10,
+                1
+              ],
+              "distributions_different_from_frozen": 30,
+              "mean_pair_probability": [
+                0.1282051282,
+                0.4871794872,
+                0.3846153846
+              ]
+            },
+            "two_only": {
+              "mean_shortfall": 0.0200929172,
+              "minus_upper": -0.0099070828,
+              "gtl_vs_upper": [
+                5,
+                9,
+                25
+              ],
+              "minus_frozen": -0.0442660571,
+              "gtl_vs_frozen": [
+                24,
+                10,
+                5
+              ],
+              "distributions_different_from_frozen": 30,
+              "mean_pair_probability": [
+                0.3915647034,
+                0.3154296875,
+                0.2930056091
+              ]
+            },
+            "frozen_first": {
+              "mean_shortfall": 0.0643589744,
+              "minus_upper": 0.0343589744,
+              "gtl_vs_upper": [
+                5,
+                9,
+                25
+              ],
+              "minus_frozen": 0.0,
+              "gtl_vs_frozen": [
+                0,
+                39,
+                0
+              ],
+              "distributions_different_from_frozen": 0,
+              "mean_pair_probability": [
+                0.3333333333,
+                0.3333333333,
+                0.3333333333
+              ]
+            }
+          }
+        }
+      },
+      "equal_wells": {
+        "mean_shortfall": {
+          "upper": 0.0334482759,
+          "outer": 0.1278912467,
+          "lower": 0.030198939,
+          "uniform": 0.0638461538,
+          "full_previous": 0.0038476275,
+          "two_only": 0.0236756511,
+          "frozen_first": 0.0638461538
+        },
+        "minus_upper": {
+          "upper": 0.0,
+          "outer": 0.0944429708,
+          "lower": -0.0032493369,
+          "uniform": 0.030397878,
+          "full_previous": -0.0296006484,
+          "two_only": -0.0097726248,
+          "frozen_first": 0.030397878
+        },
+        "minus_frozen": {
+          "upper": -0.030397878,
+          "outer": 0.0640450928,
+          "lower": -0.0336472149,
+          "uniform": 0.0,
+          "full_previous": -0.0599985264,
+          "two_only": -0.0401705028,
+          "frozen_first": 0.0
+        },
+        "best_common_fixed_with_hindsight": [
+          "lower"
+        ],
+        "best_common_fixed_mean": 0.030198939,
+        "best_by_well_fixed_mean": 0.0182758621
+      }
+    }
+  }
+}

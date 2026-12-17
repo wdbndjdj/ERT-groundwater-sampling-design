@@ -1,0 +1,63 @@
+{
+  "protocol_sha256": "eb679a611242f12feacc7f54060685cdec8cd53ca48115d9887e8f58f45471d3",
+  "decision_sha256": "8ecde9c3b8424374eac927e5adfef8a578625941827e0cf68df321e5a69e05b7",
+  "transitions": 24,
+  "well_transitions": 144,
+  "unique_bins": 14,
+  "transitions_per_bin_histogram": {
+    "1": 6,
+    "2": 6,
+    "3": 2
+  },
+  "round_lead_hours": [
+    2.8,
+    27.241666666666667
+  ],
+  "last_electrical_reading_to_target_hours": [
+    4.644444444444445,
+    34.592777777777776
+  ],
+  "depth_weights": [
+    0.6450821486053003,
+    0.07857338400103354,
+    0.0012858236985380154
+  ],
+  "signed_surface_keys": 152,
+  "prefix_matches_archive_bins_2_through_25": true,
+  "surface_refit": {
+    "refit_bins": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "reused_bins": [
+      2,
+      3
+    ],
+    "outer_refits": 48,
+    "model_fits": 17808,
+    "maximum_relative_gradient": 1.0572240406577482e-15,
+    "change_from_primary": {
+      "K": {
+        "well_transitions": 144,
+        "distributions": 12,
+        "expected_payoffs": 11
+      },
+      "F": {
+        "well_transitions": 144,
+        "distributions": 8,
+        "expected_payoffs": 7
+      }
+    }
+  },
+  "checks": "No embedded measurements, no future-bin response, no bridged rounds. Retrospective mask."
+}

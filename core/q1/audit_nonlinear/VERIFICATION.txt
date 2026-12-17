@@ -1,0 +1,22 @@
+16 December 2026 UTC | work/q1/audit_nonlinear/
+Environment: CPython 3.13.12; NumPy 2.4.6; SciPy 1.17.1; one CPU process and one BLAS thread per check.
+
+$ python -B all_fields.py
+Exit 0. Independent extended PCG check; no sparse factorization.
+$ python -B run.py --out results
+Exit 0. Final stdout line: PASS 163 source hashes unchanged; all fields results
+The earlier complete_fields.csv and complete_fields.json agree byte-for-byte
+with this run, as do the 11 preliminary numerical audit CSV/JSON tables.
+Reopened and verified all 163 companion hashes, 8 implementation hashes and
+16 outputs in the full-run manifest. Detailed numerical diagnostics are in
+results/{forward,complete_fields,likelihood,seed,summaries}.json.
+
+$ cd si
+$ tectonic --only-cached --keep-logs nonlinear_standalone.tex
+Exit 0. Fontconfig printed "Cannot load default config file: No such file: (null)";
+the cached TeX build completed without layout warnings. One PDF page was
+rendered and visually inspected. Compared all 88 displayed numbers and 16
+undefined markers in the TeX and rendered PDF to the archived fine-grid
+paired table. The insertable English prose contains 368 whitespace-separated
+tokens including mathematical notation. The TeX table is byte-identical
+to the verified script output.

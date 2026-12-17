@@ -1,0 +1,105 @@
+{
+  "data_doi": "10.15482/USDA.ADC/28849928.v1",
+  "default_audit_stdout_unchanged": true,
+  "entire_frozen_chemistry_tree_unchanged": true,
+  "expected_rejections": {
+    "Lysimeter and well locations.xlsx": {
+      "exit_code": 1,
+      "matched_error": "Sanitized workbook hash mismatch: Lysimeter and well locations.xlsx"
+    },
+    "article_v1.json": {
+      "exit_code": 1,
+      "matched_error": "Expected the pinned slim v1 catalogue"
+    },
+    "conc_data_by_depth.xlsx": {
+      "exit_code": 1,
+      "matched_error": "Sanitized workbook hash mismatch: conc_data_by_depth.xlsx"
+    },
+    "no_opt_in": {
+      "exit_code": 1,
+      "matched_error": "Source hash mismatch: "
+    },
+    "t03.csv": {
+      "exit_code": 1,
+      "matched_error": "Source hash mismatch: t03.csv"
+    }
+  },
+  "files": {
+    "Lysimeter and well locations.xlsx": {
+      "all_sheet_bytes_identical": true,
+      "changed_parts": [
+        "docProps/core.xml",
+        "xl/workbook.xml"
+      ],
+      "original_bytes": 19855,
+      "original_sha256": "6a506967b5e6aa44718059c2b5ac290dcd43b1fe65d86656e01874ef8a16b704",
+      "part_count": 18,
+      "release_bytes": 88943,
+      "release_sha256": "0ad113551848da6f571372f3d59593563149c49cc4b6626357a077f47afbb619",
+      "unchanged_parts": 16,
+      "worksheet_counts": {
+        "cached_formula_values": 0,
+        "cell_records": 77,
+        "formula_elements": 0,
+        "numeric_cells": 50,
+        "sheets": 1
+      }
+    },
+    "article_v1.json": {
+      "original_bytes": 143257,
+      "original_sha256": "27573c5c5e8564c9b09e1a56456d0cb29ba4c0e251a8f147c0408c1e68a68fb6",
+      "release_bytes": 120649,
+      "release_sha256": "5935f40d4b0f325b06ad72f239b3459dd62f6c0949864e097cbf56e7f88635f9",
+      "retained_fields_unchanged": true,
+      "retained_records": 366
+    },
+    "conc_data_by_depth.xlsx": {
+      "all_sheet_bytes_identical": true,
+      "changed_parts": [
+        "docProps/core.xml",
+        "xl/workbook.xml"
+      ],
+      "original_bytes": 10313,
+      "original_sha256": "a100b33bb4bbed3d12c4cfe5c137ced71a4be424b411e13dcc504f31cabc19e3",
+      "part_count": 10,
+      "release_bytes": 28407,
+      "release_sha256": "331f83902ad2a5498aa4f8152b56bf2d86db28f3338cce4233e08ea92f8e0094",
+      "unchanged_parts": 8,
+      "worksheet_counts": {
+        "cached_formula_values": 0,
+        "cell_records": 230,
+        "formula_elements": 0,
+        "numeric_cells": 180,
+        "sheets": 1
+      }
+    }
+  },
+  "replay": {
+    "original": {
+      "all_tables_equal": true,
+      "check_all": "passed (archived fit checks, no refit)",
+      "exit_code": 0,
+      "lock_sha256": "7e14bda6cbc3dd61aee8b1ebb9189905974b58f3ea386ec5fe4e0920937bf7e7",
+      "table_count": 8
+    },
+    "release": {
+      "all_tables_equal": true,
+      "check_all": "passed (archived fit checks, no refit)",
+      "exit_code": 0,
+      "lock_sha256": "7e14bda6cbc3dd61aee8b1ebb9189905974b58f3ea386ec5fe4e0920937bf7e7",
+      "table_count": 8
+    }
+  },
+  "scope": "Packaging check with both sets present. Offline --sanitized only checks supplied derivatives.",
+  "scripts": {
+    "check_all.py": {
+      "frozen_sha256": "fba196621640dc56e32089b37e717d14bcc5a32873fd0db8751a56a7ad0ad498",
+      "release_sha256": "4267206a7b40c234e2b2b09ef2ae19454f6aa65b1d0429c1bcc9a487613aef21"
+    },
+    "chem_audit.py": {
+      "frozen_sha256": "1a639a18d1d0cd7095ade779fec2e519a904c8b19e5f662ccff08915bf3e9fba",
+      "release_sha256": "d5026140eb63159c5bbce577e22512a1b9a6709a4f3b73fba30e4203ea93d3e0"
+    }
+  },
+  "unmodified_originals_verified": 19
+}

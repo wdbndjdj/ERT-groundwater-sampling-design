@@ -1,0 +1,7 @@
+source,role,sha256
+decision/field/phases.csv,"Field MAEs and selection proportions, primary variant",98238165ec6b954e97dfcd9c1f890543d86dab22ad61bc651b961487a37f1e5c
+decision/field/dates.csv,Independent reconstruction of equal-date field averages,86d6d03bf6abb356413eecdad000ae61ecbd8d440fc3e3c0d948b0a230488002
+decision/simulation/fine/ideal.csv,Known-mean Gaussian risks with the fixed sensitivity ranking,8560d3552442aaecead232585a0c5318dab7d9d2ce5195eafa44602dcbc2ffaa
+decision/simulation/fine/paired.csv,Direction-paired fitted selector and test MAEs on the fine grid,49c344b3cae36f97253ffe52893c8ffc7efd8336918b78bcb6749c84d35f31c9
+protocols/06_nonlinear.md,"Static body centres, generated screens and noise design",6ab4aafef954e55e65318fe07da025017ca770dcb32f292f1c59d6600e42a0a9
+publish/art.py,Palette and typography reference only; not executed,c06b18b498847aabd78c912ceba2a82d32c5617c8fd9440411d4986de889ff03

@@ -1,0 +1,18 @@
+{
+  "version":"S2.4-prespecified-site-shape",
+  "status":"Follows inspection of cross-epoch source and shallow scores on this site; exploratory specificity and time-transfer challenge, not a prospective test.",
+  "center":[10.43754,10.74988,1.75],
+  "width":[1.25,1.25,0.45],
+  "grid_x":[1,2,3,4,5,6,7,8,9,10,11,12,13],
+  "grid_y":[1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+  "grid_depth":[0.35,1.075,1.75,2.925],
+  "patterns":["common","common_shallow","common_shallow_screen","common_shallow_screen_west"],
+  "event_lambda":0.015625,
+  "event_delta":1.5,
+  "scan_lambda":0.2,
+  "scan_delta":0.15,
+  "what":"Physical modes and translated decoy sources, fixed geometry and identical H penalty to wet_controls. Evaluate all seven strict windows. No position or depth selected on these data is an independent estimate.",
+  "decoys":"Evaluate each of the fixed grid centres independently with common + shallow + translated screen (no west term) against the actual source at fixed depth; compare raw five-fold MdAE and report ranks, also among centres at least 3 m away.",
+  "sensitivity":"Use both ordinary Gaussian fit and common+shallow as null for the same data. Do not score D and cross-frame changes in a common metric. OOF rather than pixel-fit improvement is primary.",
+  "inference":"No permutation p-values: translations not exchangeable. Fold support and rank are descriptive."
+}

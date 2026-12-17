@@ -1,0 +1,143 @@
+{
+  "relative_to": "q1",
+  "code_and_metadata": {
+    "both": [
+      "audit_cape/geometry_check.py",
+      "audit_cape/irls.py",
+      "audit_cape/r5_layout.py"
+    ],
+    "r5": [
+      "audit_cape/run_reciprocal.py",
+      "audit_cape/nested_check.py",
+      "audit_cape/outer_check.py",
+      "audit_cape/r5_run.py",
+      "audit_cape/r5_verify.py",
+      "audit_cape/r5_score.py",
+      "audit_cape/r5_review.py",
+      "audit_cape/r5_table.py",
+      "audit_cape/RECIPROCAL_PROTOCOL.md",
+      "audit_cape/RECIPROCAL_PROTOCOL.sha256",
+      "audit_cape/R5_BRIDGE.md",
+      "audit_cape/R5_BRIDGE.sha256"
+    ],
+    "probe": [
+      "audit_cape/probe/replay.py",
+      "audit_cape/probe/compare.py",
+      "audit_cape/probe/ties.py",
+      "audit_cape/probe/render.py",
+      "audit_cape/probe/DESIGN.md",
+      "audit_cape/probe/DESIGN.sha256",
+      "audit_cape/probe/TIES.md",
+      "audit_cape/probe/TIES.sha256"
+    ],
+    "r5_imports": [
+      "challenge/common.py",
+      "../ert_stage2/wet_controls.py",
+      "../ert_stage2/ertstudy.py",
+      "../ert_stage2/run_field.py",
+      "../ert_stage2/dc3d.py",
+      "../ert_stage2/configs/study.json",
+      "../ert_stage2/configs/inversion.json"
+    ]
+  },
+  "source_sha256": {
+    "audit_cape/geometry_check.py": "feb0a1f28cea2621f5c64e65f636a467fe5420ed9726d08d1df3a763c48ff018",
+    "audit_cape/irls.py": "2c9c3538ca22be5328d6e526e3bb69fdd1b856c61d76b1e43f2b210ca59e44da",
+    "audit_cape/r5_layout.py": "9ff052522bb8a14b4ffc0b57ea6f57d9adc5f06ec43ed43a0410f1580c229f24",
+    "audit_cape/run_reciprocal.py": "28b04f81cc39f6095023a1117712fb91157bda0ddb82605a9c65c72d364829c1",
+    "audit_cape/nested_check.py": "125adf760018d53620113a923066fd468aea231cd008bebbf9d506164d705f33",
+    "audit_cape/outer_check.py": "3f3f7219f118d59204f900cd5fe4d7e3788b57f030eb9715407f5f504a677ce4",
+    "audit_cape/r5_run.py": "187e3ff876966de50fb90e037a63022ef84a8c5b7107cc692bb4162ffb4b5724",
+    "audit_cape/r5_verify.py": "c57bcd52d3c178c977c03aefdc65dc51e7a5b4908dea31440e98f257b6f3221d",
+    "audit_cape/r5_score.py": "294fb205d2b0302289c7e49ee1d376653844c9294dacc54bc37de4a78d725186",
+    "audit_cape/r5_review.py": "746a731120c15c24cdcc4ce77344572a9baca550494e9a365877fb738f375373",
+    "audit_cape/r5_table.py": "75202e9c74c1807eac24742338eaeb6090b43f68952ebc3c21d96f1608e7ddc5",
+    "audit_cape/RECIPROCAL_PROTOCOL.md": "e101301b8d52236733db7533bcc3db92be6a505e5013bb592da2351c792a604e",
+    "audit_cape/RECIPROCAL_PROTOCOL.sha256": "e03a9a2898825f5611e196fd60a803be13b60d602dbdd2d1fa058e4dfad81e51",
+    "audit_cape/R5_BRIDGE.md": "2dba67bd6cfd5b284ecf2d0b3b972b26df417f853a3318514f5d7429249373a4",
+    "audit_cape/R5_BRIDGE.sha256": "3548b83036edffe34318fa04995f9d89334ba13503a0835eb852ffa5e9ed7168",
+    "audit_cape/probe/replay.py": "29e8dee06f3ac4ca42f0e11c6a1a6211cdcd06412702d367921828078e4bf68c",
+    "audit_cape/probe/compare.py": "150b39df37596c36aa94ed6fbced47f33f4783df65e11fec700c25891d32084b",
+    "audit_cape/probe/ties.py": "ea1b75931da72fd866d62f96dfe32db12df650ac7e7d50ad31365a7060192f99",
+    "audit_cape/probe/render.py": "4a2a8ed56b735e67a01ef98a56375a2142e60e7070c9a826f009bca5387d05c0",
+    "audit_cape/probe/DESIGN.md": "4296ecb7be0aeb31a29c068e0dbe316fd6c58ead7f9a84127ad7ef4106ef2562",
+    "audit_cape/probe/DESIGN.sha256": "cb3dbd2c67761189b4868bf29fca85f64b3ac957534ec8c8e4b5bfe711c9aa10",
+    "audit_cape/probe/TIES.md": "c5c08e21b96401bcdfbc952530ae71c6a9531c3cb6a12f80c279f9842f82980f",
+    "audit_cape/probe/TIES.sha256": "08dc86004f36018bea0652696ee92583fb97ae6822a860b16195f3172b9b829f",
+    "challenge/common.py": "1ed634f5a60e2a7b02088ebfbae6fee764a006f9c044aca30ad5a39ef56f450f",
+    "../ert_stage2/wet_controls.py": "8340a4323798b4312c929ee7d10f38b87577cf986b6287418aa38ec0c95b3db6",
+    "../ert_stage2/ertstudy.py": "cd5688a5685215fec2006d6a92d0a9deb8daecc29a68a0039e837d8cf778d93e",
+    "../ert_stage2/run_field.py": "61705f33767daaac38646fedf405d8436f217c1072dff16390d26a8a39d6b9e6",
+    "../ert_stage2/dc3d.py": "1722da851fe4b96145b4afd44b172253910358edb95de26cb55f44353e3d3886",
+    "../ert_stage2/configs/study.json": "e0011328aa5dfe7e91f712b28df1046c4664738f4ec5af8868ed093c695e417d",
+    "../ert_stage2/configs/inversion.json": "d708382bd667c958f8ab298a145d5d831ffa9543422623c7dad4adba608ade06"
+  },
+  "generated_inputs_not_release_files": {
+    "both": [
+      "external_na/derived/electrodes.csv",
+      "external_na/derived/geometry.csv",
+      "external_na/derived/resistance.csv",
+      "external_na/derived/surveys.csv",
+      "cape/operators/primary.npz"
+    ],
+    "r5": [
+      "cape/runs/fixed_primary_1.25_nested/*_f[1-6].npz",
+      "cape/orbits/fixed_primary_1.25_nested/folds.csv",
+      "cape/orbits/fixed_primary_1.25_nested/surveys.csv",
+      "cape/orbits/fixed_primary_1.25_nested/dates.csv",
+      "cape/orbits/fixed_primary_1.25_nested/phases.csv",
+      "cape/orbits/fixed_primary_1.25_nested/mirror_by_phase.csv"
+    ],
+    "probe": [
+      "cape/operators/refined.npz"
+    ],
+    "probe_compare": [
+      "decision/field/splits.csv",
+      "decision/field/geometry.csv",
+      "decision/field/decisions.csv",
+      "decision/field/scores.csv",
+      "decision/field/dates.csv",
+      "decision/field/phases.csv",
+      "decision/field/equal_groups.csv"
+    ]
+  },
+  "commands_from_q1": [
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "audit_cape/run_reciprocal.py",
+      "--workers",
+      "2"
+    ],
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "audit_cape/probe/replay.py"
+    ],
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "audit_cape/probe/compare.py"
+    ],
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "audit_cape/probe/ties.py"
+    ],
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "audit_cape/probe/render.py"
+    ]
+  ]
+}

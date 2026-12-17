@@ -1,0 +1,26 @@
+\paragraph{Changing the score as well as the order.}
+In an additional retrospective check we compared the clipped vote with
+$a^\top r/\|a\|_1$ for $a=d$ and $a=\Sigma^{-1}d$, retaining the midpoint
+at a zero denominator or within the same tolerance. For known Gaussian
+means with half-gap $b$, a nonzero linear weight $a$ and zero tolerance,
+the error is
+$\Phi(-a^\top b/\sqrt{a^\top\Sigma a})$.
+The advantage of a probe set can depend on using the corresponding
+weights. For 32 western probes in the weak fine-grid simulation with
+shared errors, changing the order reduced matched error from 0.01006
+to 0.000018. Yet the clipped rule made 128 versus 218 errors in the
+same 8,192 draws, a paired increase of 0.0110 (Monte Carlo standard
+error 0.0017). The corresponding eastern counts were 131 and 182.
+There were no ties in these four comparisons.
+
+With fitted field predictions and all single-hole probes, the
+covariance-weighted linear score increased test MAE relative to the
+clipped rule by 0.066 during passage and 0.221 in the late period.
+It lost in all 16 passage comparisons and 15 of 28 late comparisons,
+with the remaining 13 unchanged. Neither rule changed its decision
+in those periods when we added $2x_i t$, $|t|\le1$, to the probes
+alone. For the linear score it suffices to check the two limits;
+for the clipped vote we also check $t=(\pm|d_i|-r_i)/(2x_i)$
+inside the interval when $x_i\ne0$. Between successive knots the
+score is affine. This perturbation freezes both the fit and the test
+outcomes. It does not represent a drift affecting the entire survey.

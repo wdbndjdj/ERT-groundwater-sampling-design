@@ -1,0 +1,17 @@
+{
+  "python": "3.13.12",
+  "matplotlib": "3.10.9",
+  "numpy": "2.4.6",
+  "scripts": {
+    "plot_data.py": "730439874ca952835862cf80ecf10a9dd1e6258f439efb617bee52a3d34197a1",
+    "figures.py": "949f18172ffc5278fa45a9569d96dcfde86066760804c58e29444537c9d8381d"
+  },
+  "files": {
+    "body_data.csv": "36910f0a58b3e7cd9b38291492a430f3a68270cc44a07ac1d0e0624afa7c2150",
+    "field_data.csv": "9903fd98471009e3bda35b128fcce4ce23093411d29ef54a1a6d43e82ac98842",
+    "screen_data.csv": "4fe25ae5bcea5c2c5412c5742f06f852837c68213abfaf405b5ea6afc4d55dde",
+    "SI_nonlinear_stress.pdf": "06c0f16b31510a820548ef476daaecd9666651049e73d113547bf35312cdfd87",
+    "SI_probe_budget.pdf": "58f023da9870127033238c5169882375844fe38d1d75e3beee253ccaabd146a0",
+    "sources.csv": "16d0a8fdc6228074c25ee04045c6358086f55a217347ddd756944d3b7ef8d290"
+  }
+}

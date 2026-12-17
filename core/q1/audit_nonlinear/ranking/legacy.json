@@ -1,0 +1,36 @@
+{
+  "features_sha256": "eccd8cb0d1a34eb5487a37caba836c9077d48e5d6ff26dbaa92dc4a870850724",
+  "groups": {
+    "body": {
+      "max_unit_scale_gap": 4.996003610813204e-16,
+      "n": 5,
+      "normalized_profile": [
+        0.0009413945395547324,
+        0.1649004071639482,
+        1.0,
+        0.31660037717681966,
+        0.0038885991790819736,
+        1.1946632540397134e-06
+      ],
+      "rank": 1
+    },
+    "screen": {
+      "max_unit_scale_gap": 2.220446049250313e-15,
+      "n": 7,
+      "normalized_profile": [
+        0.7496515948705709,
+        0.9999999999999682,
+        1.0,
+        0.9779149991415741,
+        0.07208499819678875,
+        0.0
+      ],
+      "rank": 1
+    }
+  },
+  "script": "254a379a5ef2b84bffac8a81b4112475f7e925c6ee81d3619d7ef4664a6251a2",
+  "source_field_hashes_checked": 14,
+  "support": "x [5,9), y [3,7), z [6,30) at 4 m resolution; 512 fine cells per layer",
+  "table": "3c293fb559df722efe2cff59adc79a2597774a8ac77d40433cce68edd9ff6699",
+  "unit": "100 times within-cell log conductivity difference, then volume mean"
+}

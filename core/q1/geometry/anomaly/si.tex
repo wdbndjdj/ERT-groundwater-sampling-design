@@ -1,0 +1,143 @@
+\subsection{When choosing a side improves prediction}
+\label{sec:probeutility}
+
+The following identities hold for any two fixed predictions, including
+ones with arbitrary shared fitting errors.  Write $m=(u+v)/2$, $d=(u-v)/2$,
+$r=y-m$, and use the same nonnegative weights $w_i$ summing to one
+throughout a comparison.  Let $[x]_b=\max(-b,\min(x,b))$ and $x_+=\max(x,0)$.
+Splitting each absolute value at $r_i=\pm|d_i|$ gives
+\begin{align*}
+ h_i&=\operatorname{sgn}(d_i)[r_i]_{|d_i|},&
+ h=\langle h_i\rangle&=\{L(v)-L(u)\}/2,\\
+ g&=\langle (|d|-|r|)_+\rangle,&
+ E&=\langle (|r|-|d|)_+\rangle,\\
+ L(m)&=E+D-g,&
+ L(m+ad)&=L(m)-ah+|a|g ,
+\end{align*}
+where $a=1,-1,0$ denotes I, P or their midpoint, respectively.
+Thus $h=DC$ for $D>0$; if $D=0$, $h=g=0$ and $C$ is undefined.
+On the \emph{test} set a selected endpoint beats both the midpoint and
+background B precisely when
+\[
+ ah>g+\{L(m)-L(B)\}_+ .
+\]
+The best endpoint replaces $ah$ by $|h|$.  For random actions, expected
+gain over the midpoint is $\mathrm{E}[a]h-\mathrm{E}[|a|]g$ at fixed
+test outcomes.  A midpoint tie is not a random choice of endpoints.
+
+Outside an interval, increasing the discrepancy increases $E$ but leaves
+that row's vote at $\pm|d_i|$.  Votes may cancel, or change sign between
+probe and test sets.  Inside, moving to an endpoint also costs $g$ on
+average.  Even allowing any blend $m+td$, $-1\le t\le1$, cannot always
+overcome B.  A minimizer is a weighted median of $r_i/d_i$ with weights
+$w_i|d_i|$, clipped to this range: rows with $d_i=0$ add constants.
+On the complete withheld Cape Cod pair, 28 of 30 unflagged monitoring
+surveys admitted an endpoint better than the midpoint; 23 admitted one
+better than both comparators.  Blending added no surveys.  These are
+retrospective opportunities, not fitted choices.
+
+On the \emph{probes}, I requires $h>\tau$, P requires $h<-\tau$ and
+otherwise the midpoint is used, with $\tau=5\times10^{-11}$.  At fixed
+quota $k$ and equal weights, the means of the largest and smallest $k$
+votes determine which endpoints are attainable.  Bracketing zero does
+not establish a tied subset.  For a perturbation, clipping gives
+\[
+ |\Delta h|\le\langle|\Delta y-\Delta m|+|\Delta d|\rangle .
+\]
+Thus a common template shift need not cancel. With $d$ fixed,
+$\Delta r=e+Fz$ and $\|(e,z)\|_2\le\rho$, the bound is at most
+$\rho(\|w\|_2^2+\||F|^\top w\|_2^2)^{1/2}$, by Cauchy--Schwarz
+($|F|$ is entrywise).  A strict choice is unchanged if this is less
+than $|h|-\tau$.  Stability on probes does not imply transfer.
+
+\subsection{A bound for selecting correlated probes}
+\label{sec:probeinfo}
+
+Consider instead two \emph{known} Gaussian means with equal prior odds
+and common covariance, a standard sensor selection problem
+\citep{Coutino2018}; for related selection bounds in estimation see
+\citet{JoshiBoyd2009}.  Scale each row by its independent noise standard
+deviation and denote the resulting half-difference by $b$ and covariance
+by $\Sigma=I+FF^\top$.  On subset $A$ the centred likelihood score has
+means $\pm J(A)$ and variance $J(A)$, where
+\[
+ J(A)=b_A^\top\Sigma_{AA}^{-1}b_A,\qquad
+ p(A)=\Phi(-\sqrt{J(A)}).
+\]
+Here $p$ is the matched decision error, including $1/2$ at zero
+information.  For independent rows, take the $k$ largest standardized
+absolute gaps.  With dependence, block elimination gives the gain from
+adding row $i$:
+\[
+ J(A\cup\{i\})-J(A)=
+ \frac{(b_i-\Sigma_{iA}\Sigma_{AA}^{-1}b_A)^2}
+ {\Sigma_{ii}-\Sigma_{iA}\Sigma_{AA}^{-1}\Sigma_{Ai}} .
+\]
+The positive independent variance prevents a zero denominator.  The gain
+rewards contrast not already predicted by shared errors.  Maximizing it
+sequentially need not give the best set.
+
+Let $J_k^\star=\max_{|A|=k}J(A)$, $J_0$ be any feasible value,
+$f_i^\top$ row $i$ of $F$, and $T_k$ sum the $k$ largest entries.
+Completing the square gives, for any witness $z$,
+\begin{align*}
+ J(A)&=\min_q\left\{\|q\|_2^2+\sum_{i\in A}(b_i-f_i^\top q)^2\right\},\\
+ J_0&\le J_k^\star\le
+ U(z)=\|z\|_2^2+T_k\big((b_i-f_i^\top z)^2\big).
+\end{align*}
+Indeed, evaluate every set at the same $z$ before maximizing.
+Thus $\Phi(-\sqrt{U(z)})\le p_k^\star\le\Phi(-\sqrt{J_0})$;
+subtract these endpoints in reverse order from a proposed error to
+bound its excess.  Efficiency $J(A)/J_k^\star$ is undefined at
+$J_k^\star=0$.  This bounds the matched rule only.  Even with unit
+independent noise and means $\pm(4,1,0.1)$, minimizing absolute loss
+with zero tie tolerance errs with probability $6.66\times10^{-5}$
+on rows 1 and 2 versus $3.31\times10^{-5}$ on rows 1 and 3.
+
+In the coupled simulation each row loads by one on its four contacts
+and by $2x_i$ on the earlier scaled sequence position.  This is a
+marginal probe law, not a conditional error model after fitting with
+shared drift.  We substituted the signed primary sensitivity contrast
+for $b$ in the gain, without field amplitudes.  Gains within $10^{-12}$
+times the largest initial gain used the original rank.  Deep keys 580
+and 711 tie in absolute sensitivity at 12 decimals but have variances
+8.041 and 7.624.  Selecting 711 instead of 580 reduced matched error
+from 0.0994 to 0.0934 for the weak fine-grid pair.  At 32 western
+probes, efficiency rose from between 0.268 and 0.290 to between
+0.850 and 0.918.  Field changes were not uniformly favourable
+(Table~\ref{tab:probereplay}).
+
+\begin{table}[htbp]
+\centering
+\caption{Retrospective change in test MAE (original minus conditional
+ranking; positive favours the latter) in $100\,\Delta\ln|R|$ units.
+Only the probe order changed. Directions, files within dates and dates
+within phase receive equal weight at their respective levels. Flagged
+files are separate.}
+\label{tab:probereplay}
+\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Design & Period & 1 & 4 & 12 & 32 & All\\
+\midrule
+Half-depth & Pre & 0 & 0 & 0 & 0 & 0\\
+ & Near & $-0.0450$ & 0 & 0 & 0 & 0\\
+ & Passage & 0.0247 & 0 & $-0.0247$ & 0 & 0\\
+ & Late & 0.0146 & 0 & $-0.0096$ & 0 & 0\\
+ & Flagged & $-0.0095$ & 0 & 0.0112 & $-0.0346$ & 0\\
+\midrule
+Single-hole & Pre & 0 & 0 & 0 & 0 & 0\\
+ & Near & 0 & 0 & 0 & 0.0310 & 0\\
+ & Passage & 0 & 0.0085 & 0 & 0 & 0\\
+ & Late & 0 & 0.2061 & 0.1951 & 0 & 0\\
+ & Flagged & 0 & 0 & 0 & $-0.0020$ & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of 660 file--direction--budget choices, 51 changed. Both rankings gave
+the same 15 midpoint ties, all deep to shallow at four probes. The late
+single-hole gains at four and twelve came only from east-to-west
+switches from I to P. Near the source, even after the improvement at
+32 single-hole probes, MAE exceeded the midpoint by 0.115 and B by
+0.228. These are repeated comparisons on the same surveys.

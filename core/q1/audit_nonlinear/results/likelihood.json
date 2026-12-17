@@ -1,0 +1,40 @@
+{
+  "coarse": {
+    "archived_zero_tails": 15,
+    "cosine_range": [
+      0.9913104225961442,
+      0.9958026987090853
+    ],
+    "max_abs_excess": 0.000563861666871196,
+    "min_ratio": 0.9769345743362683,
+    "minimum_log10_risk": -828.7592456571324,
+    "one_probe_max_abs_excess": 0.0,
+    "relative_l2_range": [
+      0.15918961789643288,
+      0.21601757457991244
+    ]
+  },
+  "fine": {
+    "archived_zero_tails": 15,
+    "cosine_range": [
+      0.9911835522378858,
+      0.9932964816613995
+    ],
+    "max_abs_excess": 0.0005319398223204604,
+    "min_ratio": 0.975764154459686,
+    "minimum_log10_risk": -835.8419681505181,
+    "one_probe_max_abs_excess": 1.1379786002407855e-14,
+    "relative_l2_range": [
+      0.17791249766807388,
+      0.2187798581400625
+    ]
+  },
+  "max_abs_archive_error": {
+    "mean_difference_optimal": 1.4210854715202004e-14,
+    "mean_difference_top": 1.4210854715202004e-14,
+    "risk_coarse": 8.326672684688674e-17,
+    "risk_optimal": 8.326672684688674e-17,
+    "risk_uniform": 5.551115123125783e-17
+  },
+  "rows": 160
+}

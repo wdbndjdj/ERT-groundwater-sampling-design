@@ -1,0 +1,70 @@
+% Standalone fragment. Place after the fixed far-test coverage comparison.
+\subsection{Separating the searched local gain from the known-centre advantage}
+\label{sec:md-far-search}
+For each outer training set we fitted one translated screen component
+($F$) by minimising the equally weighted mean of four inner-fold median
+absolute errors over the original 728 locations. Before applying quality
+or distance restrictions we purged electrodes shared with each inner
+validation group, within the original outer training geometry. Unlike
+the all-key search, both full ($T$) and far-only ($N$) training used
+\emph{the same far validation keys} for selection and the same far outer
+tests. This gave 44--161 validation keys per inner fold on common support.
+Scaled precisions used the retained/full ratio separately in each inner
+or outer fit. The centre was not a candidate for $F$, but it defined
+the distance mask; this is not a site-blind search.
+
+Define $L=R_B-R_F$ as the gain obtained by searching for a local
+component and $P=R_F-R_K$ as the additional advantage of specifying
+the known centre. With $\Delta$ denoting $T$ minus $N$, the loss of
+incremental gain is exactly $\Delta G=\Delta L+\Delta P$. This is an
+identity for predictive errors, not a causal partition. In particular,
+$P$ includes any cost of choosing a location from limited validation data.
+
+\begin{table}[htbp]
+\centering
+\caption{Change in far-test gain on removing near training keys. The
+entries use absolute differences of equal-fold median errors in units
+of $100\ln|R|$ change. Negative entries indicate larger gains after
+removal. Terms were computed before rounding.}
+\label{tab:md-far-search}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\hline
+ & \multicolumn{3}{c}{Fixed penalties} & \multicolumn{3}{c}{Scaled penalties}\\
+Window & $\Delta G$ & $\Delta L$ & $\Delta P$ & $\Delta G$ & $\Delta L$ & $\Delta P$\\
+\hline
+Common t03 & .2415 & .1677 & .0738 & .2294 & .1431 & .0863\\
+Common t04 & .1939 & .1817 & .0122 & .1749 & .2142 & $-.0392$\\
+Common t05 & .0037 & .0117 & $-.0080$ & .0023 & .0119 & $-.0096$\\
+Common t09 & $-.0765$ & $-.0169$ & $-.0596$ & $-.0903$ & .1771 & $-.2674$\\
+Common t10 & $-.0305$ & .0827 & $-.1132$ & $-.0249$ & .0822 & $-.1071$\\
+Common t11 & $-.0214$ & .0457 & $-.0671$ & .0029 & $-.0041$ & .0070\\
+Common t12 & $-.0173$ & $-.0234$ & .0061 & $-.0093$ & .0082 & $-.0175$\\
+Endpoint t03 & .2468 & .2099 & .0369 & .2393 & .2211 & .0182\\
+Endpoint t09 & .0030 & $-.3238$ & .3267 & $-.0208$ & $-.3433$ & .3225\\
+\hline
+\end{tabular}
+\end{table}
+
+At common t03 and t04 the larger term under both penalties was the
+loss of the searched local gain. Under fixed penalties, dividing both
+terms by $R_B(T)$ gives 28.96 and 12.75 percentage points at t03,
+and 43.67 and 2.93 at t04. At t04 the known-centre advantage increased
+after removal under scaled penalties. The local term remained positive
+after omitting any one fold at both early windows. This ordering did not
+extend to all error summaries: at common t03 the fixed-penalty
+90th-percentile changes were 0.0430 for $L$ and 0.3446 for $P$.
+
+Search $F^{+}$ kept 728 candidates. We replaced $(10,11,1.75)$\,m,
+the closest grid point at the same depth, with the surveyed centre. Only
+three of 135 choices changed (45 outer splits, each with $T$ and both
+$N$ fits). At common t03 one fold chose a different grid point, not the
+surveyed centre. At common t04 two folds chose the surveyed centre.
+The full-training differences $R_F-R_{F^{+}}$ were 0.0116 and
+$-0.0002$, respectively. No far-only choice changed.
+
+The two signatures were similar. We removed broad modes in the
+physical penalty metric, then profiled the broad and nuisance terms
+with unit data weights. The absolute cosine between the surveyed and
+replaced signatures exceeded 0.98 in every common outer training set.
+Making the centre available in a search is not equivalent to fixing it.

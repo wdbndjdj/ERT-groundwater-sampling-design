@@ -1,0 +1,179 @@
+{
+  "units": "microSiemens/cm",
+  "scope": "One sampler and one release. Retrospective sensitivity, not independent replicates or prospective stopping advice.",
+  "single_survey_check_scope": "Matched individual vs date-mean action distributions, excluding first date",
+  "matching_surveys_vs_total": {
+    "K": [
+      27,
+      28
+    ],
+    "Z": [
+      28,
+      28
+    ],
+    "ZK": [
+      28,
+      28
+    ]
+  },
+  "matching_surveys_on_multi_profile_dates": {
+    "K": [
+      22,
+      23
+    ],
+    "Z": [
+      23,
+      23
+    ],
+    "ZK": [
+      23,
+      23
+    ]
+  },
+  "observed_means": {
+    "K": 76.344444,
+    "Z": 45.566667,
+    "ZK": 45.477778
+  },
+  "fixed_pair_counts_better_equal_worse_than_Z": [
+    7,
+    1,
+    70
+  ],
+  "single_depth_ranking": [
+    [
+      "12.77",
+      48.7
+    ],
+    [
+      "10.85",
+      113.4
+    ],
+    [
+      "9.09",
+      128.933333
+    ],
+    [
+      "18.28",
+      171.0
+    ],
+    [
+      "14.61",
+      179.366667
+    ],
+    [
+      "7.26",
+      180.933333
+    ],
+    [
+      "16.43",
+      196.666667
+    ],
+    [
+      "25.61",
+      224.066667
+    ],
+    [
+      "27.46",
+      229.366667
+    ],
+    [
+      "20.12",
+      234.1
+    ],
+    [
+      "29.23",
+      234.8
+    ],
+    [
+      "23.78",
+      240.066667
+    ],
+    [
+      "21.94",
+      240.533333
+    ]
+  ],
+  "paired_with_best_single": [
+    12,
+    30.5,
+    48.7
+  ],
+  "paired_without_best_single": [
+    66,
+    66.8,
+    240.066667
+  ],
+  "gap": 18.1,
+  "omit_one_gap_range": [
+    -1.964286,
+    34.25
+  ],
+  "omit_one_strict_separation": 14,
+  "extra_port_10_85_over_12_77": {
+    "mean_gain": 3.133333,
+    "days_improved": 1
+  },
+  "strongest_static_pair": [
+    "12.77",
+    "16.43"
+  ],
+  "strongest_static_pair_shortfall": 30.5,
+  "stops_with_all_subsequent_scores_tied": {
+    "K": 14,
+    "Z": 14,
+    "ZK": 11
+  },
+  "omission_losing_strict_separation": [
+    "2002-07-23"
+  ],
+  "target_dates_helped_by_10_85": [
+    "2002-07-21"
+  ],
+  "decisions": [
+    "2002-07-16",
+    "2002-07-17",
+    "2002-07-18",
+    "2002-07-19",
+    "2002-07-20",
+    "2002-07-21",
+    "2002-07-22",
+    "2002-07-23",
+    "2002-07-24",
+    "2002-07-25",
+    "2002-07-26",
+    "2002-07-28",
+    "2002-07-30",
+    "2002-08-01",
+    "2002-08-03"
+  ],
+  "targets": [
+    "2002-07-17",
+    "2002-07-18",
+    "2002-07-19",
+    "2002-07-20",
+    "2002-07-21",
+    "2002-07-22",
+    "2002-07-23",
+    "2002-07-24",
+    "2002-07-25",
+    "2002-07-26",
+    "2002-07-27",
+    "2002-07-29",
+    "2002-07-31",
+    "2002-08-02",
+    "2002-08-04"
+  ],
+  "Z_vs_upper_equal_choices": 14,
+  "Z_vs_upper_equal_scores": 15,
+  "input_hashes": {
+    "sampling/electrical/geometry.csv": "9f0037527265ac6da5ce470cbfd6f3c823b46cb27bca57ec1246d46aeaef56cc",
+    "sampling/depth/profiles.csv": "8735f6ea6c8ea9dbc8e394b2d31e53f83390fc32b239a377e4fbd65665b9b132",
+    "sampling/depth/actions.csv": "0405de47e0daf249f607604f7edc399a478ddd5e83d3ef4bda1c95f67b1608dd",
+    "external_na/derived/water.csv": "ef0b4095a509928d4e4a7a8515b5976e3bb737aa2d53690dfd3666c9fc87d266",
+    "audit_sampling/endpoint/results/daily.csv": "c2290fa531dc8139134ae4851277b89d0d9b3614b489b3a3f61e0f38f5a2d18a",
+    "sampling/water_score/frontier_daily.csv": "5022dfc322b6f408513b853755d3f4674e1c3643be9d5334dc21cbdc725570fb",
+    "sampling/water_score/fixed.csv": "abc5330604c1c5fb76cf54636b0de3024bc5adce3157aa75943f6e705b7d67f5",
+    "sampling/water_score/daily.csv": "a897aed882f5e794d00cc4ceefde4b82d755c803ec1d4b091076fa1562b29b48"
+  }
+}

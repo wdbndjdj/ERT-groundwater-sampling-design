@@ -1,0 +1,4 @@
+policy,dates,pairs,thresholds,mean_shortfall_exact,mean_shortfall_uS_cm,pure_dominators,best_single_cutoff,Gamma,Gamma_up_to_one,omission_check,common_pure_dominators
+background,15,78,49,7577/60,126.283333,3,0,0,0,implied_by_full,3
+matched,15,78,49,7577/60,126.283333,3,0,0,0,implied_by_full,3
+informed,15,78,49,11287/90,125.411111,3,0,0,0,implied_by_full,3

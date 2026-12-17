@@ -1,0 +1,67 @@
+\subsection*{When do two depth choices agree for every profile?}
+
+Fix the selection laws before varying the water profile at the 13 ports.
+For a law $\pi$ on $k$-port sets $A$, let $h_\pi(S)=\Pr_\pi(A\cap S\ne\varnothing)$ be
+the probability of hitting a subset $S$ of the ports. Write
+$r_\pi(w)=\max_j w_j-\mathbb E_\pi\max_{j\in A}w_j$ for expected
+shortfall. For $0\le w_j\le W$ with $W>0$, the sharp one-sided bound is
+\[
+ \sup_w\{r_\pi(w)-r_\rho(w)\}
+ =W\max_S\{h_\rho(S)-h_\pi(S)\}.
+\]
+Indeed, the expected maximum under $\pi$ is the integral of
+$h_\pi(\{j:w_j>s\})$ from $s=0$ to $W$. Subtraction gives the bound;
+setting $w=W\mathbf1_S$ attains it for a maximizing $S$. Interchanging
+the laws gives the other direction. At a common budget, setting $w$ to
+zero on a $k$-set $A$ and $W$ elsewhere gives shortfall $W\pi(A)$
+for $k<13$. Thus two laws agree on every profile if and only if they
+coincide. Any two distinct laws can reverse order.
+
+We checked all $2^{13}$ subsets for the frozen eight-decimal choices of
+K, Z and the fixed upper-interval rule (U), evaluated separately on
+each support. For each target date, we required a common profile across
+the six supports, so we averaged hit probabilities over supports
+\emph{before} maximizing. Profiles could vary across dates, so the
+15 daily suprema were then averaged. No water values entered this check.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}rccccc@{}}
+\toprule
+& \multicolumn{2}{c}{Equal laws out of 90} &
+\multicolumn{3}{c}{Sharp differences in mean shortfall, divided by $W$}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-6}
+$k$ & Z, U & K, U & Z minus U & K minus U & K minus Z\\
+\midrule
+1 & 74 & 0 & $[-8/45,\,8/45]$ & $[-107/150,\,107/150]$ & $[-103/150,\,103/150]$\\
+2 & 72 & 0 & $[-1/5,\,1/5]$ & $[-599/675,\,751/900]$ & $[-1111/1350,\,673/900]$\\
+4 & 56 & 0 & $[-17/45,\,17/45]$ & $[-1,\,1]$ & $[-83/90,\,29/30]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Every individual disagreement between Z and U allowed the full difference
+$W$ in either direction. The table below lists all such target dates in
+2002. At two ports with 4~m block means only 4 August differed: a rise
+confined to 10.85~m favours U, whereas one confined to 14.61~m favours Z.
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Support & $k=1$ & $k=2$ & $k=4$\\
+\midrule
+4 m block & Aug 4 & Aug 4 & Jul 17, 31; Aug 2, 4\\
+2 m block & Jul 31; Aug 2, 4 & Jul 29, 31; Aug 2, 4 & Jul 17--19, 27, 29, 31; Aug 2, 4\\
+1 m block & Jul 29, 31; Aug 2, 4 & Jul 29, 31; Aug 2, 4 & Jul 17, 29, 31; Aug 2, 4\\
+4 m point & Aug 4 & Aug 2, 4 & Jul 17, 29, 31; Aug 2, 4\\
+2 m point & Jul 31; Aug 2, 4 & Jul 31; Aug 2, 4 & Jul 17, 18, 29, 31; Aug 2, 4\\
+1 m point & Jul 29, 31; Aug 2, 4 & Jul 29, 31; Aug 2, 4 & Jul 17, 18, 29, 31; Aug 2, 4\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent These bounds describe frozen decisions, not the likelihood of a
+profile or the performance of a refitted policy.

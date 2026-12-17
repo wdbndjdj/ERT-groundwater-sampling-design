@@ -1,0 +1,62 @@
+{
+  "relative_to": "q1",
+  "source_sha256": {
+    "audit_cape/water_sampling/check.py": "e9db0b21bed278d22ce30c72fef1100879129bc94069b7afb9676d876ec3a109",
+    "audit_cape/water_sampling/source.py": "c324750f6900e40193c05c7c9c9fafbf979b7fe8ef5e11242394652ca7d9450c",
+    "audit_cape/water_sampling/orders.py": "4f54d799bfe0c0a3c31be2384359517b9bab4d9957a7c1edd7a16bd81968a243",
+    "audit_cape/water_sampling/water_control.py": "53585c08696278728757bc1afb12d76f837e5e7f738ed8ac0d11d20de390d2f3",
+    "audit_cape/water_sampling/electrical_readback.py": "088220192a716ab9c1b80bd016d865a7fdc1c5f054d34a6f22a2b7a96f78fd7f",
+    "audit_cape/water_sampling/AUDIT_PLAN.md": "e9ec02f819d392940aadc8a5ac5c975805617459ebf5802a57a867e77eb8ff33",
+    "audit_cape/water_sampling/BOUND.sha256": "208f85624c93ff9150f2a9c49ef8fb1b674358ed951f96414954a32b06ca2338",
+    "audit_cape/water_sampling/depth/PLAN.md": "b949ba56378bf5c6f22c9ddc664dc495d330b8c9891bd1fc20d6b6f1bbca3dbc",
+    "audit_cape/water_sampling/depth/PLAN.sha256": "3655682a68bbfc45d237eb9552967b407d8a07b5ab856db668c2a336fba20335",
+    "audit_cape/water_sampling/depth/geometry.py": "e172546803ce46d28c62ecbd8ea8553c0dbde14d6c713869e178e8e94b0a9dba",
+    "audit_cape/water_sampling/depth/floors.py": "637331780f72c76ea38a15ba04f465e3a3c47e0c2cd9a9108a7c4c055e5456b9",
+    "audit_cape/water_sampling/depth/compare.py": "97c7d02f36e8d455ac643fdca51241bacee117f8b829c591516577d2b2cc48dd",
+    "protocols/07_sampling.md": "d6e054a708a91a927d40a9e357675bf5935f83da6ac3888a6df255dbcd733d09",
+    "protocols/08_vertical.md": "f3d1ef7734f15a5b1949829612bfbb35b7eac8703e83234ab7a18105839bbc94",
+    "protocols/09_depth.md": "4ed76988156a14163c1bdda0acb9f9611fb50d31132d147ade354a7bc3c5ad4b"
+  },
+  "production_source_additional": [
+    "sampling/rank.py",
+    "sampling/depth.py",
+    "sampling/frontier.py"
+  ],
+  "workbook_not_for_distribution": {
+    "external_na/raw/MLSdata2002.xls": "5eda3afd0fa636ae81dbb04bec9a469ebfc635b5beb573ad344b03c2edd9bb8f"
+  },
+  "generated_production_inputs_not_for_distribution": [
+    "sampling/electrical/lock.json",
+    "sampling/electrical/geometry.csv",
+    "sampling/electrical/dates.csv",
+    "sampling/depth/lock.json",
+    "sampling/depth/features.csv",
+    "sampling/depth/catalogue.csv",
+    "sampling/depth/profiles.csv",
+    "sampling/depth/actions.csv",
+    "sampling/depth/folds.csv",
+    "sampling/depth/dates.csv",
+    "sampling/depth/phases.csv",
+    "sampling/water_score/frontier_summary.csv",
+    "sampling/water_score/frontier_daily.csv",
+    "sampling/water_score/frontier_shifts.csv",
+    "sampling/water_score/frontier_opportunities.csv"
+  ],
+  "water_only_command": [
+    "python",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "audit_cape/water_sampling/check.py"
+  ],
+  "full_command": [
+    "python",
+    "-S",
+    "-B",
+    "-X",
+    "utf8",
+    "audit_cape/water_sampling/check.py",
+    "--production"
+  ]
+}

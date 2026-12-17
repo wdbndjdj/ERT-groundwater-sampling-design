@@ -1,0 +1,110 @@
+{
+  "water": {
+    "sha256": "053205210587f8a7bcfa03931bd3dcdeb475c26fd4c56cb77f060c88e2a366ce",
+    "aggregate_rows": 23,
+    "target_dates": 15,
+    "lags_h": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      36,
+      48
+    ],
+    "series": [
+      "latest_day",
+      "latest_sample"
+    ],
+    "absent_not_interpolated": [
+      "latest_sample_lag18",
+      "latest_sample_lag36"
+    ],
+    "labels": [
+      [
+        "31.93",
+        "30.63"
+      ],
+      [
+        "31.93",
+        "30.97"
+      ],
+      [
+        "95.60",
+        "31.93"
+      ],
+      [
+        "37.00",
+        "–"
+      ],
+      [
+        "137.73",
+        "167.30"
+      ],
+      [
+        "113.62",
+        "–"
+      ],
+      [
+        "202.98",
+        "218.75"
+      ]
+    ],
+    "points": 12
+  },
+  "electrical": {
+    "sha256": "c7aac100a149b6ff97598b9f28dfbc46bed4c15c64c87e92e352591332e6b4ef",
+    "aggregate_rows": 5,
+    "common_dates": 14,
+    "models": [
+      "K",
+      "Z",
+      "ZK",
+      "F",
+      "Smooth"
+    ],
+    "series": [
+      "current",
+      "previous",
+      "first"
+    ],
+    "labels": [
+      [
+        "81.30",
+        "81.30",
+        "81.30"
+      ],
+      [
+        "48.32",
+        "48.32",
+        "48.32"
+      ],
+      [
+        "48.32",
+        "89.25",
+        "203.05"
+      ],
+      [
+        "80.30",
+        "80.08",
+        "81.30"
+      ],
+      [
+        "131.64",
+        "131.86",
+        "244.89"
+      ]
+    ],
+    "points": 15
+  },
+  "pdf": {
+    "sha256": "aa3ac72a80a8431100919d2f1e25734a281a4e2793d3ebffd28c356725c82f6c",
+    "dimensions_mm": [
+      160,
+      77
+    ],
+    "matplotlib": "3.10.9",
+    "font": "DejaVu Sans",
+    "mean_shortfall_units": "µS cm⁻¹"
+  }
+}

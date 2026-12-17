@@ -1,0 +1,6 @@
+# Python 3.13.12, Windows x86-64 reference build; no installer is run.
+numpy==2.4.6
+scipy==1.17.1
+openpyxl==3.1.5
+# Only for optional --verify-doi, not required for offline reconstruction:
+# requests==2.32.5

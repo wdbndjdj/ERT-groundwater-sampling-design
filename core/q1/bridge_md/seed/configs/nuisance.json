@@ -1,0 +1,13 @@
+{
+  "purpose": "Post-hoc red-team extension for cross-survey changes only. Scores for the original models were already known. No prior tuning or real-world probability claim.",
+  "epochs": [3,9],
+  "masks": ["three_scans","endpoints"],
+  "splits": ["strict","purged"],
+  "blocks": ["none","order","inc_0.12","inc_1.2","inc_12"],
+  "order_precision": 3.0,
+  "incidence": "Each of four electrodes contributes 1/4, regardless of role, modelling a shared change in log gain; sum-to-zero across represented training electrodes, zero for every unseen electrode.",
+  "horizontal_sd_m": 1.25,
+  "proximity": "Mean of four distance kernels or a single kernel at the quadrupole centroid. Residualize both on the two physical base columns in TRAINING only and align residual norm with the projected screen column. Restore the projection of the screen; retain exactly the same quadratic penalty as its physical comparator.",
+  "joint_decoy": {"mask":"endpoints","split":"purged","block":"inc_1.2","n_translations":728},
+  "notes":"Includes a new joint challenge with the original 728 coordinates, no intermediate quality selection, no overlap of electrode IDs, smooth row terms without intercept and symmetric electrode gains. Gains are proxies, not a calibrated contact model. Do not convert ranks to p-values."
+}

@@ -1,0 +1,7 @@
+geometry/coarsening/support/check.py
+geometry/coarsening/support/prefix.py
+geometry/coarsening/support/compare.py
+geometry/coarsening/support/README.md
+geometry/coarsening/support/brief.tex
+geometry/coarsening/support/proof.tex
+geometry/coarsening/support/sources.txt

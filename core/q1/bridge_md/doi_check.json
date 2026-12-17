@@ -1,0 +1,215 @@
+{
+  "checked_at_utc": "2026-12-16T10:21:21+00:00",
+  "datacite_status": 200,
+  "datacite_version_endpoint": "https://api.datacite.org/dois/10.15482/USDA.ADC/28849928.v1",
+  "doi": "10.15482/USDA.ADC/28849928.v1",
+  "files": [
+    {
+      "bytes": 7065,
+      "id": 53936171,
+      "md5_match": true,
+      "name": "3D tl ERI.txt",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 1144,
+      "id": 53936174,
+      "md5_match": true,
+      "name": "electrode_loc_fanned.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 2469,
+      "id": 53936177,
+      "md5_match": true,
+      "name": "ERI Electrode position.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 568613,
+      "id": 53936183,
+      "md5_match": true,
+      "name": "t01.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 505094,
+      "id": 53936186,
+      "md5_match": true,
+      "name": "t02.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 505251,
+      "id": 53936189,
+      "md5_match": true,
+      "name": "t03.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 505219,
+      "id": 53936192,
+      "md5_match": true,
+      "name": "t04.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 503612,
+      "id": 53936195,
+      "md5_match": true,
+      "name": "t05.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 500242,
+      "id": 53936198,
+      "md5_match": true,
+      "name": "t06.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 563582,
+      "id": 53936201,
+      "md5_match": true,
+      "name": "t07.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 533537,
+      "id": 53936204,
+      "md5_match": true,
+      "name": "t08.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 534030,
+      "id": 53936207,
+      "md5_match": true,
+      "name": "t09.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 534123,
+      "id": 53936210,
+      "md5_match": true,
+      "name": "t10.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 527575,
+      "id": 53936213,
+      "md5_match": true,
+      "name": "t11.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 522930,
+      "id": 53936216,
+      "md5_match": true,
+      "name": "t12.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 522749,
+      "id": 53936219,
+      "md5_match": true,
+      "name": "t13.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 574281,
+      "id": 53936222,
+      "md5_match": true,
+      "name": "t14.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 477101,
+      "id": 53936225,
+      "md5_match": true,
+      "name": "t15.csv",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 411940,
+      "id": 53937755,
+      "md5_match": true,
+      "name": "UMES_sprinkler_site_map_FINAL_11.16.2022.jpg",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 10313,
+      "id": 53937884,
+      "md5_match": true,
+      "name": "conc_data_by_depth.xlsx",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 19855,
+      "id": 53937887,
+      "md5_match": true,
+      "name": "Lysimeter and well locations.xlsx",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    },
+    {
+      "bytes": 1086,
+      "id": 53937890,
+      "md5_match": true,
+      "name": "tracer notes.txt",
+      "release_match": true,
+      "sha256_match": true,
+      "source": "HTTP 200"
+    }
+  ],
+  "license": "CC0 1.0",
+  "metadata_current_sha256": "27573c5c5e8564c9b09e1a56456d0cb29ba4c0e251a8f147c0408c1e68a68fb6",
+  "metadata_endpoint": "https://api.figshare.com/v2/articles/28849928/versions/1",
+  "metadata_status": 200,
+  "remote_files": 22,
+  "repository_files": 366,
+  "sanitized_metadata_sha256": "5935f40d4b0f325b06ad72f239b3459dd62f6c0949864e097cbf56e7f88635f9",
+  "total_selected_bytes": 8331811,
+  "writes_original_workbooks": false
+}

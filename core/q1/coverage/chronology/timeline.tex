@@ -1,0 +1,31 @@
+% Standalone table fragment. Times span the first and last stamped minutes.
+\begin{table}[tbp]
+\centering
+\caption{Maryland survey pairs relative to injection and sprinkling.
+Each entry gives the day in June 2022 and the first and last recorded
+minutes. The contrast uses the later survey minus the earlier one.}
+\label{tab:md-event-time}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\hline
+Label & Earlier survey & Later survey & Stage \\
+\hline
+t03 & t02: 20 18:42--19:25 & t04: 20 21:37--22:21 & Injection to near shutoff \\
+t04 & t03: 20 19:37--20:21 & t05: 20 23:37--00:21$^{*}$ & Injection to after shutoff \\
+t05 & t04: 20 21:37--22:21 & t06: 21 01:37--02:21 & Near shutoff to overnight \\
+t09 & t08: 21 13:24--13:52 & t10: 21 18:42--19:10 & During sprinkling \\
+t10 & t09: 21 16:06--16:34 & t11: 22 08:35--09:03 & Across sprinkler shutoff \\
+t11 & t10: 21 18:42--19:10 & t12: 22 13:22--13:50 & Across sprinkler shutoff \\
+t12 & t11: 22 08:35--09:03 & t13: 23 08:15--08:43 & After sprinkling \\
+\hline
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+$^{*}$Ends on 21 June. The field timeline places injection at about
+18:30--21:30 on 20 June and sprinkling at about 10:00--21:00 on 21 June.
+These are graphical estimates, not logged switch times. No retained
+contrast spans sprinkler startup.
+\end{minipage}
+\end{table}
